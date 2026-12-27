@@ -1,0 +1,7 @@
+restaurant_id name city cuisine rating avg_item_price onboarded_at
+campaign_id restaurant_id start_date end_date cpc_bid_inr daily_budget_inr objective
+date city rain_mm is_festival festival_name
+city date platform app_version sessions
+campaign_id date impressions viewable_impressions
+click_id restaurant_id customer_id click_ts campaign_id cost_inr platform
+order_id restaurant_id customer_id city order_ts platform app_version payment_method items_value_inr delivery_fee_inr discount_inr status
