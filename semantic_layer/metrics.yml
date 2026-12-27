@@ -1,0 +1,181 @@
+# Executable mapping for database/metric_definitions.md. Sources supply shared columns and filters.
+sources:
+  orders:
+    table: clean.orders
+    grain: One row per order attempt
+    columns: [platform, payment_method, app_version, restaurant_id, order_ts, status, items_value_inr]
+    date: order_ts
+  ads:
+    table: analysis.campaign_day
+    grain: One campaign per date
+    columns: [campaign_id, restaurant_id, date, clicks, impressions, spend_inr]
+    lineage: clean.ad_clicks(click_id,cost_inr) and clean.ad_impressions(impressions) by campaign_id and date
+    date: date
+  credit:
+    table: click_credit
+    grain: One click with zero or more credited deliveries aggregated before joining
+    columns: [platform, campaign_id, click_ts, customer_id, restaurant_id, cost_inr, credited, revenue]
+    lineage: clean.ad_clicks(click_id,click_ts,customer_id,restaurant_id,cost_inr) and clean.orders(order_id,customer_id,restaurant_id,order_ts,status,items_value_inr)
+    date: click_ts
+    attribution: sql/questions/q06_sales_roas.sql
+    filters: Delivered only, same customer and restaurant, latest strictly preceding click within 24h. Skip ties. Filter by click date.
+    limitations: Provisional 24h attribution. Final day has incomplete follow-up.
+  impact:
+    table: analysis.orders_city_day
+    grain: One city per date
+    columns: [city, date, delivered, delivered_items_inr]
+    lineage: analysis.campaign_day(spend_inr,date,city) and clean.cities(city,launch_date)
+    query: backend/impact.sql
+filters:
+  all: "TRUE"
+  delivered: "f.status='delivered'"
+  active: "(f.impressions>0 OR f.clicks>0)"
+  comparison: "Early minus later city change, Apr 6–May 24 vs Jun 1–Jul 19, 2026"
+metrics:
+  gmv:
+    name: "Delivered GMV"
+    source: "orders"
+    calculation: "sum(f.items_value_inr)"
+    unit: "money"
+    explanation: "Gross delivered item value"
+    filters: "delivered"
+    limitations: "Exclude fees. No discount subtraction."
+  orders:
+    name: "Delivered orders"
+    source: "orders"
+    calculation: "count(*)"
+    unit: "count"
+    explanation: "Completed order count"
+    filters: "delivered"
+    limitations: "Excludes failed and cancelled attempts."
+  aov:
+    name: "Average order value"
+    source: "orders"
+    calculation: "avg(f.items_value_inr)"
+    unit: "money"
+    explanation: "GMV per delivery"
+    filters: "delivered"
+    limitations: "Order weighted."
+  cancelled:
+    name: "Cancelled order rate"
+    source: "orders"
+    calculation: "100.0 * count(*) FILTER (WHERE f.status='cancelled') / nullif(count(*),0)"
+    unit: "pct"
+    explanation: "Cancelled share of all attempts"
+    filters: "all"
+    limitations: "Denominator includes failed payments."
+  failures:
+    name: "Payment failure rate"
+    source: "orders"
+    calculation: "100.0 * count(*) FILTER (WHERE f.status='payment_failed') / nullif(count(*),0)"
+    unit: "pct"
+    explanation: "Payment failures per 100 attempts"
+    filters: "all"
+    limitations: "Retries cannot be linked."
+  spend:
+    name: "Ad spend"
+    source: "ads"
+    calculation: "sum(f.spend_inr)"
+    unit: "money"
+    explanation: "Sum of actual click charges"
+    filters: "all"
+    limitations: "Includes early and over-budget charges."
+  clicks:
+    name: "Boost clicks"
+    source: "ads"
+    calculation: "sum(f.clicks)"
+    unit: "count"
+    explanation: "Count recorded click IDs"
+    filters: "all"
+    limitations: "Repeat clicks included."
+  impressions:
+    name: "Served impressions"
+    source: "ads"
+    calculation: "sum(f.impressions)"
+    unit: "count"
+    explanation: "Total served ads"
+    filters: "all"
+    limitations: "Viewability is separate."
+  ctr:
+    name: "CTR"
+    source: "ads"
+    calculation: "100.0 * sum(f.clicks) / nullif(sum(f.impressions),0)"
+    unit: "pct"
+    explanation: "Clicks per 100 served impressions"
+    filters: "all"
+    limitations: "Uses totals, not averaged rates."
+  advertisers:
+    name: "Active Boost restaurants"
+    source: "ads"
+    calculation: "count(distinct f.restaurant_id)"
+    unit: "count"
+    explanation: "Distinct restaurants with impressions or clicks"
+    filters: "active"
+    limitations: "Includes activity before schedule."
+  conversion:
+    name: "Click-to-order conversion"
+    source: "credit"
+    calculation: "100.0 * sum(f.credited) / nullif(count(*),0)"
+    unit: "pct"
+    explanation: "Attributed orders per 100 clicks"
+    filters: "all"
+    limitations: "One click may receive multiple orders."
+  converted:
+    name: "Share of clicks converting"
+    source: "credit"
+    calculation: "100.0 * count(*) FILTER (WHERE f.credited>0) / nullif(count(*),0)"
+    unit: "pct"
+    explanation: "Percent of clicks credited with any delivery"
+    filters: "all"
+    limitations: "Each click counted once."
+  attributed_orders:
+    name: "Attributed orders"
+    source: "credit"
+    calculation: "sum(f.credited)"
+    unit: "count"
+    explanation: "Delivered orders credited to ads"
+    filters: "all"
+    limitations: "No causal inference."
+  attributed_revenue:
+    name: "Attributed revenue"
+    source: "credit"
+    calculation: "sum(f.revenue)"
+    unit: "money"
+    explanation: "Credited gross item value"
+    filters: "all"
+    limitations: "May include organic demand."
+  customers:
+    name: "Distinct converting customers"
+    source: "credit"
+    calculation: "count(distinct CASE WHEN f.credited>0 THEN f.customer_id END)"
+    unit: "count"
+    explanation: "Unique customers with attributed deliveries"
+    filters: "all"
+    limitations: "No matching for missing customer IDs."
+  roas:
+    name: "Sales-reported ROAS proxy"
+    source: "credit"
+    calculation: "sum(f.revenue) / nullif(sum(f.cost_inr),0)"
+    unit: "ratio"
+    explanation: "Attributed GMV divided by all click charges"
+    filters: "all"
+    limitations: "Sales claims 3×. Exact methodology unverified. This is not incremental."
+  incremental:
+    name: "Incremental ROAS"
+    source: "impact"
+    calculation: "extra / nullif(spend,0)"
+    unit: "ratio"
+    explanation: "Estimated additional delivered GMV divided by same-period spend"
+    filters: "comparison"
+    limitations: "Uncertain pre-trends. No proven causal effect."
+  attempts:
+    name: Order attempts
+    source: orders
+    calculation: count(*)
+    unit: count
+    explanation: All unique recorded attempts, including cancellations and payment failures
+    filters: all
+    limitations: Attempts include retries
+click_calculations:
+  spend: sum(f.cost_inr)
+  clicks: count(*)

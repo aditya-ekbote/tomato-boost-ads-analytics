@@ -1,0 +1,8 @@
+gmv: [gross merchandise value, merchandise value, delivered revenue]
+spend: [advertising expense, advertising cost, ad cost, boost spend]
+ctr: [click-through rate, click through rate]
+roas: [advertising return, return on ad spend]
+conversion: [click conversion rate, click-to-order conversion, orders per click, click conversion]
+attributed_revenue: [attributed revenue, attributed gmv]
+incremental: [additional revenue, incremental gmv]
+ambiguous: [sales, revenue, conversion, best, performance]

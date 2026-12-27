@@ -1,0 +1,4 @@
+# Each fact has exactly one owner, joined by restaurant_id. Never join raw facts together.
+orders: [city, cuisine, restaurant, restaurant_id, platform, version, payment, status, day, week, month]
+ads: [city, cuisine, restaurant, restaurant_id, campaign, day, week, month]
+credit: [city, cuisine, restaurant, restaurant_id, campaign, platform, day, week, month]

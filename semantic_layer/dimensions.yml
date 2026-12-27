@@ -1,0 +1,12 @@
+city: r.city
+cuisine: r.cuisine
+restaurant: "r.name || ' (' || r.restaurant_id || ')'"
+restaurant_id: r.restaurant_id
+campaign: f.campaign_id
+platform: f.platform
+version: f.app_version
+payment: f.payment_method
+status: f.status
+week: week
+month: month
+day: day
