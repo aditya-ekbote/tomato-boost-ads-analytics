@@ -1,0 +1,7 @@
+{
+  "raw.restaurants": 1080, "raw.campaigns": 411, "raw.calendar": 1638,
+  "raw.sessions": 4920, "raw.ad_clicks": 804876, "raw.ad_impressions": 30821,
+  "raw.orders": 813135, "clean.orders": 811935, "clean.cities": 9,
+  "analysis.orders_city_day": 1638, "analysis.campaign_day": 30821,
+  "mart.dim_date": 182, "mart.bridge_credit": 42176
+}

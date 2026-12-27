@@ -1,0 +1,38 @@
+Unknown restaurant on orders or city mismatch|select count(*) from orders anti join restaurants using(restaurant_id,city)
+Unknown campaign restaurant|select count(*) from campaigns anti join restaurants using(restaurant_id)
+Click campaign or restaurant mismatch|select count(*) from ad_clicks anti join campaigns using(campaign_id,restaurant_id)
+Unknown impression campaign|select count(*) from ad_impressions anti join campaigns using(campaign_id)
+Restaurant without city|select count(*) from restaurants anti join cities using(city)
+Orders without calendar day|select count(*) from orders o anti join calendar d on o.city=d.city and o.order_ts::date=d.date
+Sessions without calendar day|select count(*) from sessions anti join calendar using(city,date)
+Ad days without calendar day|select count(*) from campaign_day anti join calendar using(city,date)
+Missing city-days in six months|select count(*) from (select city,unnest(generate_series(date '2026-04-06',date '2026-10-04',interval 1 day))::date as date from cities) anti join calendar using(city,date)
+Outside calendar range|select count(*) from calendar where date not between '2026-04-06' and '2026-10-04'
+Unexpected city count|select abs(count(*)-9) from cities
+Invalid status|select count(*) from orders where status not in ('delivered','cancelled','payment_failed')
+Nonpositive items, negative fee or discount, discount above items|select count(*) from orders where items_value_inr<=0 or delivery_fee_inr<0 or discount_inr<0 or discount_inr>items_value_inr
+Nonpositive click cost|select count(*) from ad_clicks where cost_inr<=0
+Invalid schedule, bid or budget|select count(*) from campaigns where start_date>end_date or cpc_bid_inr<=0 or daily_budget_inr<=0
+Campaign before launch or onboarding|select count(*) from campaigns join restaurants using(restaurant_id) join cities using(city) where start_date<launch_date or start_date<onboarded_at
+Order before onboarding|select count(*) from orders join restaurants using(restaurant_id) where order_ts::date<onboarded_at
+Invalid rating (assumed 0–5) or nonpositive price|select count(*) from restaurants where rating not between 0 and 5 or avg_item_price<=0
+Negative sessions|select count(*) from sessions where sessions<0
+Negative impressions or viewable above served|select count(*) from ad_impressions where impressions<0 or viewable_impressions not between 0 and impressions
+Rain negative or festival flag/name mismatch|select count(*) from calendar where rain_mm<0 or is_festival != (festival_name is not null)
+Duplicate campaign days|select count(*)-count(distinct (campaign_id,date)) from campaign_day
+Duplicate order city-days|select count(*)-count(distinct (city,date)) from orders_city_day
+Lost or added order IDs|select abs(count(distinct order_id)-(select count(*) from orders)) from raw.orders
+Order rollup attempts or delivered value mismatch|select (sum(attempts)!=(select count(*) from orders) or sum(delivered_items_inr)!=(select sum(items_value_inr) from orders where status='delivered'))::int from orders_city_day
+Click, spend or impression rollup mismatch|select (sum(clicks)!=(select count(*) from ad_clicks) or sum(spend_inr)!=(select sum(cost_inr) from ad_clicks) or sum(impressions)!=(select sum(impressions) from ad_impressions) or sum(viewable_impressions)!=(select sum(viewable_impressions) from ad_impressions))::int from campaign_day
+?Missing customer after deduplication|select count(*) from orders where customer_id is null
+?Delivered without customer|select count(*) from orders where customer_id is null and status='delivered'
+?Orders without matching traffic segment|select count(*) from orders o anti join sessions s on o.city=s.city and o.platform=s.platform and o.app_version=s.app_version and o.order_ts::date=s.date
+?Clicks above bid|select count(*) from ad_clicks join campaigns using(campaign_id) where cost_inr>cpc_bid_inr
+?Campaign days above daily budget|select count(*) from campaign_day where spend_inr>daily_budget_inr
+?Campaign days with no click rows|select count(*) from campaign_day where clicks is null
+?Campaign days without impression row|select count(*) from campaign_day where impressions is null
+?Campaign days with clicks above served|select count(*) from campaign_day where clicks>impressions
+?Campaign days outside schedule|select count(*) from campaign_day where not in_schedule
+?Clicks outside schedule|select coalesce(sum(clicks),0) from campaign_day where not in_schedule
+?Campaign days before city launch|select count(*) from campaign_day where not post_launch
+?Clicks before city launch|select coalesce(sum(clicks),0) from campaign_day where not post_launch
