@@ -1,0 +1,44 @@
+# Local template only. Supply TOMATO_SNAPSHOT as a path to an existing approved file.
+x-common: &common
+  build: .
+  volumes:
+    - type: bind
+      source: ${TOMATO_SNAPSHOT:?Set an approved snapshot path}
+      target: /data/tomato.duckdb
+      read_only: true
+      bind:
+        create_host_path: false
+  read_only: true
+  tmpfs:
+    - /tmp
+services:
+  api:
+    <<: *common
+    environment:
+      TOMATO_SERVICE: api
+      LLM_PROVIDER: ${LLM_PROVIDER:-off}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+    ports: ["127.0.0.1:8000:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 4
+  internal:
+    <<: *common
+    environment:
+      TOMATO_SERVICE: internal
+      TOMATO_API_URL: http://api:8000/api/ask
+      HOME: /tmp
+    depends_on:
+      api:
+        condition: service_healthy
+    ports: ["127.0.0.1:8501:8501"]
+  restaurant:
+    <<: *common
+    environment:
+      TOMATO_SERVICE: restaurant
+      TOMATO_RESTAURANT_ID: ${TOMATO_RESTAURANT_ID:-RCHE093}
+      HOME: /tmp
+    ports: ["127.0.0.1:8502:8502"]
+
