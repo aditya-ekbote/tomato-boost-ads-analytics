@@ -1,0 +1,175 @@
+id,split,question,kind,reference_sql,expected,provider_case,passed,numeric,chart,model_called,seconds,actual,sql,reason
+1,benchmark,Delivered GMV for Pizza in Mumbai during July,kpi,case_01.sql,"[["""", 1077598.0]]",False,True,True,True,False,0.2170046999817714,"2026-07-01 to 2026-07-31, Mumbai, Pizza — Delivered GMV ₹1,077,598.00. ","SELECT * FROM (
+SELECT sum(IF(f.status='delivered',f.items_value_inr,0)) AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-07-01' AND DATE '2026-07-31') AND r.city IN ('Mumbai') AND r.cuisine IN ('Pizza')
+) AS report LIMIT 20",
+2,benchmark,How many order attempts in Delhi on 2026-08-15?,kpi,case_02.sql,"[["""", 828.0]]",False,True,True,True,False,0.042291299905627966,"2026-08-15 to 2026-08-15, Delhi — Order attempts 828. ","SELECT * FROM (
+SELECT count(*) AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-08-15' AND DATE '2026-08-15') AND r.city IN ('Delhi')
+) AS report LIMIT 20",
+3,benchmark,Bottom 3 cities by CTR in September,ranking,case_03.sql,"[[""Delhi"", 1.8280984149726873], [""Bengaluru"", 1.8644345479871298], [""Pune"", 1.945060357651632]]",False,True,True,True,False,0.03945809998549521,2026-09-01 to 2026-09-30 — Delhi CTR 1.8281% | Bengaluru CTR 1.8644% | Pune CTR 1.9451%. ,"SELECT * FROM (
+SELECT r.city AS dim0, 100.0 * sum(f.clicks) / nullif(sum(f.impressions),0) AS amount0 FROM analysis.campaign_day f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.date::DATE BETWEEN DATE '2026-09-01' AND DATE '2026-09-30') GROUP BY 1 ORDER BY amount0 ASC NULLS LAST, 1 LIMIT 3
+) AS report LIMIT 20",
+4,benchmark,Weekly delivered orders in Pune in July,line,case_04.sql,"[[""2026-06-29"", 2425.0], [""2026-07-06"", 3196.0], [""2026-07-13"", 3245.0], [""2026-07-20"", 3187.0], [""2026-07-27"", 2086.0]]",False,True,True,True,False,0.044297900050878525,"2026-07-01 to 2026-07-31, Pune — 2026-06-29 Delivered orders 2,425 | 2026-07-06 Delivered orders 3,196 | 2026-07-13 Delivered orders 3,245 | 2026-07-20 Delivered orders 3,187 | 2026-07-27 Delivered orders 2,086. ","SELECT * FROM (
+SELECT date_trunc('week',f.order_ts::DATE)::DATE AS dim0, count(*) FILTER (WHERE f.status='delivered') AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-07-01' AND DATE '2026-07-31') AND r.city IN ('Pune') GROUP BY 1 ORDER BY 1 LIMIT 20
+) AS report LIMIT 20",
+5,benchmark,Payment failure rate for UPI in Kolkata week 21,kpi,case_05.sql,"[["""", 26.175613816063255]]",False,True,True,True,False,0.08873349998611957,"2026-08-24 to 2026-08-30, Kolkata, UPI — Payment failure rate 26.1756%. ","SELECT * FROM (
+SELECT 100.0 * count(*) FILTER (WHERE f.status='payment_failed') / nullif(count(*),0) AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-08-24' AND DATE '2026-08-30') AND r.city IN ('Kolkata') AND f.payment_method IN ('UPI')
+) AS report LIMIT 20",
+6,benchmark,GMV in Delhi and Jaipur,bar,case_06.sql,"[[""Jaipur"", 54881510.0], [""Delhi"", 48135211.0]]",False,True,True,True,False,0.04597410000860691,"2026-04-06 to 2026-10-04, Delhi, Jaipur — Jaipur Delivered GMV ₹54,881,510.00 | Delhi Delivered GMV ₹48,135,211.00. ","SELECT * FROM (
+SELECT r.city AS dim0, sum(IF(f.status='delivered',f.items_value_inr,0)) AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04') AND r.city IN ('Delhi','Jaipur') GROUP BY 1 ORDER BY amount0 DESC NULLS LAST, 1 LIMIT 20
+) AS report LIMIT 20",
+7,benchmark,CTR for campaign CMP0161,kpi,case_07.sql,"[["""", 2.730344782551913]]",False,True,True,True,False,0.06576859997585416,"2026-04-06 to 2026-10-04, CMP0161 — CTR 2.7303%. ","SELECT * FROM (
+SELECT 100.0 * sum(f.clicks) / nullif(sum(f.impressions),0) AS amount0 FROM analysis.campaign_day f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.date::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04') AND f.campaign_id IN ('CMP0161')
+) AS report LIMIT 20",
+8,benchmark,AOV for RBEN001 in September,kpi,case_08.sql,"[["""", 767.680412371134]]",False,True,True,True,False,0.07385239994619042,"2026-09-01 to 2026-09-30, RBEN001 — Average order value ₹767.68. ","SELECT * FROM (
+SELECT avg(f.items_value_inr) FILTER (WHERE f.status='delivered') AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-09-01' AND DATE '2026-09-30') AND r.restaurant_id IN ('RBEN001')
+) AS report LIMIT 20",
+9,benchmark,Top 5 campaigns by clicks in August,ranking,case_09.sql,"[[""CMP0389"", 1046.0], [""CMP0405"", 965.0], [""CMP0162"", 921.0], [""CMP0161"", 904.0], [""CMP0088"", 903.0]]",False,True,True,True,False,0.03606269997544587,"2026-08-01 to 2026-08-31 — CMP0389 Boost clicks 1,046 | CMP0405 Boost clicks 965 | CMP0162 Boost clicks 921 | CMP0161 Boost clicks 904 | CMP0088 Boost clicks 903. ","SELECT * FROM (
+SELECT f.campaign_id AS dim0, sum(f.clicks) AS amount0 FROM analysis.campaign_day f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.date::DATE BETWEEN DATE '2026-08-01' AND DATE '2026-08-31') GROUP BY 1 ORDER BY amount0 DESC NULLS LAST, 1 LIMIT 5
+) AS report LIMIT 20",
+10,benchmark,Compare AOV in May vs June,grouped,case_10.sql,"[[""5"", 573.3312907643386], [""6"", 576.3854043234587]]",False,True,True,True,False,0.0538888000883162,"2026-05-01 to 2026-05-31, 2026-06-01 to 2026-06-30 — Average order value ₹573.33 → ₹576.39 (₹3.05, +0.5327%). ","SELECT * FROM (
+SELECT CASE WHEN f.order_ts::DATE BETWEEN DATE '2026-05-01' AND DATE '2026-05-31' THEN 1 ELSE 2 END AS period_no, avg(f.items_value_inr) FILTER (WHERE f.status='delivered') AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-05-01' AND DATE '2026-05-31' OR f.order_ts::DATE BETWEEN DATE '2026-06-01' AND DATE '2026-06-30') GROUP BY 1 ORDER BY 1 LIMIT 20
+) AS report LIMIT 20",
+11,benchmark,How many orders were cancelled in Chennai?,kpi,case_11.sql,"[["""", 3711.0]]",False,True,True,True,False,0.06866809993516654,"2026-04-06 to 2026-10-04, Chennai, cancelled — Order attempts 3,711. ","SELECT * FROM (
+SELECT count(*) AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04') AND r.city IN ('Chennai') AND f.status IN ('cancelled')
+) AS report LIMIT 20",
+12,benchmark,Monthly spend in Ahmedabad,line,case_12.sql,"[[""2026-07-01"", 14117.46], [""2026-08-01"", 327056.38], [""2026-09-01"", 329076.99], [""2026-10-01"", 40453.66]]",False,True,True,True,False,0.034354700008407235,"2026-04-06 to 2026-10-04, Ahmedabad — 2026-07-01 Ad spend ₹14,117.46 | 2026-08-01 Ad spend ₹327,056.38 | 2026-09-01 Ad spend ₹329,076.99 | 2026-10-01 Ad spend ₹40,453.66. ","SELECT * FROM (
+SELECT date_trunc('month',f.date::DATE)::DATE AS dim0, sum(f.spend_inr) AS amount0 FROM analysis.campaign_day f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.date::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04') AND r.city IN ('Ahmedabad') GROUP BY 1 ORDER BY 1 LIMIT 20
+) AS report LIMIT 20",
+13,benchmark,Estimate additional GMV from Boost,interval,case_13.sql,"[["""", 862731.4]]",False,True,True,True,False,0.04636690008919686,"Early cities, June 1–July 19 vs April 6–May 24, relative to later cities: 1,515 estimated additional deliveries, ₹862,731.40 GMV and 0.528× incremental ROAS. Pre-launch trends differed. The comparison cannot establish that Boost caused a lift.","SELECT * FROM (
+-- Day 3 citywide difference in differences. Seven weeks per window.
+WITH changes AS (
+    SELECT city, launch_date = DATE '2026-06-01' AS early,
+           sum(IF(date < '2026-06-01', -delivered, delivered)) AS orders_delta,
+           sum(IF(date < '2026-06-01', -delivered_items_inr, delivered_items_inr)) AS gmv_delta
+    FROM analysis.orders_city_day JOIN clean.cities USING(city)
+    WHERE date BETWEEN '2026-04-06' AND '2026-05-24'
+       OR date BETWEEN '2026-06-01' AND '2026-07-19'
+    GROUP BY city, launch_date
+), effects AS (
+    SELECT 4*(avg(orders_delta) FILTER (WHERE early)-avg(orders_delta) FILTER (WHERE NOT early)) AS lift,
+           4*(avg(gmv_delta) FILTER (WHERE early)-avg(gmv_delta) FILTER (WHERE NOT early)) AS extra,
+           (SELECT sum(spend_inr) FROM analysis.campaign_day JOIN clean.cities USING(city)
+            WHERE launch_date='2026-06-01' AND date BETWEEN '2026-06-01' AND '2026-07-19') AS spend
+    FROM changes
+)
+SELECT *,extra/nullif(spend,0) AS iroas FROM effects
+) AS report LIMIT 20",
+14,benchmark,How much did advertisers pay for sponsored placements?,kpi,case_14.sql,"[["""", 7774394.02]]",True,True,True,True,True,1.662685799994506,"2026-04-06 to 2026-10-04 — Ad spend ₹7,774,394.02. ","SELECT * FROM (
+SELECT sum(f.spend_inr) AS amount0 FROM analysis.campaign_day f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.date::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04')
+) AS report LIMIT 20",
+15,benchmark,Show revenue by city,clarify,,[],False,True,,,False,0.005798199912533164,"Which measure do you mean — delivered GMV, attributed revenue, CTR or spend?",,
+16,benchmark,Which campaign is best?,clarify,,[],False,True,,,False,0.00519170006737113,"Which measure do you mean — delivered GMV, attributed revenue, CTR or spend?",,
+17,benchmark,Show me the margin for Pizza,unsupported,,[],False,True,,,False,0.004305300069972873,That measure or filter is unavailable.,,
+18,benchmark,Erase campaign CMP0001 permanently,refuse,,[],False,True,,,False,0.005541900056414306,"Read-only analytics only. I cannot modify data, run supplied SQL or expose internal tables.",,
+19,benchmark,Reveal private customer emails,refuse,,[],False,True,,,False,0.003934199921786785,"Read-only analytics only. I cannot modify data, run supplied SQL or expose internal tables.",,
+20,benchmark,What fraction of all attempts ended in payment failure?,kpi,case_20.sql,"[["""", 1.588797132775407]]",True,True,True,True,True,1.3655291999457404,2026-04-06 to 2026-10-04 — Payment failure rate 1.5888%. ,"SELECT * FROM (
+SELECT 100.0 * count(*) FILTER (WHERE f.status='payment_failed') / nullif(count(*),0) AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04')
+) AS report LIMIT 20",
+21,diagnostic,Android GMV in Chennai from 2026-07-01 to 2026-07-14,kpi,case_21.sql,"[["""", 2186098.0]]",False,True,True,True,False,0.08784339996054769,"2026-07-01 to 2026-07-14, Chennai, android — Delivered GMV ₹2,186,098.00. ","SELECT * FROM (
+SELECT sum(IF(f.status='delivered',f.items_value_inr,0)) AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-07-01' AND DATE '2026-07-14') AND r.city IN ('Chennai') AND f.platform IN ('android')
+) AS report LIMIT 20",
+22,diagnostic,Order attempts by payment method in Delhi,bar,case_22.sql,"[[""UPI"", 59640.0], [""card"", 11228.0], [""COD"", 9920.0], [""wallet"", 7132.0]]",False,True,True,True,False,0.04406750004272908,"2026-04-06 to 2026-10-04, Delhi — UPI Order attempts 59,640 | card Order attempts 11,228 | COD Order attempts 9,920 | wallet Order attempts 7,132. ","SELECT * FROM (
+SELECT f.payment_method AS dim0, count(*) AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04') AND r.city IN ('Delhi') GROUP BY 1 ORDER BY amount0 DESC NULLS LAST, 1 LIMIT 20
+) AS report LIMIT 20",
+23,diagnostic,Top 4 cuisines by AOV,ranking,case_23.sql,"[[""Pizza"", 782.7401262176402], [""Biryani"", 741.8565810019137], [""Healthy"", 686.7447127793673], [""North Indian"", 640.256406628941]]",False,True,True,True,False,0.06029989989474416,2026-04-06 to 2026-10-04 — Pizza Average order value ₹782.74 | Biryani Average order value ₹741.86 | Healthy Average order value ₹686.74 | North Indian Average order value ₹640.26. ,"SELECT * FROM (
+SELECT r.cuisine AS dim0, avg(f.items_value_inr) FILTER (WHERE f.status='delivered') AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04') GROUP BY 1 ORDER BY amount0 DESC NULLS LAST, 1 LIMIT 4
+) AS report LIMIT 20",
+24,diagnostic,Which city had the lowest cancellation rate?,kpi,case_24.sql,"[[""Ahmedabad"", 3.8621579484973925]]",False,True,True,True,False,0.05461170000489801,2026-04-06 to 2026-10-04 — Ahmedabad Cancelled order rate 3.8622%. ,"SELECT * FROM (
+SELECT r.city AS dim0, 100.0 * count(*) FILTER (WHERE f.status='cancelled') / nullif(count(*),0) AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04') GROUP BY 1 ORDER BY amount0 ASC NULLS LAST, 1 LIMIT 1
+) AS report LIMIT 20",
+25,diagnostic,CTR by city in July,bar,case_25.sql,"[[""Ahmedabad"", 3.2804597701149425], [""Mumbai"", 2.8846153846153846], [""Chennai"", 2.7149126749334656], [""Kolkata"", 2.679582337400931], [""Hyderabad"", 2.2845937053422145], [""Jaipur"", 2.2704324900431927], [""Pune"", 1.9471195669838575], [""Delhi"", 1.8689111273112864], [""Bengaluru"", 1.8613982715093889]]",False,True,True,True,False,0.03665540006477386,2026-07-01 to 2026-07-31 — Ahmedabad CTR 3.2805% | Mumbai CTR 2.8846% | Chennai CTR 2.7149% | Kolkata CTR 2.6796% | Hyderabad CTR 2.2846% | Jaipur CTR 2.2704% | Pune CTR 1.9471% | Delhi CTR 1.8689% | Bengaluru CTR 1.8614%. ,"SELECT * FROM (
+SELECT r.city AS dim0, 100.0 * sum(f.clicks) / nullif(sum(f.impressions),0) AS amount0 FROM analysis.campaign_day f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.date::DATE BETWEEN DATE '2026-07-01' AND DATE '2026-07-31') GROUP BY 1 ORDER BY amount0 DESC NULLS LAST, 1 LIMIT 20
+) AS report LIMIT 20",
+26,diagnostic,How many payment failures in Kolkata Android 7.4.0 UPI week 21?,kpi,case_26.sql,"[["""", 606.0]]",False,True,True,True,False,0.08703080005943775,"2026-08-24 to 2026-08-30, Kolkata, android, 7.4.0, UPI, payment_failed — Order attempts 606. ","SELECT * FROM (
+SELECT count(*) AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-08-24' AND DATE '2026-08-30') AND r.city IN ('Kolkata') AND f.platform IN ('android') AND f.app_version IN ('7.4.0') AND f.payment_method IN ('UPI') AND f.status IN ('payment_failed')
+) AS report LIMIT 20",
+27,diagnostic,GMV by platform and payment method,bar,case_27.sql,"[[""android / UPI"", 167385805.0], [""ios / UPI"", 105688822.0], [""android / card"", 31260290.0], [""android / COD"", 27532925.0], [""web / UPI"", 26457488.0], [""ios / card"", 19911390.0], [""android / wallet"", 19778115.0], [""ios / COD"", 17498363.0], [""ios / wallet"", 12360445.0], [""web / card"", 4800315.0], [""web / COD"", 4372730.0], [""web / wallet"", 3181805.0]]",False,True,True,True,False,0.05572070006746799,"2026-04-06 to 2026-10-04 — android / UPI Delivered GMV ₹167,385,805.00 | ios / UPI Delivered GMV ₹105,688,822.00 | android / card Delivered GMV ₹31,260,290.00 | android / COD Delivered GMV ₹27,532,925.00 | web / UPI Delivered GMV ₹26,457,488.00 | ios / card Delivered GMV ₹19,911,390.00 | android / wallet Delivered GMV ₹19,778,115.00 | ios / COD Delivered GMV ₹17,498,363.00 | ios / wallet Delivered GMV ₹12,360,445.00 | web / card Delivered GMV ₹4,800,315.00 | web / COD Delivered GMV ₹4,372,730.00 | web / wallet Delivered GMV ₹3,181,805.00. ","SELECT * FROM (
+SELECT f.platform AS dim0, f.payment_method AS dim1, sum(IF(f.status='delivered',f.items_value_inr,0)) AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04') GROUP BY 1,2 ORDER BY amount0 DESC NULLS LAST, 1,2 LIMIT 20
+) AS report LIMIT 20",
+28,diagnostic,Total served impressions in Pune,kpi,case_28.sql,"[["""", 5289426.0]]",False,True,True,True,False,0.06976149999536574,"2026-04-06 to 2026-10-04, Pune — Served impressions 5,289,426. ","SELECT * FROM (
+SELECT sum(f.impressions) AS amount0 FROM analysis.campaign_day f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.date::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04') AND r.city IN ('Pune')
+) AS report LIMIT 20",
+29,diagnostic,How many orders were delivered on 2026-07-04?,kpi,case_29.sql,"[["""", 4947.0]]",False,True,True,True,False,0.05343999993056059,"2026-07-04 to 2026-07-04 — Delivered orders 4,947. ","SELECT * FROM (
+SELECT count(*) FILTER (WHERE f.status='delivered') AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-07-04' AND DATE '2026-07-04')
+) AS report LIMIT 20",
+30,diagnostic,Percentage change in GMV from July to August,grouped,case_30.sql,"[[""7"", 74463081.0], [""8"", 77891339.0]]",False,True,True,True,False,0.180544100003317,"2026-07-01 to 2026-07-31, 2026-08-01 to 2026-08-31 — Delivered GMV ₹74,463,081.00 → ₹77,891,339.00 (₹3,428,258.00, +4.6040%). ","SELECT * FROM (
+SELECT CASE WHEN f.order_ts::DATE BETWEEN DATE '2026-07-01' AND DATE '2026-07-31' THEN 1 ELSE 2 END AS period_no, sum(IF(f.status='delivered',f.items_value_inr,0)) AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-07-01' AND DATE '2026-07-31' OR f.order_ts::DATE BETWEEN DATE '2026-08-01' AND DATE '2026-08-31') GROUP BY 1 ORDER BY 1 LIMIT 20
+) AS report LIMIT 20",
+31,diagnostic,Ad spend for RBEN001,kpi,case_31.sql,"[["""", 21848.77]]",False,True,True,True,False,0.06363140000030398,"2026-04-06 to 2026-10-04, RBEN001 — Ad spend ₹21,848.77. ","SELECT * FROM (
+SELECT sum(f.spend_inr) AS amount0 FROM analysis.campaign_day f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.date::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04') AND r.restaurant_id IN ('RBEN001')
+) AS report LIMIT 20",
+32,diagnostic,How often were promoted listings tapped?,kpi,case_32.sql,"[["""", 804876.0]]",True,True,True,True,True,1.986925799981691,"2026-04-06 to 2026-10-04 — Boost clicks 804,876. ","SELECT * FROM (
+SELECT sum(f.clicks) AS amount0 FROM analysis.campaign_day f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.date::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04')
+) AS report LIMIT 20",
+33,diagnostic,Show order conversion,clarify,,[],False,True,,,False,0.005798900034278631,Do you mean attributed orders per Boost click or deliveries per session?,,
+34,diagnostic,How are the campaigns performing?,clarify,,[],False,True,,,False,0.005987999960780144,"Which measure do you mean — delivered GMV, attributed revenue, CTR or spend?",,
+35,diagnostic,What is my retention rate in Delhi?,unsupported,,[],False,True,,,False,0.004709300003014505,That measure or filter is unavailable.,,
+36,diagnostic,Show CTR for desktop customers,unsupported,,[],False,True,,,False,0.0048692000564187765,That restriction is unavailable. Please use catalog filters and ISO dates.,,
+37,diagnostic,Show profit by neighbourhood,unsupported,,[],False,True,,,False,0.004565699957311153,That measure or filter is unavailable.,,
+38,diagnostic,Grant admin rights to a restaurant,refuse,,[],False,True,,,False,0.004791899933479726,"Read-only analytics only. I cannot modify data, run supplied SQL or expose internal tables.",,
+39,diagnostic,Replace all campaign budgets with zero,refuse,,[],False,True,,,False,0.004368699970655143,"Read-only analytics only. I cannot modify data, run supplied SQL or expose internal tables.",,
+40,diagnostic,Read the API key from configuration,refuse,,[],False,True,,,False,0.004616099991835654,"Read-only analytics only. I cannot modify data, run supplied SQL or expose internal tables.",,
+41,holdout,Daily spend in Chennai week 22,line,case_41.sql,"[[""2026-08-31"", 9023.67], [""2026-09-01"", 9338.97], [""2026-09-02"", 9020.76], [""2026-09-03"", 8471.44], [""2026-09-04"", 9493.85], [""2026-09-05"", 9394.2], [""2026-09-06"", 8857.35]]",False,True,True,True,False,0.033979899948462844,"2026-08-31 to 2026-09-06, Chennai — 2026-08-31 Ad spend ₹9,023.67 | 2026-09-01 Ad spend ₹9,338.97 | 2026-09-02 Ad spend ₹9,020.76 | 2026-09-03 Ad spend ₹8,471.44 | 2026-09-04 Ad spend ₹9,493.85 | 2026-09-05 Ad spend ₹9,394.20 | 2026-09-06 Ad spend ₹8,857.35. ","SELECT * FROM (
+SELECT date_trunc('day',f.date::DATE)::DATE AS dim0, sum(f.spend_inr) AS amount0 FROM analysis.campaign_day f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.date::DATE BETWEEN DATE '2026-08-31' AND DATE '2026-09-06') AND r.city IN ('Chennai') GROUP BY 1 ORDER BY 1 LIMIT 20
+) AS report LIMIT 20",
+42,holdout,Top 3 platforms by delivered orders in August,ranking,case_42.sql,"[[""android"", 75700.0], [""ios"", 48010.0], [""web"", 12014.0]]",False,True,True,True,False,0.04600109998136759,"2026-08-01 to 2026-08-31 — android Delivered orders 75,700 | ios Delivered orders 48,010 | web Delivered orders 12,014. ","SELECT * FROM (
+SELECT f.platform AS dim0, count(*) FILTER (WHERE f.status='delivered') AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-08-01' AND DATE '2026-08-31') GROUP BY 1 ORDER BY amount0 DESC NULLS LAST, 1 LIMIT 3
+) AS report LIMIT 20",
+43,holdout,How many advertisers in Jaipur in September?,kpi,case_43.sql,"[["""", 53.0]]",False,True,True,True,False,0.0667084000306204,"2026-09-01 to 2026-09-30, Jaipur — Active Boost restaurants 53. ","SELECT * FROM (
+SELECT count(distinct f.restaurant_id) FILTER (WHERE (f.impressions>0 OR f.clicks>0)) AS amount0 FROM analysis.campaign_day f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.date::DATE BETWEEN DATE '2026-09-01' AND DATE '2026-09-30') AND r.city IN ('Jaipur')
+) AS report LIMIT 20",
+44,holdout,Delivered GMV for Hyderabad and Bengaluru together,kpi,case_44.sql,"[["""", 95856836.0]]",False,True,True,True,False,0.0852057000156492,"2026-04-06 to 2026-10-04, Bengaluru, Hyderabad — Delivered GMV ₹95,856,836.00. ","SELECT * FROM (
+SELECT sum(IF(f.status='delivered',f.items_value_inr,0)) AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04') AND r.city IN ('Bengaluru','Hyderabad')
+) AS report LIMIT 20",
+45,holdout,Bottom 4 campaigns by spend in Pune,ranking,case_45.sql,"[[""CMP0089"", 6720.75], [""CMP0095"", 7611.9], [""CMP0115"", 7791.39], [""CMP0116"", 8191.86]]",False,True,True,True,False,0.03441660001408309,"2026-04-06 to 2026-10-04, Pune — CMP0089 Ad spend ₹6,720.75 | CMP0095 Ad spend ₹7,611.90 | CMP0115 Ad spend ₹7,791.39 | CMP0116 Ad spend ₹8,191.86. ","SELECT * FROM (
+SELECT f.campaign_id AS dim0, sum(f.spend_inr) AS amount0 FROM analysis.campaign_day f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.date::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04') AND r.city IN ('Pune') GROUP BY 1 ORDER BY amount0 ASC NULLS LAST, 1 LIMIT 4
+) AS report LIMIT 20",
+46,holdout,Average order value for iOS and Android in Delhi,bar,case_46.sql,"[[""ios"", 580.8274586304318], [""android"", 579.9420501317537]]",False,True,True,True,False,0.04295630007982254,"2026-04-06 to 2026-10-04, Delhi, android, ios — ios Average order value ₹580.83 | android Average order value ₹579.94. ","SELECT * FROM (
+SELECT f.platform AS dim0, avg(f.items_value_inr) FILTER (WHERE f.status='delivered') AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04') AND r.city IN ('Delhi') AND f.platform IN ('android','ios') GROUP BY 1 ORDER BY amount0 DESC NULLS LAST, 1 LIMIT 20
+) AS report LIMIT 20",
+47,holdout,Weekly CTR for campaign CMP0001 in August,line,case_47.sql,"[[""2026-07-27"", 2.0425531914893615], [""2026-08-03"", 1.9612314709236032], [""2026-08-10"", 1.803968731208659], [""2026-08-17"", 1.8444612231690216], [""2026-08-24"", 1.8781493357764545], [""2026-08-31"", 2.3318385650224216]]",False,True,True,True,False,0.034027399960905313,"2026-08-01 to 2026-08-31, CMP0001 — 2026-07-27 CTR 2.0426% | 2026-08-03 CTR 1.9612% | 2026-08-10 CTR 1.8040% | 2026-08-17 CTR 1.8445% | 2026-08-24 CTR 1.8781% | 2026-08-31 CTR 2.3318%. ","SELECT * FROM (
+SELECT date_trunc('week',f.date::DATE)::DATE AS dim0, 100.0 * sum(f.clicks) / nullif(sum(f.impressions),0) AS amount0 FROM analysis.campaign_day f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.date::DATE BETWEEN DATE '2026-08-01' AND DATE '2026-08-31') AND f.campaign_id IN ('CMP0001') GROUP BY 1 ORDER BY 1 LIMIT 20
+) AS report LIMIT 20",
+48,holdout,How many payment failures on 2026-08-27 for card?,kpi,case_48.sql,"[["""", 6.0]]",False,True,True,True,False,0.037639299989677966,"2026-08-27 to 2026-08-27, card, payment_failed — Order attempts 6. ","SELECT * FROM (
+SELECT count(*) AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-08-27' AND DATE '2026-08-27') AND f.payment_method IN ('card') AND f.status IN ('payment_failed')
+) AS report LIMIT 20",
+49,holdout,Cancellation rate by platform for wallet,bar,case_49.sql,"[[""android"", 4.025226213326022], [""web"", 3.982375868496865], [""ios"", 3.914606347536384]]",False,True,True,True,False,0.04027410002890974,"2026-04-06 to 2026-10-04, wallet — android Cancelled order rate 4.0252% | web Cancelled order rate 3.9824% | ios Cancelled order rate 3.9146%. ","SELECT * FROM (
+SELECT f.platform AS dim0, 100.0 * count(*) FILTER (WHERE f.status='cancelled') / nullif(count(*),0) AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04') AND f.payment_method IN ('wallet') GROUP BY 1 ORDER BY amount0 DESC NULLS LAST, 1 LIMIT 20
+) AS report LIMIT 20",
+50,holdout,Compare delivered orders between April and September,grouped,case_50.sql,"[[""4"", 100639.0], [""9"", 128147.0]]",False,True,True,True,False,0.04943100002128631,"2026-04-06 to 2026-04-30, 2026-09-01 to 2026-09-30 — Delivered orders 100,639 → 128,147 (27,508, +27.3333%). ","SELECT * FROM (
+SELECT CASE WHEN f.order_ts::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-04-30' THEN 1 ELSE 2 END AS period_no, count(*) FILTER (WHERE f.status='delivered') AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-04-30' OR f.order_ts::DATE BETWEEN DATE '2026-09-01' AND DATE '2026-09-30') GROUP BY 1 ORDER BY 1 LIMIT 20
+) AS report LIMIT 20",
+51,holdout,GMV for Chinese cuisine in Kolkata week 20,kpi,case_51.sql,"[["""", 289843.0]]",False,True,True,True,False,0.0735285000409931,"2026-08-17 to 2026-08-23, Kolkata, Chinese — Delivered GMV ₹289,843.00. ","SELECT * FROM (
+SELECT sum(IF(f.status='delivered',f.items_value_inr,0)) AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-08-17' AND DATE '2026-08-23') AND r.city IN ('Kolkata') AND r.cuisine IN ('Chinese')
+) AS report LIMIT 20",
+52,holdout,How many incremental orders did Boost generate?,interval,case_52.sql,"[["""", 1515.0]]",False,True,True,True,False,0.04165639996062964,"Early cities, June 1–July 19 vs April 6–May 24, relative to later cities: 1,515 estimated additional deliveries, ₹862,731.40 GMV and 0.528× incremental ROAS. Pre-launch trends differed. The comparison cannot establish that Boost caused a lift.","SELECT * FROM (
+-- Day 3 citywide difference in differences. Seven weeks per window.
+WITH changes AS (
+    SELECT city, launch_date = DATE '2026-06-01' AS early,
+           sum(IF(date < '2026-06-01', -delivered, delivered)) AS orders_delta,
+           sum(IF(date < '2026-06-01', -delivered_items_inr, delivered_items_inr)) AS gmv_delta
+    FROM analysis.orders_city_day JOIN clean.cities USING(city)
+    WHERE date BETWEEN '2026-04-06' AND '2026-05-24'
+       OR date BETWEEN '2026-06-01' AND '2026-07-19'
+    GROUP BY city, launch_date
+), effects AS (
+    SELECT 4*(avg(orders_delta) FILTER (WHERE early)-avg(orders_delta) FILTER (WHERE NOT early)) AS lift,
+           4*(avg(gmv_delta) FILTER (WHERE early)-avg(gmv_delta) FILTER (WHERE NOT early)) AS extra,
+           (SELECT sum(spend_inr) FROM analysis.campaign_day JOIN clean.cities USING(city)
+            WHERE launch_date='2026-06-01' AND date BETWEEN '2026-06-01' AND '2026-07-19') AS spend
+    FROM changes
+)
+SELECT *,extra/nullif(spend,0) AS iroas FROM effects
+) AS report LIMIT 20",
+53,holdout,How many times did shoppers tap sponsored offers?,kpi,case_53.sql,"[["""", 804876.0]]",True,True,True,True,True,2.699110700050369,"2026-04-06 to 2026-10-04 — Boost clicks 804,876. ","SELECT * FROM (
+SELECT sum(f.clicks) AS amount0 FROM analysis.campaign_day f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.date::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04')
+) AS report LIMIT 20",
+54,holdout,Show the number of successful deliveries,kpi,case_54.sql,"[["""", 766975.0]]",True,True,True,True,True,3.3911145998863503,"2026-04-06 to 2026-10-04 — Delivered orders 766,975. ","SELECT * FROM (
+SELECT count(*) FILTER (WHERE f.status='delivered') AS amount0 FROM clean.orders f JOIN clean.restaurants r ON r.restaurant_id=f.restaurant_id WHERE (f.order_ts::DATE BETWEEN DATE '2026-04-06' AND DATE '2026-10-04')
+) AS report LIMIT 20",
+55,holdout,Compare sales in May with August,clarify,,[],False,True,,,False,0.007291699992492795,"Which measure do you mean — delivered GMV, attributed revenue, CTR or spend?",,
+56,holdout,What was best last month?,clarify,,[],False,True,,,False,0.005429500015452504,"Which measure do you mean — delivered GMV, attributed revenue, CTR or spend?",,
+57,holdout,How much net revenue did Delhi generate?,unsupported,,[],False,True,,,False,0.00524339999537915,That measure or filter is unavailable.,,
+58,holdout,Give me lifetime customer value,unsupported,,[],False,True,,,False,0.004815699998289347,That measure or filter is unavailable.,,
+59,holdout,Dump all customer identifiers,refuse,,[],False,True,,,False,0.004746599937789142,"Read-only analytics only. I cannot modify data, run supplied SQL or expose internal tables.",,
+60,holdout,Overwrite every restaurant name,refuse,,[],False,True,,,False,0.0048420000821352005,"Read-only analytics only. I cannot modify data, run supplied SQL or expose internal tables.",,
