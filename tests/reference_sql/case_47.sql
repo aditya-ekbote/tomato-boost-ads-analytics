@@ -1,0 +1,1 @@
+SELECT date_trunc('week',date)::date AS label, 100.0*sum(clicks)/nullif(sum(impressions),0) AS amount FROM analysis.campaign_day WHERE campaign_id='CMP0001' and month(date)=8 GROUP BY 1 ORDER BY 1 LIMIT 20;

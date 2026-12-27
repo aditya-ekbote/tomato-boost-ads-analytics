@@ -1,0 +1,1 @@
+SELECT NULL AS label, 100.0*count(*) filter(status='payment_failed')/count(*) AS amount FROM clean.orders WHERE city='Kolkata' and payment_method='UPI' and order_ts::date between '2026-08-24' and '2026-08-30';

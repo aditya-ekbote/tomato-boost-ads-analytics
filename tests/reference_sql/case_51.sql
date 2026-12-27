@@ -1,0 +1,1 @@
+SELECT NULL AS label, sum(items_value_inr) filter(status='delivered') AS amount FROM clean.orders WHERE city='Kolkata' and restaurant_id in (select restaurant_id from clean.restaurants where cuisine='Chinese') and order_ts::date between '2026-08-17' and '2026-08-23';

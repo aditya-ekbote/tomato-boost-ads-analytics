@@ -1,0 +1,1 @@
+SELECT cuisine AS label, avg(items_value_inr) filter(status='delivered') AS amount FROM clean.orders join clean.restaurants using(restaurant_id) WHERE true GROUP BY 1 ORDER BY 2 desc nulls last,1 LIMIT 4;

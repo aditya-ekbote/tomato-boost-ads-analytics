@@ -1,0 +1,1 @@
+SELECT platform AS label, avg(items_value_inr) filter(status='delivered') AS amount FROM clean.orders WHERE city='Delhi' and platform in ('ios','android') GROUP BY 1 ORDER BY 2 desc nulls last,1 LIMIT 20;

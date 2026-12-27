@@ -1,0 +1,1 @@
+SELECT NULL AS label, sum(items_value_inr) filter(status='delivered') AS amount FROM clean.orders WHERE restaurant_id in (select restaurant_id from clean.restaurants where cuisine='Pizza') and city='Mumbai' and month(order_ts)=7;

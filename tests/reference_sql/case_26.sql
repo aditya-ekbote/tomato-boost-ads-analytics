@@ -1,0 +1,1 @@
+SELECT NULL AS label, count(*) AS amount FROM clean.orders WHERE status='payment_failed' and city='Kolkata' and platform='android' and app_version='7.4.0' and payment_method='UPI' and order_ts::date between '2026-08-24' and '2026-08-30';

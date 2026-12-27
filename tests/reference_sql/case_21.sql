@@ -1,0 +1,1 @@
+SELECT NULL AS label, sum(items_value_inr) filter(status='delivered') AS amount FROM clean.orders WHERE platform='android' and city='Chennai' and order_ts::date between '2026-07-01' and '2026-07-14';
