@@ -1,0 +1,5 @@
+threshold,alerts,repeated,overruns,outside_case,gmv_delay_days,payment_delay_days,peer_delay_days
+2.5,1652,674,1408,1594,1,0,0
+3.0,1501,668,1408,1448,1,0,0
+3.5,1136,461,1084,1091,1,0,0
+4.0,866,299,837,832,1,0,0

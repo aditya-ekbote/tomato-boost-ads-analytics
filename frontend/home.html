@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tomato Boost · Analytics</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f8fb;color:#18283e;font:16px/1.5 "Segoe UI",Arial,sans-serif}
+main,header,footer{width:min(1120px,91%);margin:auto}
+header,footer,.logo,.toplink,.actions{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:24px 0}
+.logo{font-weight:700;gap:8px}
+.logo b{font:italic 900 29px Arial;letter-spacing:-1.6px;color:#c63329}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid #2169d5;outline-offset:4px}
+.toplink{font-size:14px;font-weight:650}
+.toplink:hover,footer a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:6%;padding:5%;background:#162941;color:white;border-radius:22px}
+small{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#ffb4a5}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(32px,4.2vw,54px);letter-spacing:-.045em;line-height:1.07;margin:15px 0}
+p{color:#516278}
+.hero p{color:#d4deea;max-width:49ch}
+.actions{justify-content:start;flex-wrap:wrap;margin-top:25px;font-weight:650;font-size:14px}
+.actions a{border-radius:9px;padding:11px 16px;background:#c9342b}
+.actions a:hover{background:#a72820}
+.actions .secondary{background:transparent;border:1px solid #8092a7}
+.secondary:hover{background:#314961}
+figure{margin:0;padding:24px;background:#233b56;border-radius:15px}
+figcaption{font-weight:650;font-size:17px}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:14px}
+.row b{font-size:21px}
+.track{background:#425872;height:10px;border-radius:6px;margin-top:4px}
+.track div{background:#89dcd0;height:100%;border-radius:inherit;width:99.79%}
+.track .extra{background:#ff9c87;width:17.61%}
+figure p{font-size:13px;margin-top:18px}
+h2{font-size:23px;letter-spacing:-.03em;margin:30px 0 15px}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+nav a{padding:23px;border:1px solid #dce3eb;border-radius:16px;background:white;transition:border-color .15s}
+nav a:hover{border-color:var(--accent);box-shadow:0 5px 18px #1629410a}
+nav svg{padding:9px;border-radius:11px;width:42px;height:42px;background:var(--tint);stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+nav span{float:right;font-size:22px;color:var(--accent)}
+h3{font-size:20px;margin:10px 0 5px;letter-spacing:-.025em}
+nav p{font-size:15px}
+footer{padding:22px 0 32px;font-size:13px;color:#516278;flex-wrap:wrap}
+@media(max-width:800px){.hero,nav{grid-template-columns:1fr;gap:18px}.hero{padding:25px}figure{padding:17px}header{padding:16px 0}.toplink{font-size:12px}.logo b{font-size:23px}.actions a{padding:10px}.actions{gap:8px}nav a{padding:18px}}
+</style>
+<header><div class="logo"><b>tomato</b> Boost</div><a class="toplink" href="/report.pdf">Full report ↗</a></header>
+<main>
+<section class="hero">
+<div>
+<small>Boost Ads Analytics</small>
+<h1>How much demand did Boost create?</h1>
+<p>Boost got credit for nearly ₹3 in sales per ₹1 spent. The rollout estimate was much smaller, and the data can’t rule out zero additional sales.</p>
+<div class="actions"><a href="/executive.pdf">Executive brief · 2 pages</a><a class="secondary" href="/report.pdf">All 15 answers</a></div>
+</div>
+<figure>
+<figcaption>Sales per ₹1 of ad spend</figcaption>
+<div class="row">Attributed sales <b>₹2.99</b></div>
+<div class="track"><div></div></div>
+<div class="row">Estimated additional sales <b>₹0.53</b></div>
+<div class="track"><div class="extra"></div></div>
+<p>Four early cities · 1 June – 19 July 2026<br>95% interval for additional sales: −₹0.33 to ₹1.39.</p>
+</figure>
+</section>
+<h2>Explore the data</h2>
+<nav aria-label="Analytics tools">
+<a href="{{INTERNAL}}/" style="--accent:#bc3026;--tint:#fff0ec">
+<span aria-hidden="true">↗</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M8 16v-5m5 5V5m5 11V8"/></svg>
+<h3>Ads dashboard</h3><p>Compare campaigns, investigate week 21 and explore budgets, forecasts and alerts.</p></a>
+<a href="{{RESTAURANT}}/" style="--accent:#08766b;--tint:#e2f6f1">
+<span aria-hidden="true">↗</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v9h16v-9M2 9l2-6h16l2 6a3.33 3.33 0 0 1-6.66 0 3.34 3.34 0 0 1-6.68 0A3.33 3.33 0 0 1 2 9ZM9 21v-6h6v6"/></svg>
+<h3>Restaurant portal</h3><p>Review one restaurant’s spend, clicks, attributed orders and weekly return.</p></a>
+<a href="{{INTERNAL}}/?view=analyst" style="--accent:#4c55ad;--tint:#eff0ff">
+<span aria-hidden="true">↗</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14q2 0 2 2v11q0 2-2 2H9l-6 4V5q0-2 2-2ZM8 9h8m-8 4h5"/></svg>
+<h3>AI analyst</h3><p>Ask a question in plain English and inspect the answer, chart and SQL.</p></a>
+</nav>
+</main>
+<footer><span>Simulated data · 9 cities · 1,080 restaurants</span><span>6 April – 4 October 2026 · INR</span></footer>
+</html>
