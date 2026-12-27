@@ -22,8 +22,8 @@ def connect():
             "enable_external_access": "false",
             "autoinstall_known_extensions": "false",
             "autoload_known_extensions": "false",
-            "threads": "2",
-            "memory_limit": "768MB",
+            "threads": os.getenv("TOMATO_DB_THREADS", "2"),
+            "memory_limit": os.getenv("TOMATO_DB_MEMORY", "768MB"),
             "max_temp_directory_size": "0B",
         },
     )

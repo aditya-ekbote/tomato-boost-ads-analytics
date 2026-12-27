@@ -26,6 +26,18 @@ def command(env):
 
 if __name__=="__main__":
     os.chdir(ROOT)
+    sys.path.insert(0, str(ROOT))
+    if os.getenv("HF_DATASET_ID"):
+        from backend.snapshot import prepare
+        try:
+            prepare()
+        except RuntimeError as error:
+            sys.exit(str(error))
+        os.environ.pop("HF_TOKEN", None)
+        os.environ.pop("HF_DATASET_ID", None)
+    if os.getenv("RAILWAY_PROJECT_ID") or os.getenv("RAILWAY_ENVIRONMENT_ID"):
+        os.environ.setdefault("TOMATO_RATE_PER_MINUTE", "60")
+        os.environ.setdefault("TOMATO_HOST", "0.0.0.0")
     if not Path(os.environ.get("TOMATO_DB_PATH") or "database/tomato.duckdb").is_file():
         sys.exit("Mount the approved DuckDB snapshot before startup.")
     args=command(os.environ)

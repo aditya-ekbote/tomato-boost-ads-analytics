@@ -1,4 +1,7 @@
 import os
+from collections import deque
+from time import monotonic
+from threading import Lock
 from html import escape
 from urllib.parse import urlsplit
 from pathlib import Path
@@ -13,6 +16,50 @@ from .agent import ask
 
 app = FastAPI(title="Tomato Boost Analyst")
 ROOT = Path(__file__).resolve().parents[1]
+
+
+class AnalystLimit:
+    """One shared rolling limit per process. No reliance on forwarded client IPs."""
+
+    def __init__(self, app, limit):
+        self.app = app
+        self.limit = limit
+        self.recent = deque()
+        self.lock = Lock()
+        self.active = 0
+
+    async def __call__(self, scope, receive, send):
+        if (scope["type"] != "http" or scope["method"] != "POST"
+                or scope["path"].rstrip("/") not in ("/api/ask", "/api/visualize")):
+            return await self.app(scope, receive, send)
+        with self.lock:
+            now = monotonic()
+            while self.recent and self.recent[0] <= now - 60:
+                self.recent.popleft()
+            if len(self.recent) >= self.limit:
+                retry = int(60 - (now - self.recent[0])) + 1
+            elif self.active >= 2:
+                retry = 3
+            else:
+                retry = 0
+                self.active += 1
+                self.recent.append(now)
+        if retry:
+            response = JSONResponse(
+                {"answer": "The analyst is busy. Please retry shortly.", "value": None, "sql": None},
+                status_code=429, headers={"Retry-After": str(retry), "Cache-Control": "no-store"},
+            )
+            return await response(scope, receive, send)
+        try:
+            await self.app(scope, receive, send)
+        finally:
+            with self.lock:
+                self.active -= 1
+
+
+rate = int(os.getenv("TOMATO_RATE_PER_MINUTE", "0"))
+if rate > 0:
+    app.add_middleware(AnalystLimit, limit=rate)
 
 
 @app.get("/", response_class=HTMLResponse, include_in_schema=False)
