@@ -1,0 +1,1081 @@
+city,launch_date,restaurant_id,name,cuisine,rating,avg_item_price,first_ad,ran_ever,ran_in_test,weeks_present,pre_attempts,post_attempts
+Ahmedabad,2026-07-27,RAHM000,Ahm Chinese Kitchen 0,Chinese,3.20000000,377.00000000,,False,False,26,169,191
+Ahmedabad,2026-07-27,RAHM001,Ahm Healthy Kitchen 1,Healthy,4.10000000,327.00000000,2026-08-05,True,False,26,250,266
+Ahmedabad,2026-07-27,RAHM002,Ahm Healthy Kitchen 2,Healthy,3.70000000,429.00000000,,False,False,26,215,181
+Ahmedabad,2026-07-27,RAHM003,Ahm Healthy Kitchen 3,Healthy,4.10000000,347.00000000,2026-07-29,True,False,26,393,393
+Ahmedabad,2026-07-27,RAHM004,Ahm Healthy Kitchen 4,Healthy,4.90000000,361.00000000,2026-08-13,True,False,26,235,278
+Ahmedabad,2026-07-27,RAHM005,Ahm Biryani Kitchen 5,Biryani,4.40000000,414.00000000,2026-08-06,True,False,26,263,253
+Ahmedabad,2026-07-27,RAHM006,Ahm South Indian Kitchen 6,South Indian,4.00000000,290.00000000,,False,False,26,123,121
+Ahmedabad,2026-07-27,RAHM007,Ahm North Indian Kitchen 7,North Indian,4.50000000,401.00000000,2026-07-27,True,False,26,501,423
+Ahmedabad,2026-07-27,RAHM008,Ahm Desserts Kitchen 8,Desserts,4.10000000,201.00000000,2026-07-31,True,False,26,261,265
+Ahmedabad,2026-07-27,RAHM009,Ahm Pizza Kitchen 9,Pizza,3.80000000,535.00000000,,False,False,26,154,168
+Ahmedabad,2026-07-27,RAHM010,Ahm North Indian Kitchen 10,North Indian,3.70000000,374.00000000,,False,False,26,84,99
+Ahmedabad,2026-07-27,RAHM011,Ahm Healthy Kitchen 11,Healthy,4.50000000,371.00000000,2026-08-10,True,False,26,222,220
+Ahmedabad,2026-07-27,RAHM012,Ahm South Indian Kitchen 12,South Indian,3.70000000,227.00000000,,False,False,26,129,111
+Ahmedabad,2026-07-27,RAHM013,Ahm North Indian Kitchen 13,North Indian,4.10000000,386.00000000,2026-07-26,True,False,26,201,172
+Ahmedabad,2026-07-27,RAHM014,Ahm North Indian Kitchen 14,North Indian,3.50000000,290.00000000,,False,False,26,204,236
+Ahmedabad,2026-07-27,RAHM015,Ahm Street Food Kitchen 15,Street Food,3.90000000,179.00000000,,False,False,26,205,193
+Ahmedabad,2026-07-27,RAHM016,Ahm South Indian Kitchen 16,South Indian,4.20000000,230.00000000,2026-08-07,True,False,26,147,137
+Ahmedabad,2026-07-27,RAHM017,Ahm Desserts Kitchen 17,Desserts,3.60000000,249.00000000,,False,False,26,145,119
+Ahmedabad,2026-07-27,RAHM018,Ahm Biryani Kitchen 18,Biryani,3.90000000,405.00000000,2026-07-30,True,False,26,326,339
+Ahmedabad,2026-07-27,RAHM019,Ahm North Indian Kitchen 19,North Indian,4.20000000,342.00000000,2026-08-02,True,False,26,101,100
+Ahmedabad,2026-07-27,RAHM020,Ahm Healthy Kitchen 20,Healthy,3.80000000,358.00000000,,False,False,26,73,68
+Ahmedabad,2026-07-27,RAHM021,Ahm Chinese Kitchen 21,Chinese,4.30000000,291.00000000,,False,False,26,214,187
+Ahmedabad,2026-07-27,RAHM022,Ahm North Indian Kitchen 22,North Indian,4.50000000,392.00000000,,False,False,26,295,294
+Ahmedabad,2026-07-27,RAHM023,Ahm Desserts Kitchen 23,Desserts,4.30000000,231.00000000,,False,False,26,605,620
+Ahmedabad,2026-07-27,RAHM024,Ahm Desserts Kitchen 24,Desserts,3.60000000,194.00000000,2026-08-01,True,False,26,85,98
+Ahmedabad,2026-07-27,RAHM025,Ahm Street Food Kitchen 25,Street Food,4.10000000,198.00000000,2026-07-27,True,False,26,136,169
+Ahmedabad,2026-07-27,RAHM026,Ahm Desserts Kitchen 26,Desserts,3.40000000,252.00000000,,False,False,26,184,174
+Ahmedabad,2026-07-27,RAHM027,Ahm Desserts Kitchen 27,Desserts,4.40000000,216.00000000,,False,False,26,387,358
+Ahmedabad,2026-07-27,RAHM028,Ahm Biryani Kitchen 28,Biryani,3.60000000,478.00000000,,False,False,26,196,183
+Ahmedabad,2026-07-27,RAHM029,Ahm South Indian Kitchen 29,South Indian,3.90000000,262.00000000,,False,False,26,59,89
+Ahmedabad,2026-07-27,RAHM030,Ahm Biryani Kitchen 30,Biryani,3.80000000,465.00000000,,False,False,26,163,194
+Ahmedabad,2026-07-27,RAHM031,Ahm Street Food Kitchen 31,Street Food,4.20000000,208.00000000,2026-07-28,True,False,26,511,556
+Ahmedabad,2026-07-27,RAHM032,Ahm North Indian Kitchen 32,North Indian,4.40000000,423.00000000,2026-08-16,True,False,26,71,71
+Ahmedabad,2026-07-27,RAHM033,Ahm Pizza Kitchen 33,Pizza,4.00000000,371.00000000,,False,False,26,174,178
+Ahmedabad,2026-07-27,RAHM034,Ahm South Indian Kitchen 34,South Indian,4.10000000,268.00000000,2026-08-08,True,False,26,93,111
+Ahmedabad,2026-07-27,RAHM035,Ahm Pizza Kitchen 35,Pizza,4.30000000,382.00000000,2026-08-04,True,False,26,333,316
+Ahmedabad,2026-07-27,RAHM036,Ahm Healthy Kitchen 36,Healthy,3.40000000,467.00000000,,False,False,26,127,142
+Ahmedabad,2026-07-27,RAHM037,Ahm North Indian Kitchen 37,North Indian,4.10000000,299.00000000,,False,False,26,721,714
+Ahmedabad,2026-07-27,RAHM038,Ahm Healthy Kitchen 38,Healthy,4.50000000,347.00000000,2026-07-28,True,False,26,155,178
+Ahmedabad,2026-07-27,RAHM039,Ahm Street Food Kitchen 39,Street Food,3.70000000,212.00000000,,False,False,26,123,95
+Ahmedabad,2026-07-27,RAHM040,Ahm South Indian Kitchen 40,South Indian,4.40000000,218.00000000,2026-08-07,True,False,26,114,101
+Ahmedabad,2026-07-27,RAHM041,Ahm Desserts Kitchen 41,Desserts,3.40000000,212.00000000,,False,False,26,106,117
+Ahmedabad,2026-07-27,RAHM042,Ahm South Indian Kitchen 42,South Indian,4.20000000,234.00000000,,False,False,26,416,422
+Ahmedabad,2026-07-27,RAHM043,Ahm Street Food Kitchen 43,Street Food,3.10000000,206.00000000,,False,False,26,36,41
+Ahmedabad,2026-07-27,RAHM044,Ahm Desserts Kitchen 44,Desserts,4.10000000,232.00000000,,False,False,26,166,131
+Ahmedabad,2026-07-27,RAHM045,Ahm Desserts Kitchen 45,Desserts,3.40000000,256.00000000,,False,False,26,97,92
+Ahmedabad,2026-07-27,RAHM046,Ahm Desserts Kitchen 46,Desserts,4.20000000,256.00000000,2026-08-05,True,False,26,146,145
+Ahmedabad,2026-07-27,RAHM047,Ahm South Indian Kitchen 47,South Indian,3.50000000,268.00000000,,False,False,26,239,248
+Ahmedabad,2026-07-27,RAHM048,Ahm Pizza Kitchen 48,Pizza,3.70000000,403.00000000,,False,False,26,170,177
+Ahmedabad,2026-07-27,RAHM049,Ahm Healthy Kitchen 49,Healthy,3.80000000,394.00000000,,False,False,26,68,91
+Ahmedabad,2026-07-27,RAHM050,Ahm Desserts Kitchen 50,Desserts,3.60000000,204.00000000,2026-08-05,True,False,26,251,225
+Ahmedabad,2026-07-27,RAHM051,Ahm Chinese Kitchen 51,Chinese,3.90000000,310.00000000,,False,False,26,133,126
+Ahmedabad,2026-07-27,RAHM052,Ahm Chinese Kitchen 52,Chinese,3.90000000,305.00000000,2026-08-14,True,False,26,106,119
+Ahmedabad,2026-07-27,RAHM053,Ahm South Indian Kitchen 53,South Indian,4.30000000,204.00000000,2026-07-25,True,False,26,362,323
+Ahmedabad,2026-07-27,RAHM054,Ahm North Indian Kitchen 54,North Indian,4.30000000,317.00000000,2026-08-09,True,False,26,472,496
+Ahmedabad,2026-07-27,RAHM055,Ahm Healthy Kitchen 55,Healthy,3.80000000,351.00000000,,False,False,26,158,138
+Ahmedabad,2026-07-27,RAHM056,Ahm Street Food Kitchen 56,Street Food,3.70000000,196.00000000,,False,False,26,317,303
+Ahmedabad,2026-07-27,RAHM057,Ahm Healthy Kitchen 57,Healthy,4.00000000,397.00000000,2026-08-06,True,False,26,401,438
+Ahmedabad,2026-07-27,RAHM058,Ahm Healthy Kitchen 58,Healthy,4.20000000,348.00000000,2026-07-26,True,False,26,189,215
+Ahmedabad,2026-07-27,RAHM059,Ahm South Indian Kitchen 59,South Indian,4.10000000,205.00000000,,False,False,26,130,134
+Ahmedabad,2026-07-27,RAHM060,Ahm Biryani Kitchen 60,Biryani,3.30000000,473.00000000,,False,False,26,47,44
+Ahmedabad,2026-07-27,RAHM061,Ahm Biryani Kitchen 61,Biryani,4.10000000,366.00000000,,False,False,26,184,197
+Ahmedabad,2026-07-27,RAHM062,Ahm North Indian Kitchen 62,North Indian,3.70000000,430.00000000,,False,False,26,304,329
+Ahmedabad,2026-07-27,RAHM063,Ahm Pizza Kitchen 63,Pizza,4.00000000,448.00000000,,False,False,26,250,254
+Ahmedabad,2026-07-27,RAHM064,Ahm Pizza Kitchen 64,Pizza,4.20000000,443.00000000,2026-07-26,True,False,26,458,462
+Ahmedabad,2026-07-27,RAHM065,Ahm Street Food Kitchen 65,Street Food,3.80000000,191.00000000,,False,False,26,241,233
+Ahmedabad,2026-07-27,RAHM066,Ahm North Indian Kitchen 66,North Indian,4.30000000,313.00000000,,False,False,26,125,115
+Ahmedabad,2026-07-27,RAHM067,Ahm Biryani Kitchen 67,Biryani,4.80000000,379.00000000,2026-08-09,True,False,26,248,251
+Ahmedabad,2026-07-27,RAHM068,Ahm South Indian Kitchen 68,South Indian,3.90000000,293.00000000,,False,False,26,96,112
+Ahmedabad,2026-07-27,RAHM069,Ahm North Indian Kitchen 69,North Indian,4.10000000,357.00000000,2026-07-28,True,False,26,52,65
+Ahmedabad,2026-07-27,RAHM070,Ahm Biryani Kitchen 70,Biryani,4.20000000,369.00000000,,False,False,26,300,315
+Ahmedabad,2026-07-27,RAHM071,Ahm North Indian Kitchen 71,North Indian,3.70000000,397.00000000,,False,False,26,181,180
+Ahmedabad,2026-07-27,RAHM072,Ahm Healthy Kitchen 72,Healthy,4.20000000,402.00000000,2026-08-01,True,False,26,163,143
+Ahmedabad,2026-07-27,RAHM073,Ahm Chinese Kitchen 73,Chinese,4.40000000,378.00000000,,False,False,26,288,291
+Ahmedabad,2026-07-27,RAHM074,Ahm Pizza Kitchen 74,Pizza,3.70000000,524.00000000,,False,False,26,148,163
+Ahmedabad,2026-07-27,RAHM075,Ahm Desserts Kitchen 75,Desserts,3.50000000,237.00000000,,False,False,26,183,187
+Ahmedabad,2026-07-27,RAHM076,Ahm Chinese Kitchen 76,Chinese,4.30000000,326.00000000,2026-08-04,True,False,26,396,453
+Ahmedabad,2026-07-27,RAHM077,Ahm Street Food Kitchen 77,Street Food,4.20000000,169.00000000,2026-08-15,True,False,26,163,148
+Ahmedabad,2026-07-27,RAHM078,Ahm Street Food Kitchen 78,Street Food,4.10000000,179.00000000,2026-08-12,True,False,26,108,133
+Ahmedabad,2026-07-27,RAHM079,Ahm North Indian Kitchen 79,North Indian,3.40000000,299.00000000,,False,False,26,121,124
+Ahmedabad,2026-07-27,RAHM080,Ahm Pizza Kitchen 80,Pizza,4.80000000,469.00000000,2026-07-31,True,False,26,142,151
+Ahmedabad,2026-07-27,RAHM081,Ahm Street Food Kitchen 81,Street Food,4.20000000,184.00000000,2026-07-30,True,False,26,298,341
+Ahmedabad,2026-07-27,RAHM082,Ahm Biryani Kitchen 82,Biryani,4.00000000,336.00000000,,False,False,26,133,123
+Ahmedabad,2026-07-27,RAHM083,Ahm Biryani Kitchen 83,Biryani,4.00000000,392.00000000,2026-08-02,True,False,26,155,169
+Ahmedabad,2026-07-27,RAHM084,Ahm Healthy Kitchen 84,Healthy,4.50000000,315.00000000,2026-07-27,True,False,26,276,283
+Ahmedabad,2026-07-27,RAHM085,Ahm Street Food Kitchen 85,Street Food,4.30000000,174.00000000,2026-07-29,True,False,26,126,125
+Ahmedabad,2026-07-27,RAHM086,Ahm Chinese Kitchen 86,Chinese,3.80000000,388.00000000,,False,False,26,100,98
+Ahmedabad,2026-07-27,RAHM087,Ahm Pizza Kitchen 87,Pizza,3.50000000,461.00000000,,False,False,26,56,57
+Ahmedabad,2026-07-27,RAHM088,Ahm Chinese Kitchen 88,Chinese,3.40000000,387.00000000,,False,False,26,93,100
+Ahmedabad,2026-07-27,RAHM089,Ahm Street Food Kitchen 89,Street Food,4.10000000,149.00000000,,False,False,26,109,105
+Ahmedabad,2026-07-27,RAHM090,Ahm Chinese Kitchen 90,Chinese,4.20000000,363.00000000,,False,False,26,117,119
+Ahmedabad,2026-07-27,RAHM091,Ahm Street Food Kitchen 91,Street Food,4.60000000,196.00000000,,False,False,26,189,184
+Ahmedabad,2026-07-27,RAHM092,Ahm Biryani Kitchen 92,Biryani,4.30000000,410.00000000,,False,False,26,160,157
+Ahmedabad,2026-07-27,RAHM093,Ahm Biryani Kitchen 93,Biryani,4.30000000,342.00000000,2026-08-10,True,False,26,241,248
+Ahmedabad,2026-07-27,RAHM094,Ahm Chinese Kitchen 94,Chinese,3.90000000,344.00000000,2026-08-09,True,False,26,119,115
+Ahmedabad,2026-07-27,RAHM095,Ahm Desserts Kitchen 95,Desserts,3.90000000,199.00000000,,False,False,26,94,98
+Ahmedabad,2026-07-27,RAHM096,Ahm Chinese Kitchen 96,Chinese,3.60000000,293.00000000,2026-08-05,True,False,26,116,97
+Ahmedabad,2026-07-27,RAHM097,Ahm Pizza Kitchen 97,Pizza,4.70000000,532.00000000,2026-08-05,True,False,26,178,166
+Ahmedabad,2026-07-27,RAHM098,Ahm Healthy Kitchen 98,Healthy,3.70000000,332.00000000,,False,False,26,75,96
+Ahmedabad,2026-07-27,RAHM099,Ahm Desserts Kitchen 99,Desserts,4.20000000,178.00000000,2026-08-09,True,False,26,451,449
+Ahmedabad,2026-07-27,RAHM100,Ahm Healthy Kitchen 100,Healthy,3.70000000,340.00000000,,False,False,26,159,140
+Ahmedabad,2026-07-27,RAHM101,Ahm Biryani Kitchen 101,Biryani,4.00000000,377.00000000,,False,False,26,228,229
+Ahmedabad,2026-07-27,RAHM102,Ahm Pizza Kitchen 102,Pizza,3.90000000,536.00000000,,False,False,26,165,139
+Ahmedabad,2026-07-27,RAHM103,Ahm Biryani Kitchen 103,Biryani,4.50000000,422.00000000,2026-08-08,True,False,26,192,226
+Ahmedabad,2026-07-27,RAHM104,Ahm Healthy Kitchen 104,Healthy,3.60000000,424.00000000,,False,False,26,108,115
+Ahmedabad,2026-07-27,RAHM105,Ahm North Indian Kitchen 105,North Indian,3.90000000,343.00000000,2026-07-29,True,False,26,112,94
+Ahmedabad,2026-07-27,RAHM106,Ahm Chinese Kitchen 106,Chinese,4.10000000,334.00000000,2026-08-02,True,False,26,541,568
+Ahmedabad,2026-07-27,RAHM107,Ahm Pizza Kitchen 107,Pizza,4.10000000,414.00000000,,False,False,26,201,190
+Ahmedabad,2026-07-27,RAHM108,Ahm South Indian Kitchen 108,South Indian,4.50000000,248.00000000,,False,False,26,638,566
+Ahmedabad,2026-07-27,RAHM109,Ahm North Indian Kitchen 109,North Indian,4.50000000,430.00000000,2026-08-05,True,False,26,279,257
+Ahmedabad,2026-07-27,RAHM110,Ahm Healthy Kitchen 110,Healthy,3.50000000,430.00000000,,False,False,26,109,120
+Ahmedabad,2026-07-27,RAHM111,Ahm Healthy Kitchen 111,Healthy,4.00000000,350.00000000,,False,False,26,188,203
+Ahmedabad,2026-07-27,RAHM112,Ahm Street Food Kitchen 112,Street Food,3.50000000,169.00000000,,False,False,26,135,143
+Ahmedabad,2026-07-27,RAHM113,Ahm Pizza Kitchen 113,Pizza,3.70000000,367.00000000,,False,False,26,169,158
+Ahmedabad,2026-07-27,RAHM114,Ahm Desserts Kitchen 114,Desserts,4.50000000,246.00000000,2026-08-03,True,False,26,172,182
+Ahmedabad,2026-07-27,RAHM115,Ahm Desserts Kitchen 115,Desserts,4.30000000,250.00000000,,False,False,26,89,83
+Ahmedabad,2026-07-27,RAHM116,Ahm Desserts Kitchen 116,Desserts,4.20000000,241.00000000,2026-08-15,True,False,26,301,299
+Ahmedabad,2026-07-27,RAHM117,Ahm Healthy Kitchen 117,Healthy,3.30000000,416.00000000,,False,False,26,106,88
+Ahmedabad,2026-07-27,RAHM118,Ahm Desserts Kitchen 118,Desserts,3.80000000,182.00000000,,False,False,26,102,117
+Ahmedabad,2026-07-27,RAHM119,Ahm Desserts Kitchen 119,Desserts,3.80000000,239.00000000,,False,False,26,123,135
+Bengaluru,2026-06-01,RBEN000,Ben South Indian Kitchen 0,South Indian,3.50000000,235.00000000,,False,False,26,133,143
+Bengaluru,2026-06-01,RBEN001,Ben Pizza Kitchen 1,Pizza,4.20000000,432.00000000,2026-06-05,True,True,26,148,191
+Bengaluru,2026-06-01,RBEN002,Ben Biryani Kitchen 2,Biryani,4.10000000,445.00000000,,False,False,26,155,149
+Bengaluru,2026-06-01,RBEN003,Ben North Indian Kitchen 3,North Indian,4.00000000,306.00000000,2026-06-12,True,True,26,151,195
+Bengaluru,2026-06-01,RBEN004,Ben South Indian Kitchen 4,South Indian,3.60000000,255.00000000,,False,False,26,201,205
+Bengaluru,2026-06-01,RBEN005,Ben Street Food Kitchen 5,Street Food,3.70000000,208.00000000,2026-06-15,True,True,26,40,53
+Bengaluru,2026-06-01,RBEN006,Ben Pizza Kitchen 6,Pizza,4.10000000,532.00000000,,False,False,26,225,209
+Bengaluru,2026-06-01,RBEN007,Ben Desserts Kitchen 7,Desserts,3.50000000,243.00000000,,False,False,26,85,98
+Bengaluru,2026-06-01,RBEN008,Ben Chinese Kitchen 8,Chinese,4.30000000,339.00000000,2026-06-21,True,True,26,45,42
+Bengaluru,2026-06-01,RBEN009,Ben North Indian Kitchen 9,North Indian,3.50000000,363.00000000,,False,False,26,151,173
+Bengaluru,2026-06-01,RBEN010,Ben Pizza Kitchen 10,Pizza,3.80000000,483.00000000,,False,False,26,100,112
+Bengaluru,2026-06-01,RBEN011,Ben Chinese Kitchen 11,Chinese,4.10000000,338.00000000,,False,False,26,150,173
+Bengaluru,2026-06-01,RBEN012,Ben Chinese Kitchen 12,Chinese,3.90000000,375.00000000,2026-06-02,True,True,26,234,260
+Bengaluru,2026-06-01,RBEN013,Ben Biryani Kitchen 13,Biryani,3.90000000,340.00000000,,False,False,26,72,74
+Bengaluru,2026-06-01,RBEN014,Ben North Indian Kitchen 14,North Indian,4.30000000,371.00000000,2026-06-05,True,True,26,359,367
+Bengaluru,2026-06-01,RBEN015,Ben Healthy Kitchen 15,Healthy,4.30000000,444.00000000,2026-06-17,True,True,26,129,129
+Bengaluru,2026-06-01,RBEN016,Ben Chinese Kitchen 16,Chinese,4.00000000,293.00000000,2026-06-05,True,True,26,259,317
+Bengaluru,2026-06-01,RBEN017,Ben North Indian Kitchen 17,North Indian,4.00000000,304.00000000,,False,False,26,475,474
+Bengaluru,2026-06-01,RBEN018,Ben Biryani Kitchen 18,Biryani,3.90000000,413.00000000,,False,False,26,242,235
+Bengaluru,2026-06-01,RBEN019,Ben Desserts Kitchen 19,Desserts,3.90000000,186.00000000,,False,False,26,161,161
+Bengaluru,2026-06-01,RBEN020,Ben Biryani Kitchen 20,Biryani,3.80000000,385.00000000,,False,False,26,104,112
+Bengaluru,2026-06-01,RBEN021,Ben Healthy Kitchen 21,Healthy,4.00000000,408.00000000,,False,False,26,152,140
+Bengaluru,2026-06-01,RBEN022,Ben Street Food Kitchen 22,Street Food,4.00000000,197.00000000,,False,False,26,347,303
+Bengaluru,2026-06-01,RBEN023,Ben North Indian Kitchen 23,North Indian,4.20000000,292.00000000,2026-06-17,True,True,26,173,196
+Bengaluru,2026-06-01,RBEN024,Ben Desserts Kitchen 24,Desserts,3.80000000,196.00000000,,False,False,26,185,160
+Bengaluru,2026-06-01,RBEN025,Ben Street Food Kitchen 25,Street Food,3.60000000,211.00000000,,False,False,26,36,31
+Bengaluru,2026-06-01,RBEN026,Ben Street Food Kitchen 26,Street Food,3.60000000,208.00000000,,False,False,26,553,545
+Bengaluru,2026-06-01,RBEN027,Ben Desserts Kitchen 27,Desserts,3.90000000,178.00000000,2026-06-19,True,True,26,85,67
+Bengaluru,2026-06-01,RBEN028,Ben South Indian Kitchen 28,South Indian,4.20000000,240.00000000,2026-06-07,True,True,26,133,159
+Bengaluru,2026-06-01,RBEN029,Ben Healthy Kitchen 29,Healthy,4.00000000,409.00000000,,False,False,26,124,119
+Bengaluru,2026-06-01,RBEN030,Ben Desserts Kitchen 30,Desserts,4.30000000,226.00000000,,False,False,26,135,126
+Bengaluru,2026-06-01,RBEN031,Ben Street Food Kitchen 31,Street Food,3.90000000,189.00000000,2026-06-17,True,True,26,198,204
+Bengaluru,2026-06-01,RBEN032,Ben Chinese Kitchen 32,Chinese,3.70000000,311.00000000,,False,False,26,367,380
+Bengaluru,2026-06-01,RBEN033,Ben Healthy Kitchen 33,Healthy,4.40000000,437.00000000,,False,False,26,510,521
+Bengaluru,2026-06-01,RBEN034,Ben South Indian Kitchen 34,South Indian,4.00000000,248.00000000,,False,False,26,109,95
+Bengaluru,2026-06-01,RBEN035,Ben Pizza Kitchen 35,Pizza,3.80000000,432.00000000,,False,False,26,100,126
+Bengaluru,2026-06-01,RBEN036,Ben Desserts Kitchen 36,Desserts,3.50000000,236.00000000,,False,False,26,119,130
+Bengaluru,2026-06-01,RBEN037,Ben Healthy Kitchen 37,Healthy,3.90000000,381.00000000,2026-06-17,True,True,26,237,252
+Bengaluru,2026-06-01,RBEN038,Ben Biryani Kitchen 38,Biryani,4.10000000,410.00000000,,False,False,26,229,209
+Bengaluru,2026-06-01,RBEN039,Ben Chinese Kitchen 39,Chinese,4.10000000,350.00000000,,False,False,26,232,225
+Bengaluru,2026-06-01,RBEN040,Ben Biryani Kitchen 40,Biryani,4.10000000,417.00000000,,False,False,26,66,65
+Bengaluru,2026-06-01,RBEN041,Ben South Indian Kitchen 41,South Indian,4.10000000,257.00000000,2026-06-02,True,True,26,194,229
+Bengaluru,2026-06-01,RBEN042,Ben Chinese Kitchen 42,Chinese,3.90000000,278.00000000,,False,False,26,325,357
+Bengaluru,2026-06-01,RBEN043,Ben Pizza Kitchen 43,Pizza,3.90000000,403.00000000,,False,False,26,59,77
+Bengaluru,2026-06-01,RBEN044,Ben Desserts Kitchen 44,Desserts,4.20000000,202.00000000,2026-06-03,True,True,26,256,306
+Bengaluru,2026-06-01,RBEN045,Ben Street Food Kitchen 45,Street Food,4.30000000,147.00000000,2026-06-17,True,True,26,273,253
+Bengaluru,2026-06-01,RBEN046,Ben South Indian Kitchen 46,South Indian,3.70000000,282.00000000,,False,False,26,136,136
+Bengaluru,2026-06-01,RBEN047,Ben Desserts Kitchen 47,Desserts,4.00000000,245.00000000,,False,False,26,274,256
+Bengaluru,2026-06-01,RBEN048,Ben Street Food Kitchen 48,Street Food,4.30000000,213.00000000,,False,False,26,231,190
+Bengaluru,2026-06-01,RBEN049,Ben Street Food Kitchen 49,Street Food,3.50000000,193.00000000,,False,False,26,140,150
+Bengaluru,2026-06-01,RBEN050,Ben Pizza Kitchen 50,Pizza,3.20000000,364.00000000,,False,False,26,109,77
+Bengaluru,2026-06-01,RBEN051,Ben Biryani Kitchen 51,Biryani,4.00000000,495.00000000,,False,False,26,125,158
+Bengaluru,2026-06-01,RBEN052,Ben South Indian Kitchen 52,South Indian,4.40000000,235.00000000,2026-06-05,True,True,26,181,192
+Bengaluru,2026-06-01,RBEN053,Ben Biryani Kitchen 53,Biryani,4.40000000,369.00000000,2026-06-15,True,True,26,155,177
+Bengaluru,2026-06-01,RBEN054,Ben Healthy Kitchen 54,Healthy,3.80000000,418.00000000,2026-06-13,True,True,26,148,163
+Bengaluru,2026-06-01,RBEN055,Ben North Indian Kitchen 55,North Indian,3.40000000,408.00000000,,False,False,26,91,102
+Bengaluru,2026-06-01,RBEN056,Ben North Indian Kitchen 56,North Indian,4.20000000,385.00000000,2026-06-15,True,True,26,126,126
+Bengaluru,2026-06-01,RBEN057,Ben North Indian Kitchen 57,North Indian,3.40000000,322.00000000,2026-06-19,True,True,26,50,56
+Bengaluru,2026-06-01,RBEN058,Ben Desserts Kitchen 58,Desserts,4.00000000,176.00000000,,False,False,26,58,66
+Bengaluru,2026-06-01,RBEN059,Ben Chinese Kitchen 59,Chinese,3.70000000,272.00000000,,False,False,26,40,46
+Bengaluru,2026-06-01,RBEN060,Ben Chinese Kitchen 60,Chinese,3.90000000,327.00000000,,False,False,26,178,175
+Bengaluru,2026-06-01,RBEN061,Ben Chinese Kitchen 61,Chinese,3.70000000,272.00000000,,False,False,26,282,317
+Bengaluru,2026-06-01,RBEN062,Ben Biryani Kitchen 62,Biryani,3.60000000,483.00000000,,False,False,26,312,283
+Bengaluru,2026-06-01,RBEN063,Ben Pizza Kitchen 63,Pizza,3.30000000,510.00000000,,False,False,26,96,76
+Bengaluru,2026-06-01,RBEN064,Ben Biryani Kitchen 64,Biryani,4.30000000,352.00000000,2026-06-10,True,True,26,246,274
+Bengaluru,2026-06-01,RBEN065,Ben Pizza Kitchen 65,Pizza,3.80000000,364.00000000,,False,False,26,108,110
+Bengaluru,2026-06-01,RBEN066,Ben Biryani Kitchen 66,Biryani,4.10000000,411.00000000,2026-06-11,True,True,26,270,283
+Bengaluru,2026-06-01,RBEN067,Ben Pizza Kitchen 67,Pizza,3.80000000,386.00000000,2026-06-11,True,True,26,142,123
+Bengaluru,2026-06-01,RBEN068,Ben South Indian Kitchen 68,South Indian,4.30000000,291.00000000,2026-06-13,True,True,26,405,385
+Bengaluru,2026-06-01,RBEN069,Ben South Indian Kitchen 69,South Indian,3.90000000,272.00000000,,False,False,26,69,69
+Bengaluru,2026-06-01,RBEN070,Ben Pizza Kitchen 70,Pizza,4.10000000,536.00000000,,False,False,26,180,172
+Bengaluru,2026-06-01,RBEN071,Ben Biryani Kitchen 71,Biryani,3.90000000,413.00000000,,False,False,26,612,606
+Bengaluru,2026-06-01,RBEN072,Ben Desserts Kitchen 72,Desserts,3.70000000,230.00000000,,False,False,26,169,167
+Bengaluru,2026-06-01,RBEN073,Ben Chinese Kitchen 73,Chinese,3.90000000,364.00000000,2026-06-09,True,True,26,186,201
+Bengaluru,2026-06-01,RBEN074,Ben Biryani Kitchen 74,Biryani,3.80000000,471.00000000,,False,False,26,406,445
+Bengaluru,2026-06-01,RBEN075,Ben Healthy Kitchen 75,Healthy,4.00000000,379.00000000,,False,False,26,130,143
+Bengaluru,2026-06-01,RBEN076,Ben North Indian Kitchen 76,North Indian,3.70000000,304.00000000,,False,False,26,87,90
+Bengaluru,2026-06-01,RBEN077,Ben Healthy Kitchen 77,Healthy,4.60000000,333.00000000,2026-06-02,True,True,26,245,308
+Bengaluru,2026-06-01,RBEN078,Ben South Indian Kitchen 78,South Indian,3.40000000,248.00000000,,False,False,26,109,101
+Bengaluru,2026-06-01,RBEN079,Ben Desserts Kitchen 79,Desserts,4.30000000,263.00000000,,False,False,26,355,370
+Bengaluru,2026-06-01,RBEN080,Ben Chinese Kitchen 80,Chinese,3.70000000,369.00000000,,False,False,26,100,98
+Bengaluru,2026-06-01,RBEN081,Ben North Indian Kitchen 81,North Indian,3.80000000,413.00000000,,False,False,26,156,161
+Bengaluru,2026-06-01,RBEN082,Ben Desserts Kitchen 82,Desserts,3.90000000,262.00000000,2026-06-02,True,True,26,153,190
+Bengaluru,2026-06-01,RBEN083,Ben Biryani Kitchen 83,Biryani,4.10000000,424.00000000,2026-06-19,True,True,26,73,81
+Bengaluru,2026-06-01,RBEN084,Ben Pizza Kitchen 84,Pizza,4.20000000,403.00000000,2026-06-11,True,True,26,349,310
+Bengaluru,2026-06-01,RBEN085,Ben Biryani Kitchen 85,Biryani,4.30000000,454.00000000,,False,False,26,314,322
+Bengaluru,2026-06-01,RBEN086,Ben Biryani Kitchen 86,Biryani,4.50000000,456.00000000,2026-06-16,True,True,26,252,296
+Bengaluru,2026-06-01,RBEN087,Ben Desserts Kitchen 87,Desserts,4.30000000,181.00000000,2026-06-11,True,True,26,118,125
+Bengaluru,2026-06-01,RBEN088,Ben Pizza Kitchen 88,Pizza,3.90000000,445.00000000,,False,False,26,611,617
+Bengaluru,2026-06-01,RBEN089,Ben Street Food Kitchen 89,Street Food,3.60000000,209.00000000,,False,False,26,85,99
+Bengaluru,2026-06-01,RBEN090,Ben Healthy Kitchen 90,Healthy,3.80000000,442.00000000,,False,False,26,148,125
+Bengaluru,2026-06-01,RBEN091,Ben South Indian Kitchen 91,South Indian,4.10000000,221.00000000,2026-06-01,True,True,26,188,247
+Bengaluru,2026-06-01,RBEN092,Ben Pizza Kitchen 92,Pizza,4.30000000,417.00000000,2026-06-16,True,True,26,327,355
+Bengaluru,2026-06-01,RBEN093,Ben Biryani Kitchen 93,Biryani,3.80000000,424.00000000,,False,False,26,192,172
+Bengaluru,2026-06-01,RBEN094,Ben South Indian Kitchen 94,South Indian,4.30000000,241.00000000,,False,False,26,268,279
+Bengaluru,2026-06-01,RBEN095,Ben North Indian Kitchen 95,North Indian,3.10000000,309.00000000,,False,False,26,64,56
+Bengaluru,2026-06-01,RBEN096,Ben Pizza Kitchen 96,Pizza,3.80000000,431.00000000,,False,False,26,77,99
+Bengaluru,2026-06-01,RBEN097,Ben Pizza Kitchen 97,Pizza,4.40000000,516.00000000,,False,False,26,328,335
+Bengaluru,2026-06-01,RBEN098,Ben Desserts Kitchen 98,Desserts,4.40000000,190.00000000,2026-06-07,True,True,26,782,943
+Bengaluru,2026-06-01,RBEN099,Ben South Indian Kitchen 99,South Indian,4.10000000,207.00000000,,False,False,26,218,181
+Bengaluru,2026-06-01,RBEN100,Ben North Indian Kitchen 100,North Indian,4.00000000,390.00000000,,False,False,26,118,132
+Bengaluru,2026-06-01,RBEN101,Ben Street Food Kitchen 101,Street Food,3.70000000,173.00000000,,False,False,26,264,268
+Bengaluru,2026-06-01,RBEN102,Ben Street Food Kitchen 102,Street Food,4.30000000,193.00000000,2026-06-12,True,True,26,288,317
+Bengaluru,2026-06-01,RBEN103,Ben Chinese Kitchen 103,Chinese,3.60000000,358.00000000,2026-06-04,True,True,26,150,176
+Bengaluru,2026-06-01,RBEN104,Ben Pizza Kitchen 104,Pizza,3.40000000,369.00000000,,False,False,26,127,113
+Bengaluru,2026-06-01,RBEN105,Ben Chinese Kitchen 105,Chinese,3.90000000,385.00000000,2026-06-16,True,True,26,295,332
+Bengaluru,2026-06-01,RBEN106,Ben South Indian Kitchen 106,South Indian,3.60000000,215.00000000,,False,False,26,216,207
+Bengaluru,2026-06-01,RBEN107,Ben Healthy Kitchen 107,Healthy,3.80000000,372.00000000,2026-06-14,True,True,26,105,116
+Bengaluru,2026-06-01,RBEN108,Ben Desserts Kitchen 108,Desserts,3.60000000,208.00000000,,False,False,26,231,232
+Bengaluru,2026-06-01,RBEN109,Ben Pizza Kitchen 109,Pizza,4.70000000,454.00000000,2026-06-14,True,True,26,187,207
+Bengaluru,2026-06-01,RBEN110,Ben Street Food Kitchen 110,Street Food,4.30000000,203.00000000,,False,False,26,118,113
+Bengaluru,2026-06-01,RBEN111,Ben Pizza Kitchen 111,Pizza,3.80000000,452.00000000,,False,False,26,65,58
+Bengaluru,2026-06-01,RBEN112,Ben Street Food Kitchen 112,Street Food,4.10000000,157.00000000,2026-06-13,True,True,26,200,227
+Bengaluru,2026-06-01,RBEN113,Ben Healthy Kitchen 113,Healthy,4.40000000,390.00000000,2026-06-16,True,True,26,384,421
+Bengaluru,2026-06-01,RBEN114,Ben North Indian Kitchen 114,North Indian,3.60000000,402.00000000,,False,False,26,180,193
+Bengaluru,2026-06-01,RBEN115,Ben Street Food Kitchen 115,Street Food,3.80000000,206.00000000,,False,False,26,161,171
+Bengaluru,2026-06-01,RBEN116,Ben North Indian Kitchen 116,North Indian,4.00000000,356.00000000,,False,False,26,193,212
+Bengaluru,2026-06-01,RBEN117,Ben North Indian Kitchen 117,North Indian,4.00000000,354.00000000,,False,False,26,65,82
+Bengaluru,2026-06-01,RBEN118,Ben Healthy Kitchen 118,Healthy,3.90000000,319.00000000,,False,False,26,195,205
+Bengaluru,2026-06-01,RBEN119,Ben Healthy Kitchen 119,Healthy,3.60000000,404.00000000,,False,False,26,115,129
+Chennai,2026-06-01,RCHE000,Che Chinese Kitchen 0,Chinese,3.80000000,337.00000000,,False,False,26,205,224
+Chennai,2026-06-01,RCHE001,Che Healthy Kitchen 1,Healthy,4.40000000,370.00000000,,False,False,26,121,124
+Chennai,2026-06-01,RCHE002,Che Healthy Kitchen 2,Healthy,4.30000000,378.00000000,,False,False,26,392,352
+Chennai,2026-06-01,RCHE003,Che South Indian Kitchen 3,South Indian,4.40000000,293.00000000,,False,False,26,110,86
+Chennai,2026-06-01,RCHE004,Che Pizza Kitchen 4,Pizza,3.40000000,492.00000000,,False,False,26,78,98
+Chennai,2026-06-01,RCHE005,Che Street Food Kitchen 5,Street Food,4.50000000,170.00000000,2026-06-04,True,True,26,350,328
+Chennai,2026-06-01,RCHE006,Che Healthy Kitchen 6,Healthy,4.00000000,317.00000000,,False,False,26,151,156
+Chennai,2026-06-01,RCHE007,Che Chinese Kitchen 7,Chinese,3.80000000,354.00000000,,False,False,26,170,160
+Chennai,2026-06-01,RCHE008,Che Biryani Kitchen 8,Biryani,3.70000000,502.00000000,2026-06-02,True,True,26,80,88
+Chennai,2026-06-01,RCHE009,Che Desserts Kitchen 9,Desserts,4.50000000,204.00000000,,False,False,26,236,273
+Chennai,2026-06-01,RCHE010,Che Pizza Kitchen 10,Pizza,3.80000000,435.00000000,2026-06-19,True,True,26,146,143
+Chennai,2026-06-01,RCHE011,Che Pizza Kitchen 11,Pizza,4.30000000,538.00000000,2026-06-05,True,True,26,163,165
+Chennai,2026-06-01,RCHE012,Che South Indian Kitchen 12,South Indian,3.50000000,261.00000000,,False,False,26,84,95
+Chennai,2026-06-01,RCHE013,Che Desserts Kitchen 13,Desserts,4.50000000,190.00000000,2026-06-01,True,True,26,287,332
+Chennai,2026-06-01,RCHE014,Che Healthy Kitchen 14,Healthy,4.00000000,421.00000000,,False,False,26,77,58
+Chennai,2026-06-01,RCHE015,Che Street Food Kitchen 15,Street Food,4.00000000,148.00000000,2026-06-06,True,True,26,190,183
+Chennai,2026-06-01,RCHE016,Che South Indian Kitchen 16,South Indian,3.90000000,257.00000000,,False,False,26,103,110
+Chennai,2026-06-01,RCHE017,Che South Indian Kitchen 17,South Indian,3.90000000,235.00000000,2026-06-15,True,True,26,79,65
+Chennai,2026-06-01,RCHE018,Che South Indian Kitchen 18,South Indian,4.40000000,290.00000000,2026-06-17,True,True,26,447,466
+Chennai,2026-06-01,RCHE019,Che Desserts Kitchen 19,Desserts,3.70000000,254.00000000,,False,False,26,153,149
+Chennai,2026-06-01,RCHE020,Che Street Food Kitchen 20,Street Food,4.10000000,198.00000000,,False,False,26,203,204
+Chennai,2026-06-01,RCHE021,Che North Indian Kitchen 21,North Indian,3.80000000,379.00000000,,False,False,26,211,221
+Chennai,2026-06-01,RCHE022,Che Healthy Kitchen 22,Healthy,3.80000000,452.00000000,2026-06-12,True,True,26,275,339
+Chennai,2026-06-01,RCHE023,Che Biryani Kitchen 23,Biryani,3.60000000,469.00000000,,False,False,26,158,175
+Chennai,2026-06-01,RCHE024,Che Desserts Kitchen 24,Desserts,4.40000000,260.00000000,,False,False,26,196,168
+Chennai,2026-06-01,RCHE025,Che Healthy Kitchen 25,Healthy,4.10000000,408.00000000,2026-06-11,True,True,26,270,311
+Chennai,2026-06-01,RCHE026,Che Healthy Kitchen 26,Healthy,3.70000000,452.00000000,,False,False,26,141,146
+Chennai,2026-06-01,RCHE027,Che Chinese Kitchen 27,Chinese,3.60000000,334.00000000,,False,False,26,104,92
+Chennai,2026-06-01,RCHE028,Che Healthy Kitchen 28,Healthy,4.00000000,439.00000000,,False,False,26,260,307
+Chennai,2026-06-01,RCHE029,Che Biryani Kitchen 29,Biryani,4.90000000,454.00000000,2026-06-09,True,True,26,285,310
+Chennai,2026-06-01,RCHE030,Che Desserts Kitchen 30,Desserts,3.40000000,200.00000000,,False,False,26,279,346
+Chennai,2026-06-01,RCHE031,Che Healthy Kitchen 31,Healthy,3.90000000,411.00000000,,False,False,26,245,238
+Chennai,2026-06-01,RCHE032,Che Desserts Kitchen 32,Desserts,3.60000000,209.00000000,,False,False,26,294,325
+Chennai,2026-06-01,RCHE033,Che Chinese Kitchen 33,Chinese,3.90000000,371.00000000,,False,False,26,456,436
+Chennai,2026-06-01,RCHE034,Che South Indian Kitchen 34,South Indian,3.70000000,206.00000000,,False,False,26,458,469
+Chennai,2026-06-01,RCHE035,Che Desserts Kitchen 35,Desserts,4.10000000,246.00000000,2026-06-06,True,True,26,121,132
+Chennai,2026-06-01,RCHE036,Che Street Food Kitchen 36,Street Food,4.00000000,182.00000000,2026-06-09,True,True,26,86,64
+Chennai,2026-06-01,RCHE037,Che Pizza Kitchen 37,Pizza,4.20000000,539.00000000,2026-06-17,True,True,26,126,152
+Chennai,2026-06-01,RCHE038,Che Chinese Kitchen 38,Chinese,3.80000000,372.00000000,,False,False,26,160,163
+Chennai,2026-06-01,RCHE039,Che Healthy Kitchen 39,Healthy,4.60000000,376.00000000,2026-06-20,True,True,26,135,151
+Chennai,2026-06-01,RCHE040,Che Street Food Kitchen 40,Street Food,4.10000000,189.00000000,,False,False,26,105,94
+Chennai,2026-06-01,RCHE041,Che Street Food Kitchen 41,Street Food,4.60000000,151.00000000,2026-06-09,True,True,26,307,308
+Chennai,2026-06-01,RCHE042,Che Pizza Kitchen 42,Pizza,4.30000000,455.00000000,,False,False,26,60,69
+Chennai,2026-06-01,RCHE043,Che Biryani Kitchen 43,Biryani,4.00000000,378.00000000,2026-06-04,True,True,26,79,88
+Chennai,2026-06-01,RCHE044,Che Chinese Kitchen 44,Chinese,4.20000000,289.00000000,2026-06-16,True,True,26,307,373
+Chennai,2026-06-01,RCHE045,Che Street Food Kitchen 45,Street Food,4.30000000,145.00000000,2026-06-14,True,True,26,581,583
+Chennai,2026-06-01,RCHE046,Che Street Food Kitchen 46,Street Food,4.60000000,192.00000000,,False,False,26,120,126
+Chennai,2026-06-01,RCHE047,Che Healthy Kitchen 47,Healthy,3.40000000,449.00000000,,False,False,26,316,337
+Chennai,2026-06-01,RCHE048,Che Desserts Kitchen 48,Desserts,4.20000000,237.00000000,,False,False,26,78,85
+Chennai,2026-06-01,RCHE049,Che Pizza Kitchen 49,Pizza,3.60000000,498.00000000,,False,False,26,93,76
+Chennai,2026-06-01,RCHE050,Che Desserts Kitchen 50,Desserts,3.80000000,178.00000000,,False,False,26,345,320
+Chennai,2026-06-01,RCHE051,Che North Indian Kitchen 51,North Indian,4.20000000,347.00000000,,False,False,26,266,285
+Chennai,2026-06-01,RCHE052,Che Pizza Kitchen 52,Pizza,3.70000000,376.00000000,,False,False,26,773,826
+Chennai,2026-06-01,RCHE053,Che Pizza Kitchen 53,Pizza,4.50000000,440.00000000,,False,False,26,228,214
+Chennai,2026-06-01,RCHE054,Che Pizza Kitchen 54,Pizza,4.10000000,409.00000000,,False,False,26,187,175
+Chennai,2026-06-01,RCHE055,Che Healthy Kitchen 55,Healthy,4.20000000,439.00000000,,False,False,26,163,144
+Chennai,2026-06-01,RCHE056,Che Pizza Kitchen 56,Pizza,4.20000000,436.00000000,2026-06-07,True,True,26,311,327
+Chennai,2026-06-01,RCHE057,Che South Indian Kitchen 57,South Indian,4.20000000,202.00000000,2026-06-01,True,True,26,314,264
+Chennai,2026-06-01,RCHE058,Che Chinese Kitchen 58,Chinese,4.20000000,368.00000000,,False,False,26,197,189
+Chennai,2026-06-01,RCHE059,Che Chinese Kitchen 59,Chinese,3.70000000,353.00000000,,False,False,26,304,296
+Chennai,2026-06-01,RCHE060,Che Healthy Kitchen 60,Healthy,3.80000000,374.00000000,,False,False,26,39,45
+Chennai,2026-06-01,RCHE061,Che South Indian Kitchen 61,South Indian,4.50000000,279.00000000,2026-06-04,True,True,26,120,149
+Chennai,2026-06-01,RCHE062,Che Chinese Kitchen 62,Chinese,4.00000000,365.00000000,,False,False,26,95,80
+Chennai,2026-06-01,RCHE063,Che Biryani Kitchen 63,Biryani,4.60000000,438.00000000,2026-06-18,True,True,26,120,125
+Chennai,2026-06-01,RCHE064,Che Desserts Kitchen 64,Desserts,4.00000000,190.00000000,2026-06-02,True,True,26,176,199
+Chennai,2026-06-01,RCHE065,Che South Indian Kitchen 65,South Indian,3.30000000,288.00000000,,False,False,26,117,113
+Chennai,2026-06-01,RCHE066,Che South Indian Kitchen 66,South Indian,4.20000000,241.00000000,,False,False,26,179,191
+Chennai,2026-06-01,RCHE067,Che Desserts Kitchen 67,Desserts,4.00000000,207.00000000,,False,False,26,52,50
+Chennai,2026-06-01,RCHE068,Che Chinese Kitchen 68,Chinese,3.70000000,275.00000000,,False,False,26,170,149
+Chennai,2026-06-01,RCHE069,Che Desserts Kitchen 69,Desserts,4.50000000,219.00000000,,False,False,26,107,137
+Chennai,2026-06-01,RCHE070,Che North Indian Kitchen 70,North Indian,4.00000000,320.00000000,,False,False,26,264,268
+Chennai,2026-06-01,RCHE071,Che Healthy Kitchen 71,Healthy,3.80000000,342.00000000,,False,False,26,215,204
+Chennai,2026-06-01,RCHE072,Che Street Food Kitchen 72,Street Food,4.30000000,154.00000000,2026-06-17,True,True,26,96,115
+Chennai,2026-06-01,RCHE073,Che Pizza Kitchen 73,Pizza,3.70000000,384.00000000,2026-06-07,True,True,26,127,126
+Chennai,2026-06-01,RCHE074,Che Healthy Kitchen 74,Healthy,4.00000000,417.00000000,,False,False,26,258,304
+Chennai,2026-06-01,RCHE075,Che Healthy Kitchen 75,Healthy,3.90000000,378.00000000,2026-06-02,True,True,26,271,284
+Chennai,2026-06-01,RCHE076,Che South Indian Kitchen 76,South Indian,3.80000000,264.00000000,,False,False,26,94,94
+Chennai,2026-06-01,RCHE077,Che North Indian Kitchen 77,North Indian,3.60000000,368.00000000,,False,False,26,390,426
+Chennai,2026-06-01,RCHE078,Che Street Food Kitchen 78,Street Food,4.30000000,213.00000000,2026-06-17,True,True,26,93,96
+Chennai,2026-06-01,RCHE079,Che Healthy Kitchen 79,Healthy,4.10000000,350.00000000,,False,False,26,239,241
+Chennai,2026-06-01,RCHE080,Che Chinese Kitchen 80,Chinese,3.30000000,311.00000000,,False,False,26,106,103
+Chennai,2026-06-01,RCHE081,Che Biryani Kitchen 81,Biryani,3.70000000,472.00000000,2026-06-06,True,True,26,76,74
+Chennai,2026-06-01,RCHE082,Che Pizza Kitchen 82,Pizza,3.70000000,386.00000000,,False,False,26,61,62
+Chennai,2026-06-01,RCHE083,Che Biryani Kitchen 83,Biryani,3.70000000,481.00000000,,False,False,26,207,214
+Chennai,2026-06-01,RCHE084,Che North Indian Kitchen 84,North Indian,4.20000000,364.00000000,2026-06-17,True,True,26,123,159
+Chennai,2026-06-01,RCHE085,Che Street Food Kitchen 85,Street Food,4.00000000,213.00000000,,False,False,26,78,63
+Chennai,2026-06-01,RCHE086,Che South Indian Kitchen 86,South Indian,4.10000000,271.00000000,2026-05-30,True,True,26,288,271
+Chennai,2026-06-01,RCHE087,Che Street Food Kitchen 87,Street Food,3.90000000,169.00000000,2026-06-20,True,True,26,164,187
+Chennai,2026-06-01,RCHE088,Che South Indian Kitchen 88,South Indian,3.60000000,235.00000000,,False,False,26,193,210
+Chennai,2026-06-01,RCHE089,Che Healthy Kitchen 89,Healthy,3.80000000,422.00000000,,False,False,26,125,118
+Chennai,2026-06-01,RCHE090,Che Pizza Kitchen 90,Pizza,4.10000000,379.00000000,,False,False,26,359,340
+Chennai,2026-06-01,RCHE091,Che Desserts Kitchen 91,Desserts,4.30000000,180.00000000,2026-06-13,True,True,26,401,399
+Chennai,2026-06-01,RCHE092,Che Pizza Kitchen 92,Pizza,3.60000000,374.00000000,,False,False,26,137,136
+Chennai,2026-06-01,RCHE093,Che Street Food Kitchen 93,Street Food,4.90000000,196.00000000,2026-06-14,True,True,26,743,799
+Chennai,2026-06-01,RCHE094,Che Healthy Kitchen 94,Healthy,3.50000000,338.00000000,,False,False,26,119,151
+Chennai,2026-06-01,RCHE095,Che Pizza Kitchen 95,Pizza,4.40000000,456.00000000,2026-06-05,True,True,26,538,605
+Chennai,2026-06-01,RCHE096,Che Pizza Kitchen 96,Pizza,3.80000000,500.00000000,,False,False,26,152,141
+Chennai,2026-06-01,RCHE097,Che North Indian Kitchen 97,North Indian,4.40000000,381.00000000,2026-06-09,True,True,26,136,154
+Chennai,2026-06-01,RCHE098,Che Biryani Kitchen 98,Biryani,4.20000000,445.00000000,2026-06-18,True,True,26,177,159
+Chennai,2026-06-01,RCHE099,Che Biryani Kitchen 99,Biryani,3.60000000,400.00000000,,False,False,26,187,205
+Chennai,2026-06-01,RCHE100,Che Healthy Kitchen 100,Healthy,3.80000000,464.00000000,,False,False,26,333,315
+Chennai,2026-06-01,RCHE101,Che North Indian Kitchen 101,North Indian,4.10000000,324.00000000,2026-06-14,True,True,26,287,305
+Chennai,2026-06-01,RCHE102,Che North Indian Kitchen 102,North Indian,4.70000000,379.00000000,2026-06-03,True,True,26,336,322
+Chennai,2026-06-01,RCHE103,Che Chinese Kitchen 103,Chinese,3.90000000,264.00000000,,False,False,26,287,341
+Chennai,2026-06-01,RCHE104,Che Pizza Kitchen 104,Pizza,4.00000000,395.00000000,,False,False,26,98,117
+Chennai,2026-06-01,RCHE105,Che Street Food Kitchen 105,Street Food,3.70000000,215.00000000,,False,False,26,172,170
+Chennai,2026-06-01,RCHE106,Che Healthy Kitchen 106,Healthy,3.40000000,415.00000000,,False,False,26,82,75
+Chennai,2026-06-01,RCHE107,Che Street Food Kitchen 107,Street Food,4.00000000,168.00000000,,False,False,26,434,429
+Chennai,2026-06-01,RCHE108,Che Biryani Kitchen 108,Biryani,4.10000000,399.00000000,2026-06-05,True,True,26,178,208
+Chennai,2026-06-01,RCHE109,Che Pizza Kitchen 109,Pizza,3.90000000,443.00000000,2026-06-19,True,True,26,146,166
+Chennai,2026-06-01,RCHE110,Che Chinese Kitchen 110,Chinese,3.90000000,308.00000000,,False,False,26,255,225
+Chennai,2026-06-01,RCHE111,Che South Indian Kitchen 111,South Indian,3.70000000,254.00000000,,False,False,25,39,46
+Chennai,2026-06-01,RCHE112,Che Desserts Kitchen 112,Desserts,4.20000000,214.00000000,2026-06-17,True,True,26,167,192
+Chennai,2026-06-01,RCHE113,Che Street Food Kitchen 113,Street Food,3.50000000,163.00000000,,False,False,26,73,69
+Chennai,2026-06-01,RCHE114,Che South Indian Kitchen 114,South Indian,3.60000000,214.00000000,,False,False,26,119,118
+Chennai,2026-06-01,RCHE115,Che Healthy Kitchen 115,Healthy,3.90000000,374.00000000,2026-06-14,True,True,26,134,162
+Chennai,2026-06-01,RCHE116,Che Pizza Kitchen 116,Pizza,3.80000000,387.00000000,2026-06-11,True,True,26,315,309
+Chennai,2026-06-01,RCHE117,Che Chinese Kitchen 117,Chinese,4.00000000,278.00000000,2026-06-21,True,True,26,134,141
+Chennai,2026-06-01,RCHE118,Che Healthy Kitchen 118,Healthy,4.30000000,320.00000000,2026-06-10,True,True,26,91,87
+Chennai,2026-06-01,RCHE119,Che Pizza Kitchen 119,Pizza,4.00000000,428.00000000,,False,False,26,261,287
+Delhi,2026-07-27,RDEL000,Del Biryani Kitchen 0,Biryani,3.60000000,340.00000000,,False,False,26,365,362
+Delhi,2026-07-27,RDEL001,Del North Indian Kitchen 1,North Indian,4.40000000,388.00000000,2026-07-28,True,False,26,75,91
+Delhi,2026-07-27,RDEL002,Del South Indian Kitchen 2,South Indian,3.90000000,223.00000000,,False,False,26,516,460
+Delhi,2026-07-27,RDEL003,Del Biryani Kitchen 3,Biryani,4.30000000,477.00000000,,False,False,26,148,152
+Delhi,2026-07-27,RDEL004,Del North Indian Kitchen 4,North Indian,4.30000000,352.00000000,2026-07-28,True,False,26,256,294
+Delhi,2026-07-27,RDEL005,Del North Indian Kitchen 5,North Indian,3.70000000,416.00000000,,False,False,26,59,66
+Delhi,2026-07-27,RDEL006,Del Desserts Kitchen 6,Desserts,4.10000000,180.00000000,,False,False,26,175,179
+Delhi,2026-07-27,RDEL007,Del North Indian Kitchen 7,North Indian,4.40000000,339.00000000,,False,False,26,116,106
+Delhi,2026-07-27,RDEL008,Del Healthy Kitchen 8,Healthy,4.60000000,375.00000000,2026-08-11,True,False,26,262,290
+Delhi,2026-07-27,RDEL009,Del South Indian Kitchen 9,South Indian,3.80000000,294.00000000,,False,False,26,99,93
+Delhi,2026-07-27,RDEL010,Del Biryani Kitchen 10,Biryani,3.70000000,448.00000000,2026-08-08,True,False,26,64,72
+Delhi,2026-07-27,RDEL011,Del Street Food Kitchen 11,Street Food,3.30000000,186.00000000,,False,False,26,76,67
+Delhi,2026-07-27,RDEL012,Del North Indian Kitchen 12,North Indian,4.20000000,323.00000000,2026-07-31,True,False,26,269,317
+Delhi,2026-07-27,RDEL013,Del Biryani Kitchen 13,Biryani,4.40000000,430.00000000,2026-08-12,True,False,26,294,309
+Delhi,2026-07-27,RDEL014,Del Healthy Kitchen 14,Healthy,4.00000000,424.00000000,2026-08-05,True,False,26,155,144
+Delhi,2026-07-27,RDEL015,Del North Indian Kitchen 15,North Indian,3.20000000,431.00000000,,False,False,26,52,45
+Delhi,2026-07-27,RDEL016,Del South Indian Kitchen 16,South Indian,4.00000000,248.00000000,,False,False,26,145,151
+Delhi,2026-07-27,RDEL017,Del Biryani Kitchen 17,Biryani,3.70000000,397.00000000,,False,False,26,150,175
+Delhi,2026-07-27,RDEL018,Del Pizza Kitchen 18,Pizza,4.00000000,412.00000000,,False,False,26,146,166
+Delhi,2026-07-27,RDEL019,Del North Indian Kitchen 19,North Indian,4.00000000,337.00000000,,False,False,26,123,133
+Delhi,2026-07-27,RDEL020,Del Desserts Kitchen 20,Desserts,3.70000000,243.00000000,2026-08-10,True,False,26,68,57
+Delhi,2026-07-27,RDEL021,Del Healthy Kitchen 21,Healthy,3.90000000,345.00000000,2026-08-14,True,False,26,81,89
+Delhi,2026-07-27,RDEL022,Del Street Food Kitchen 22,Street Food,3.50000000,189.00000000,,False,False,26,197,199
+Delhi,2026-07-27,RDEL023,Del Biryani Kitchen 23,Biryani,3.80000000,371.00000000,,False,False,26,93,126
+Delhi,2026-07-27,RDEL024,Del Pizza Kitchen 24,Pizza,3.40000000,440.00000000,,False,False,26,224,237
+Delhi,2026-07-27,RDEL025,Del Pizza Kitchen 25,Pizza,3.80000000,445.00000000,,False,False,26,119,108
+Delhi,2026-07-27,RDEL026,Del Pizza Kitchen 26,Pizza,3.90000000,424.00000000,,False,False,26,378,343
+Delhi,2026-07-27,RDEL027,Del Pizza Kitchen 27,Pizza,4.40000000,466.00000000,,False,False,26,305,309
+Delhi,2026-07-27,RDEL028,Del Chinese Kitchen 28,Chinese,4.00000000,302.00000000,,False,False,26,255,292
+Delhi,2026-07-27,RDEL029,Del South Indian Kitchen 29,South Indian,3.80000000,215.00000000,,False,False,26,155,135
+Delhi,2026-07-27,RDEL030,Del Desserts Kitchen 30,Desserts,3.80000000,261.00000000,,False,False,26,110,102
+Delhi,2026-07-27,RDEL031,Del South Indian Kitchen 31,South Indian,4.40000000,281.00000000,2026-08-07,True,False,26,197,168
+Delhi,2026-07-27,RDEL032,Del Chinese Kitchen 32,Chinese,4.20000000,265.00000000,,False,False,26,347,321
+Delhi,2026-07-27,RDEL033,Del Healthy Kitchen 33,Healthy,4.00000000,371.00000000,,False,False,26,167,155
+Delhi,2026-07-27,RDEL034,Del Desserts Kitchen 34,Desserts,4.50000000,236.00000000,2026-07-26,True,False,26,157,155
+Delhi,2026-07-27,RDEL035,Del Healthy Kitchen 35,Healthy,4.20000000,437.00000000,2026-08-08,True,False,26,214,208
+Delhi,2026-07-27,RDEL036,Del Healthy Kitchen 36,Healthy,4.00000000,385.00000000,2026-08-14,True,False,26,318,332
+Delhi,2026-07-27,RDEL037,Del Street Food Kitchen 37,Street Food,3.70000000,213.00000000,,False,False,26,261,211
+Delhi,2026-07-27,RDEL038,Del Street Food Kitchen 38,Street Food,4.20000000,182.00000000,2026-08-04,True,False,26,93,81
+Delhi,2026-07-27,RDEL039,Del South Indian Kitchen 39,South Indian,4.50000000,266.00000000,,False,False,26,164,175
+Delhi,2026-07-27,RDEL040,Del Chinese Kitchen 40,Chinese,3.40000000,331.00000000,,False,False,26,270,272
+Delhi,2026-07-27,RDEL041,Del Street Food Kitchen 41,Street Food,4.70000000,188.00000000,2026-08-05,True,False,26,356,350
+Delhi,2026-07-27,RDEL042,Del Biryani Kitchen 42,Biryani,3.60000000,370.00000000,,False,False,26,49,69
+Delhi,2026-07-27,RDEL043,Del Chinese Kitchen 43,Chinese,3.80000000,361.00000000,,False,False,26,122,92
+Delhi,2026-07-27,RDEL044,Del Street Food Kitchen 44,Street Food,4.40000000,150.00000000,2026-08-12,True,False,26,377,377
+Delhi,2026-07-27,RDEL045,Del South Indian Kitchen 45,South Indian,4.00000000,282.00000000,2026-07-28,True,False,26,144,159
+Delhi,2026-07-27,RDEL046,Del North Indian Kitchen 46,North Indian,3.60000000,296.00000000,,False,False,26,139,123
+Delhi,2026-07-27,RDEL047,Del Healthy Kitchen 47,Healthy,3.70000000,319.00000000,,False,False,26,78,71
+Delhi,2026-07-27,RDEL048,Del Pizza Kitchen 48,Pizza,4.40000000,518.00000000,2026-08-05,True,False,26,847,783
+Delhi,2026-07-27,RDEL049,Del South Indian Kitchen 49,South Indian,3.80000000,257.00000000,2026-07-28,True,False,26,159,154
+Delhi,2026-07-27,RDEL050,Del Street Food Kitchen 50,Street Food,4.90000000,199.00000000,2026-08-08,True,False,26,510,523
+Delhi,2026-07-27,RDEL051,Del Biryani Kitchen 51,Biryani,3.90000000,408.00000000,,False,False,26,49,40
+Delhi,2026-07-27,RDEL052,Del Chinese Kitchen 52,Chinese,3.60000000,289.00000000,,False,False,26,106,104
+Delhi,2026-07-27,RDEL053,Del South Indian Kitchen 53,South Indian,3.80000000,279.00000000,,False,False,26,121,124
+Delhi,2026-07-27,RDEL054,Del Street Food Kitchen 54,Street Food,3.30000000,177.00000000,,False,False,26,149,138
+Delhi,2026-07-27,RDEL055,Del Biryani Kitchen 55,Biryani,4.30000000,438.00000000,2026-08-06,True,False,26,273,277
+Delhi,2026-07-27,RDEL056,Del Street Food Kitchen 56,Street Food,3.80000000,175.00000000,,False,False,26,124,175
+Delhi,2026-07-27,RDEL057,Del North Indian Kitchen 57,North Indian,4.30000000,431.00000000,2026-08-12,True,False,26,721,787
+Delhi,2026-07-27,RDEL058,Del Healthy Kitchen 58,Healthy,3.90000000,448.00000000,,False,False,26,241,249
+Delhi,2026-07-27,RDEL059,Del Healthy Kitchen 59,Healthy,4.20000000,448.00000000,2026-08-12,True,False,26,215,220
+Delhi,2026-07-27,RDEL060,Del Chinese Kitchen 60,Chinese,3.80000000,347.00000000,,False,False,26,64,60
+Delhi,2026-07-27,RDEL061,Del Street Food Kitchen 61,Street Food,3.80000000,191.00000000,,False,False,26,207,192
+Delhi,2026-07-27,RDEL062,Del Biryani Kitchen 62,Biryani,4.00000000,411.00000000,2026-07-26,True,False,26,375,399
+Delhi,2026-07-27,RDEL063,Del North Indian Kitchen 63,North Indian,4.40000000,327.00000000,,False,False,26,222,239
+Delhi,2026-07-27,RDEL064,Del North Indian Kitchen 64,North Indian,3.90000000,402.00000000,,False,False,26,163,169
+Delhi,2026-07-27,RDEL065,Del Healthy Kitchen 65,Healthy,4.30000000,430.00000000,2026-08-01,True,False,26,214,204
+Delhi,2026-07-27,RDEL066,Del Desserts Kitchen 66,Desserts,3.80000000,231.00000000,,False,False,26,145,151
+Delhi,2026-07-27,RDEL067,Del North Indian Kitchen 67,North Indian,4.10000000,309.00000000,,False,False,26,140,145
+Delhi,2026-07-27,RDEL068,Del Pizza Kitchen 68,Pizza,3.60000000,470.00000000,,False,False,26,104,105
+Delhi,2026-07-27,RDEL069,Del Healthy Kitchen 69,Healthy,3.80000000,442.00000000,2026-08-04,True,False,26,60,72
+Delhi,2026-07-27,RDEL070,Del Street Food Kitchen 70,Street Food,4.60000000,144.00000000,2026-08-16,True,False,26,266,288
+Delhi,2026-07-27,RDEL071,Del South Indian Kitchen 71,South Indian,3.90000000,217.00000000,,False,False,26,188,233
+Delhi,2026-07-27,RDEL072,Del North Indian Kitchen 72,North Indian,4.30000000,328.00000000,,False,False,26,355,308
+Delhi,2026-07-27,RDEL073,Del North Indian Kitchen 73,North Indian,3.70000000,356.00000000,,False,False,26,166,164
+Delhi,2026-07-27,RDEL074,Del Street Food Kitchen 74,Street Food,4.20000000,154.00000000,2026-08-11,True,False,26,349,384
+Delhi,2026-07-27,RDEL075,Del North Indian Kitchen 75,North Indian,4.50000000,398.00000000,2026-08-04,True,False,26,135,154
+Delhi,2026-07-27,RDEL076,Del North Indian Kitchen 76,North Indian,4.20000000,398.00000000,2026-08-08,True,False,26,195,160
+Delhi,2026-07-27,RDEL077,Del Street Food Kitchen 77,Street Food,3.90000000,177.00000000,,False,False,26,281,263
+Delhi,2026-07-27,RDEL078,Del South Indian Kitchen 78,South Indian,4.50000000,203.00000000,,False,False,26,152,121
+Delhi,2026-07-27,RDEL079,Del Pizza Kitchen 79,Pizza,3.40000000,384.00000000,,False,False,26,277,268
+Delhi,2026-07-27,RDEL080,Del South Indian Kitchen 80,South Indian,4.10000000,233.00000000,,False,False,26,67,49
+Delhi,2026-07-27,RDEL081,Del Biryani Kitchen 81,Biryani,4.30000000,406.00000000,2026-07-29,True,False,26,101,94
+Delhi,2026-07-27,RDEL082,Del South Indian Kitchen 82,South Indian,4.40000000,220.00000000,2026-07-24,True,False,26,363,329
+Delhi,2026-07-27,RDEL083,Del Chinese Kitchen 83,Chinese,3.50000000,297.00000000,,False,False,26,96,107
+Delhi,2026-07-27,RDEL084,Del North Indian Kitchen 84,North Indian,4.20000000,331.00000000,,False,False,26,108,101
+Delhi,2026-07-27,RDEL085,Del South Indian Kitchen 85,South Indian,4.00000000,273.00000000,,False,False,26,166,147
+Delhi,2026-07-27,RDEL086,Del South Indian Kitchen 86,South Indian,3.30000000,294.00000000,,False,False,26,100,87
+Delhi,2026-07-27,RDEL087,Del North Indian Kitchen 87,North Indian,3.70000000,423.00000000,,False,False,26,127,132
+Delhi,2026-07-27,RDEL088,Del Pizza Kitchen 88,Pizza,3.60000000,451.00000000,,False,False,26,181,152
+Delhi,2026-07-27,RDEL089,Del Pizza Kitchen 89,Pizza,4.60000000,420.00000000,2026-08-14,True,False,26,652,631
+Delhi,2026-07-27,RDEL090,Del Street Food Kitchen 90,Street Food,4.60000000,208.00000000,2026-08-05,True,False,26,280,320
+Delhi,2026-07-27,RDEL091,Del Biryani Kitchen 91,Biryani,3.40000000,411.00000000,2026-08-12,True,False,26,28,41
+Delhi,2026-07-27,RDEL092,Del Biryani Kitchen 92,Biryani,4.60000000,431.00000000,,False,False,26,338,327
+Delhi,2026-07-27,RDEL093,Del Biryani Kitchen 93,Biryani,4.00000000,347.00000000,,False,False,26,118,121
+Delhi,2026-07-27,RDEL094,Del Pizza Kitchen 94,Pizza,4.10000000,390.00000000,,False,False,26,263,254
+Delhi,2026-07-27,RDEL095,Del North Indian Kitchen 95,North Indian,3.70000000,288.00000000,,False,False,26,146,147
+Delhi,2026-07-27,RDEL096,Del Healthy Kitchen 96,Healthy,4.00000000,365.00000000,2026-08-13,True,False,26,149,135
+Delhi,2026-07-27,RDEL097,Del South Indian Kitchen 97,South Indian,4.00000000,258.00000000,,False,False,26,159,156
+Delhi,2026-07-27,RDEL098,Del Biryani Kitchen 98,Biryani,4.20000000,425.00000000,,False,False,26,122,123
+Delhi,2026-07-27,RDEL099,Del Healthy Kitchen 99,Healthy,3.80000000,352.00000000,,False,False,26,112,99
+Delhi,2026-07-27,RDEL100,Del Pizza Kitchen 100,Pizza,3.60000000,482.00000000,,False,False,26,137,129
+Delhi,2026-07-27,RDEL101,Del South Indian Kitchen 101,South Indian,4.00000000,280.00000000,,False,False,26,123,108
+Delhi,2026-07-27,RDEL102,Del Pizza Kitchen 102,Pizza,4.00000000,449.00000000,2026-08-02,True,False,26,272,249
+Delhi,2026-07-27,RDEL103,Del Street Food Kitchen 103,Street Food,3.50000000,166.00000000,,False,False,26,156,149
+Delhi,2026-07-27,RDEL104,Del Street Food Kitchen 104,Street Food,4.10000000,193.00000000,,False,False,26,141,179
+Delhi,2026-07-27,RDEL105,Del Pizza Kitchen 105,Pizza,3.30000000,375.00000000,,False,False,26,117,107
+Delhi,2026-07-27,RDEL106,Del Desserts Kitchen 106,Desserts,3.80000000,191.00000000,,False,False,26,211,191
+Delhi,2026-07-27,RDEL107,Del Healthy Kitchen 107,Healthy,4.80000000,344.00000000,2026-07-27,True,False,26,102,90
+Delhi,2026-07-27,RDEL108,Del Biryani Kitchen 108,Biryani,4.60000000,419.00000000,2026-08-10,True,False,26,193,187
+Delhi,2026-07-27,RDEL109,Del Chinese Kitchen 109,Chinese,4.80000000,385.00000000,2026-07-25,True,False,26,145,134
+Delhi,2026-07-27,RDEL110,Del Healthy Kitchen 110,Healthy,4.10000000,352.00000000,,False,False,26,148,167
+Delhi,2026-07-27,RDEL111,Del South Indian Kitchen 111,South Indian,4.50000000,263.00000000,2026-08-04,True,False,26,105,106
+Delhi,2026-07-27,RDEL112,Del Pizza Kitchen 112,Pizza,3.60000000,425.00000000,2026-08-14,True,False,26,114,111
+Delhi,2026-07-27,RDEL113,Del Desserts Kitchen 113,Desserts,4.20000000,201.00000000,2026-07-28,True,False,26,355,349
+Delhi,2026-07-27,RDEL114,Del Chinese Kitchen 114,Chinese,3.90000000,390.00000000,,False,False,26,30,40
+Delhi,2026-07-27,RDEL115,Del Street Food Kitchen 115,Street Food,4.20000000,150.00000000,2026-08-03,True,False,26,114,102
+Delhi,2026-07-27,RDEL116,Del North Indian Kitchen 116,North Indian,3.80000000,349.00000000,,False,False,26,180,213
+Delhi,2026-07-27,RDEL117,Del South Indian Kitchen 117,South Indian,3.00000000,282.00000000,,False,False,24,35,32
+Delhi,2026-07-27,RDEL118,Del Street Food Kitchen 118,Street Food,3.80000000,212.00000000,,False,False,26,193,221
+Delhi,2026-07-27,RDEL119,Del South Indian Kitchen 119,South Indian,4.40000000,267.00000000,,False,False,26,71,54
+Hyderabad,2026-06-01,RHYD000,Hyd Desserts Kitchen 0,Desserts,4.00000000,200.00000000,,False,False,26,110,103
+Hyderabad,2026-06-01,RHYD001,Hyd Healthy Kitchen 1,Healthy,3.80000000,341.00000000,2026-06-16,True,True,26,157,155
+Hyderabad,2026-06-01,RHYD002,Hyd North Indian Kitchen 2,North Indian,3.90000000,379.00000000,2026-06-06,True,True,26,122,134
+Hyderabad,2026-06-01,RHYD003,Hyd North Indian Kitchen 3,North Indian,4.20000000,378.00000000,2026-06-10,True,True,26,75,89
+Hyderabad,2026-06-01,RHYD004,Hyd Chinese Kitchen 4,Chinese,4.60000000,347.00000000,2026-06-18,True,True,26,386,429
+Hyderabad,2026-06-01,RHYD005,Hyd Desserts Kitchen 5,Desserts,3.40000000,195.00000000,,False,False,26,234,207
+Hyderabad,2026-06-01,RHYD006,Hyd Desserts Kitchen 6,Desserts,4.00000000,215.00000000,2026-06-04,True,True,26,134,136
+Hyderabad,2026-06-01,RHYD007,Hyd Desserts Kitchen 7,Desserts,3.90000000,237.00000000,,False,False,26,136,154
+Hyderabad,2026-06-01,RHYD008,Hyd Healthy Kitchen 8,Healthy,4.20000000,333.00000000,,False,False,26,245,247
+Hyderabad,2026-06-01,RHYD009,Hyd Biryani Kitchen 9,Biryani,3.90000000,503.00000000,2026-06-01,True,True,26,39,61
+Hyderabad,2026-06-01,RHYD010,Hyd Chinese Kitchen 10,Chinese,4.40000000,374.00000000,2026-06-19,True,True,26,146,147
+Hyderabad,2026-06-01,RHYD011,Hyd Healthy Kitchen 11,Healthy,3.90000000,374.00000000,,False,False,26,77,105
+Hyderabad,2026-06-01,RHYD012,Hyd Chinese Kitchen 12,Chinese,3.90000000,354.00000000,,False,False,26,93,93
+Hyderabad,2026-06-01,RHYD013,Hyd Healthy Kitchen 13,Healthy,4.10000000,444.00000000,2026-06-13,True,True,26,241,241
+Hyderabad,2026-06-01,RHYD014,Hyd Biryani Kitchen 14,Biryani,3.80000000,340.00000000,,False,False,26,187,183
+Hyderabad,2026-06-01,RHYD015,Hyd Street Food Kitchen 15,Street Food,4.50000000,171.00000000,2026-06-20,True,True,26,420,464
+Hyderabad,2026-06-01,RHYD016,Hyd Healthy Kitchen 16,Healthy,4.40000000,370.00000000,2026-06-11,True,True,26,408,412
+Hyderabad,2026-06-01,RHYD017,Hyd Biryani Kitchen 17,Biryani,4.80000000,386.00000000,2026-06-06,True,True,26,138,111
+Hyderabad,2026-06-01,RHYD018,Hyd South Indian Kitchen 18,South Indian,4.40000000,267.00000000,,False,False,26,213,208
+Hyderabad,2026-06-01,RHYD019,Hyd South Indian Kitchen 19,South Indian,3.10000000,256.00000000,,False,False,26,104,112
+Hyderabad,2026-06-01,RHYD020,Hyd Street Food Kitchen 20,Street Food,4.30000000,158.00000000,2026-06-11,True,True,26,334,357
+Hyderabad,2026-06-01,RHYD021,Hyd Biryani Kitchen 21,Biryani,3.70000000,427.00000000,,False,False,26,114,113
+Hyderabad,2026-06-01,RHYD022,Hyd Street Food Kitchen 22,Street Food,3.60000000,204.00000000,2026-06-17,True,True,26,213,203
+Hyderabad,2026-06-01,RHYD023,Hyd North Indian Kitchen 23,North Indian,4.20000000,357.00000000,,False,False,26,198,222
+Hyderabad,2026-06-01,RHYD024,Hyd Pizza Kitchen 24,Pizza,3.90000000,373.00000000,2026-06-01,True,True,26,148,180
+Hyderabad,2026-06-01,RHYD025,Hyd South Indian Kitchen 25,South Indian,4.00000000,225.00000000,,False,False,26,225,236
+Hyderabad,2026-06-01,RHYD026,Hyd Healthy Kitchen 26,Healthy,3.80000000,442.00000000,,False,False,26,160,178
+Hyderabad,2026-06-01,RHYD027,Hyd South Indian Kitchen 27,South Indian,4.50000000,299.00000000,2026-06-19,True,True,26,173,162
+Hyderabad,2026-06-01,RHYD028,Hyd Street Food Kitchen 28,Street Food,3.70000000,174.00000000,,False,False,26,213,203
+Hyderabad,2026-06-01,RHYD029,Hyd Pizza Kitchen 29,Pizza,3.90000000,412.00000000,,False,False,26,157,157
+Hyderabad,2026-06-01,RHYD030,Hyd Desserts Kitchen 30,Desserts,4.00000000,229.00000000,,False,False,26,225,227
+Hyderabad,2026-06-01,RHYD031,Hyd Desserts Kitchen 31,Desserts,4.10000000,231.00000000,,False,False,26,72,103
+Hyderabad,2026-06-01,RHYD032,Hyd Desserts Kitchen 32,Desserts,4.20000000,248.00000000,,False,False,26,102,110
+Hyderabad,2026-06-01,RHYD033,Hyd Healthy Kitchen 33,Healthy,3.80000000,344.00000000,2026-06-11,True,True,26,142,174
+Hyderabad,2026-06-01,RHYD034,Hyd Healthy Kitchen 34,Healthy,3.90000000,440.00000000,,False,False,26,285,294
+Hyderabad,2026-06-01,RHYD035,Hyd Chinese Kitchen 35,Chinese,3.80000000,297.00000000,,False,False,26,77,62
+Hyderabad,2026-06-01,RHYD036,Hyd South Indian Kitchen 36,South Indian,4.00000000,267.00000000,,False,False,26,371,317
+Hyderabad,2026-06-01,RHYD037,Hyd Chinese Kitchen 37,Chinese,3.30000000,321.00000000,,False,False,26,227,222
+Hyderabad,2026-06-01,RHYD038,Hyd Desserts Kitchen 38,Desserts,4.30000000,210.00000000,,False,False,26,199,166
+Hyderabad,2026-06-01,RHYD039,Hyd Street Food Kitchen 39,Street Food,4.00000000,177.00000000,2026-06-19,True,True,26,237,283
+Hyderabad,2026-06-01,RHYD040,Hyd Healthy Kitchen 40,Healthy,3.80000000,344.00000000,,False,False,26,167,187
+Hyderabad,2026-06-01,RHYD041,Hyd Street Food Kitchen 41,Street Food,3.60000000,160.00000000,,False,False,26,205,211
+Hyderabad,2026-06-01,RHYD042,Hyd Desserts Kitchen 42,Desserts,4.10000000,248.00000000,,False,False,26,164,159
+Hyderabad,2026-06-01,RHYD043,Hyd Desserts Kitchen 43,Desserts,4.70000000,232.00000000,2026-06-11,True,True,26,130,138
+Hyderabad,2026-06-01,RHYD044,Hyd Desserts Kitchen 44,Desserts,4.00000000,185.00000000,,False,False,26,144,135
+Hyderabad,2026-06-01,RHYD045,Hyd Healthy Kitchen 45,Healthy,4.10000000,348.00000000,,False,False,26,322,304
+Hyderabad,2026-06-01,RHYD046,Hyd Chinese Kitchen 46,Chinese,3.70000000,329.00000000,,False,False,26,174,199
+Hyderabad,2026-06-01,RHYD047,Hyd Biryani Kitchen 47,Biryani,3.90000000,343.00000000,,False,False,26,145,145
+Hyderabad,2026-06-01,RHYD048,Hyd Chinese Kitchen 48,Chinese,3.70000000,321.00000000,,False,False,26,101,85
+Hyderabad,2026-06-01,RHYD049,Hyd North Indian Kitchen 49,North Indian,4.70000000,305.00000000,2026-06-06,True,True,26,156,153
+Hyderabad,2026-06-01,RHYD050,Hyd North Indian Kitchen 50,North Indian,3.60000000,346.00000000,,False,False,26,223,237
+Hyderabad,2026-06-01,RHYD051,Hyd Chinese Kitchen 51,Chinese,4.20000000,323.00000000,,False,False,26,449,421
+Hyderabad,2026-06-01,RHYD052,Hyd Biryani Kitchen 52,Biryani,4.20000000,395.00000000,2026-06-17,True,True,26,259,304
+Hyderabad,2026-06-01,RHYD053,Hyd North Indian Kitchen 53,North Indian,4.00000000,371.00000000,,False,False,26,230,209
+Hyderabad,2026-06-01,RHYD054,Hyd Chinese Kitchen 54,Chinese,3.90000000,388.00000000,2026-06-18,True,True,26,217,253
+Hyderabad,2026-06-01,RHYD055,Hyd Healthy Kitchen 55,Healthy,4.60000000,333.00000000,2026-06-08,True,True,26,603,690
+Hyderabad,2026-06-01,RHYD056,Hyd Chinese Kitchen 56,Chinese,4.30000000,353.00000000,2026-06-01,True,True,26,233,250
+Hyderabad,2026-06-01,RHYD057,Hyd Healthy Kitchen 57,Healthy,3.70000000,420.00000000,,False,False,26,123,129
+Hyderabad,2026-06-01,RHYD058,Hyd Biryani Kitchen 58,Biryani,3.70000000,453.00000000,,False,False,26,26,39
+Hyderabad,2026-06-01,RHYD059,Hyd Biryani Kitchen 59,Biryani,4.10000000,503.00000000,2026-06-14,True,True,26,256,309
+Hyderabad,2026-06-01,RHYD060,Hyd Healthy Kitchen 60,Healthy,4.10000000,353.00000000,,False,False,26,165,199
+Hyderabad,2026-06-01,RHYD061,Hyd Desserts Kitchen 61,Desserts,4.10000000,253.00000000,,False,False,26,375,331
+Hyderabad,2026-06-01,RHYD062,Hyd Healthy Kitchen 62,Healthy,4.10000000,324.00000000,,False,False,26,109,150
+Hyderabad,2026-06-01,RHYD063,Hyd Chinese Kitchen 63,Chinese,3.70000000,321.00000000,,False,False,26,46,51
+Hyderabad,2026-06-01,RHYD064,Hyd Pizza Kitchen 64,Pizza,3.50000000,515.00000000,,False,False,26,105,113
+Hyderabad,2026-06-01,RHYD065,Hyd North Indian Kitchen 65,North Indian,3.50000000,363.00000000,,False,False,26,251,250
+Hyderabad,2026-06-01,RHYD066,Hyd Street Food Kitchen 66,Street Food,4.20000000,209.00000000,,False,False,26,281,294
+Hyderabad,2026-06-01,RHYD067,Hyd Desserts Kitchen 67,Desserts,4.80000000,188.00000000,2026-06-17,True,True,26,209,233
+Hyderabad,2026-06-01,RHYD068,Hyd South Indian Kitchen 68,South Indian,4.00000000,210.00000000,2026-06-07,True,True,26,389,365
+Hyderabad,2026-06-01,RHYD069,Hyd Chinese Kitchen 69,Chinese,4.50000000,367.00000000,,False,False,26,306,271
+Hyderabad,2026-06-01,RHYD070,Hyd Biryani Kitchen 70,Biryani,4.30000000,397.00000000,2026-06-10,True,True,26,250,292
+Hyderabad,2026-06-01,RHYD071,Hyd Chinese Kitchen 71,Chinese,3.90000000,390.00000000,,False,False,26,87,90
+Hyderabad,2026-06-01,RHYD072,Hyd North Indian Kitchen 72,North Indian,4.40000000,410.00000000,2026-06-20,True,True,26,371,370
+Hyderabad,2026-06-01,RHYD073,Hyd Desserts Kitchen 73,Desserts,4.00000000,218.00000000,,False,False,26,115,118
+Hyderabad,2026-06-01,RHYD074,Hyd Desserts Kitchen 74,Desserts,4.20000000,206.00000000,,False,False,26,149,147
+Hyderabad,2026-06-01,RHYD075,Hyd Biryani Kitchen 75,Biryani,4.30000000,390.00000000,2026-06-17,True,True,26,191,237
+Hyderabad,2026-06-01,RHYD076,Hyd Desserts Kitchen 76,Desserts,4.00000000,257.00000000,2026-06-18,True,True,26,269,247
+Hyderabad,2026-06-01,RHYD077,Hyd Desserts Kitchen 77,Desserts,4.10000000,232.00000000,,False,False,26,129,129
+Hyderabad,2026-06-01,RHYD078,Hyd Chinese Kitchen 78,Chinese,4.30000000,321.00000000,2026-06-15,True,True,26,267,298
+Hyderabad,2026-06-01,RHYD079,Hyd Pizza Kitchen 79,Pizza,4.00000000,415.00000000,2026-06-02,True,True,26,239,235
+Hyderabad,2026-06-01,RHYD080,Hyd Biryani Kitchen 80,Biryani,3.80000000,411.00000000,2026-06-04,True,True,26,62,62
+Hyderabad,2026-06-01,RHYD081,Hyd North Indian Kitchen 81,North Indian,4.00000000,308.00000000,2026-06-05,True,True,26,204,241
+Hyderabad,2026-06-01,RHYD082,Hyd Desserts Kitchen 82,Desserts,3.90000000,204.00000000,2026-06-04,True,True,26,333,392
+Hyderabad,2026-06-01,RHYD083,Hyd Pizza Kitchen 83,Pizza,3.70000000,538.00000000,,False,False,26,137,115
+Hyderabad,2026-06-01,RHYD084,Hyd Chinese Kitchen 84,Chinese,3.60000000,378.00000000,,False,False,26,193,196
+Hyderabad,2026-06-01,RHYD085,Hyd Chinese Kitchen 85,Chinese,4.00000000,297.00000000,,False,False,26,118,120
+Hyderabad,2026-06-01,RHYD086,Hyd South Indian Kitchen 86,South Indian,3.90000000,276.00000000,,False,False,26,73,108
+Hyderabad,2026-06-01,RHYD087,Hyd South Indian Kitchen 87,South Indian,3.90000000,232.00000000,,False,False,26,455,455
+Hyderabad,2026-06-01,RHYD088,Hyd South Indian Kitchen 88,South Indian,3.60000000,210.00000000,,False,False,26,639,670
+Hyderabad,2026-06-01,RHYD089,Hyd North Indian Kitchen 89,North Indian,3.70000000,291.00000000,,False,False,26,190,184
+Hyderabad,2026-06-01,RHYD090,Hyd Chinese Kitchen 90,Chinese,3.50000000,370.00000000,,False,False,26,185,167
+Hyderabad,2026-06-01,RHYD091,Hyd North Indian Kitchen 91,North Indian,3.90000000,366.00000000,,False,False,26,118,120
+Hyderabad,2026-06-01,RHYD092,Hyd Desserts Kitchen 92,Desserts,4.00000000,215.00000000,,False,False,26,422,415
+Hyderabad,2026-06-01,RHYD093,Hyd Desserts Kitchen 93,Desserts,3.70000000,228.00000000,,False,False,26,125,145
+Hyderabad,2026-06-01,RHYD094,Hyd Street Food Kitchen 94,Street Food,3.90000000,157.00000000,,False,False,26,84,96
+Hyderabad,2026-06-01,RHYD095,Hyd Healthy Kitchen 95,Healthy,3.80000000,387.00000000,,False,False,26,106,112
+Hyderabad,2026-06-01,RHYD096,Hyd Desserts Kitchen 96,Desserts,3.50000000,203.00000000,,False,False,26,43,35
+Hyderabad,2026-06-01,RHYD097,Hyd South Indian Kitchen 97,South Indian,3.90000000,282.00000000,,False,False,26,262,227
+Hyderabad,2026-06-01,RHYD098,Hyd South Indian Kitchen 98,South Indian,4.30000000,204.00000000,2026-06-14,True,True,26,168,149
+Hyderabad,2026-06-01,RHYD099,Hyd North Indian Kitchen 99,North Indian,4.50000000,396.00000000,2026-06-09,True,True,26,205,198
+Hyderabad,2026-06-01,RHYD100,Hyd Street Food Kitchen 100,Street Food,4.70000000,188.00000000,2026-06-01,True,True,26,180,211
+Hyderabad,2026-06-01,RHYD101,Hyd Desserts Kitchen 101,Desserts,3.80000000,227.00000000,,False,False,26,144,183
+Hyderabad,2026-06-01,RHYD102,Hyd Biryani Kitchen 102,Biryani,4.20000000,368.00000000,,False,False,26,204,198
+Hyderabad,2026-06-01,RHYD103,Hyd Desserts Kitchen 103,Desserts,3.90000000,246.00000000,,False,False,26,136,150
+Hyderabad,2026-06-01,RHYD104,Hyd Pizza Kitchen 104,Pizza,4.20000000,488.00000000,2026-06-03,True,True,26,106,102
+Hyderabad,2026-06-01,RHYD105,Hyd Pizza Kitchen 105,Pizza,3.60000000,364.00000000,,False,False,26,47,51
+Hyderabad,2026-06-01,RHYD106,Hyd Chinese Kitchen 106,Chinese,4.30000000,315.00000000,2026-06-13,True,True,26,339,365
+Hyderabad,2026-06-01,RHYD107,Hyd Desserts Kitchen 107,Desserts,3.90000000,227.00000000,,False,False,26,77,64
+Hyderabad,2026-06-01,RHYD108,Hyd Street Food Kitchen 108,Street Food,3.80000000,184.00000000,,False,False,26,197,212
+Hyderabad,2026-06-01,RHYD109,Hyd Desserts Kitchen 109,Desserts,4.30000000,195.00000000,2026-06-10,True,True,26,113,140
+Hyderabad,2026-06-01,RHYD110,Hyd Biryani Kitchen 110,Biryani,3.70000000,446.00000000,,False,False,26,62,78
+Hyderabad,2026-06-01,RHYD111,Hyd Desserts Kitchen 111,Desserts,4.20000000,229.00000000,,False,False,26,235,190
+Hyderabad,2026-06-01,RHYD112,Hyd Street Food Kitchen 112,Street Food,4.00000000,150.00000000,,False,False,26,106,115
+Hyderabad,2026-06-01,RHYD113,Hyd Chinese Kitchen 113,Chinese,4.20000000,390.00000000,,False,False,26,130,97
+Hyderabad,2026-06-01,RHYD114,Hyd North Indian Kitchen 114,North Indian,3.80000000,305.00000000,,False,False,26,101,105
+Hyderabad,2026-06-01,RHYD115,Hyd Chinese Kitchen 115,Chinese,4.40000000,382.00000000,2026-06-13,True,True,26,125,112
+Hyderabad,2026-06-01,RHYD116,Hyd Chinese Kitchen 116,Chinese,4.20000000,371.00000000,,False,False,26,76,79
+Hyderabad,2026-06-01,RHYD117,Hyd Street Food Kitchen 117,Street Food,3.70000000,178.00000000,,False,False,26,109,143
+Hyderabad,2026-06-01,RHYD118,Hyd South Indian Kitchen 118,South Indian,3.90000000,248.00000000,2026-06-16,True,True,26,170,196
+Hyderabad,2026-06-01,RHYD119,Hyd Chinese Kitchen 119,Chinese,4.40000000,391.00000000,2026-06-04,True,True,26,410,431
+Jaipur,2026-07-27,RJAI000,Jai Desserts Kitchen 0,Desserts,4.60000000,204.00000000,2026-08-14,True,False,26,561,558
+Jaipur,2026-07-27,RJAI001,Jai Healthy Kitchen 1,Healthy,3.90000000,404.00000000,,False,False,26,137,119
+Jaipur,2026-07-27,RJAI002,Jai Biryani Kitchen 2,Biryani,4.80000000,383.00000000,2026-08-13,True,False,26,182,194
+Jaipur,2026-07-27,RJAI003,Jai Desserts Kitchen 3,Desserts,4.30000000,215.00000000,,False,False,26,352,340
+Jaipur,2026-07-27,RJAI004,Jai Pizza Kitchen 4,Pizza,4.20000000,422.00000000,2026-08-08,True,False,26,135,132
+Jaipur,2026-07-27,RJAI005,Jai South Indian Kitchen 5,South Indian,4.00000000,276.00000000,,False,False,26,142,130
+Jaipur,2026-07-27,RJAI006,Jai Biryani Kitchen 6,Biryani,4.80000000,450.00000000,2026-07-29,True,False,26,66,81
+Jaipur,2026-07-27,RJAI007,Jai Desserts Kitchen 7,Desserts,4.20000000,236.00000000,,False,False,26,267,230
+Jaipur,2026-07-27,RJAI008,Jai Desserts Kitchen 8,Desserts,4.10000000,228.00000000,2026-08-16,True,False,26,89,92
+Jaipur,2026-07-27,RJAI009,Jai South Indian Kitchen 9,South Indian,3.50000000,272.00000000,,False,False,26,394,386
+Jaipur,2026-07-27,RJAI010,Jai North Indian Kitchen 10,North Indian,3.40000000,327.00000000,,False,False,26,336,320
+Jaipur,2026-07-27,RJAI011,Jai Chinese Kitchen 11,Chinese,4.20000000,366.00000000,2026-08-15,True,False,26,210,242
+Jaipur,2026-07-27,RJAI012,Jai Street Food Kitchen 12,Street Food,4.10000000,171.00000000,,False,False,26,105,114
+Jaipur,2026-07-27,RJAI013,Jai Desserts Kitchen 13,Desserts,3.80000000,195.00000000,,False,False,26,91,90
+Jaipur,2026-07-27,RJAI014,Jai Pizza Kitchen 14,Pizza,4.20000000,516.00000000,2026-07-28,True,False,26,152,144
+Jaipur,2026-07-27,RJAI015,Jai Biryani Kitchen 15,Biryani,3.90000000,457.00000000,2026-08-02,True,False,26,247,287
+Jaipur,2026-07-27,RJAI016,Jai Chinese Kitchen 16,Chinese,3.90000000,295.00000000,2026-08-03,True,False,26,96,112
+Jaipur,2026-07-27,RJAI017,Jai Desserts Kitchen 17,Desserts,3.90000000,262.00000000,2026-07-31,True,False,26,127,133
+Jaipur,2026-07-27,RJAI018,Jai North Indian Kitchen 18,North Indian,3.90000000,401.00000000,,False,False,26,105,74
+Jaipur,2026-07-27,RJAI019,Jai Street Food Kitchen 19,Street Food,4.10000000,162.00000000,,False,False,26,38,38
+Jaipur,2026-07-27,RJAI020,Jai Chinese Kitchen 20,Chinese,3.50000000,308.00000000,2026-08-12,True,False,26,112,106
+Jaipur,2026-07-27,RJAI021,Jai Chinese Kitchen 21,Chinese,3.90000000,363.00000000,2026-07-26,True,False,26,126,153
+Jaipur,2026-07-27,RJAI022,Jai Chinese Kitchen 22,Chinese,4.50000000,341.00000000,,False,False,26,183,137
+Jaipur,2026-07-27,RJAI023,Jai South Indian Kitchen 23,South Indian,3.60000000,201.00000000,,False,False,26,74,73
+Jaipur,2026-07-27,RJAI024,Jai Desserts Kitchen 24,Desserts,3.90000000,181.00000000,,False,False,26,132,108
+Jaipur,2026-07-27,RJAI025,Jai Pizza Kitchen 25,Pizza,3.90000000,443.00000000,,False,False,26,70,60
+Jaipur,2026-07-27,RJAI026,Jai North Indian Kitchen 26,North Indian,3.90000000,317.00000000,2026-08-07,True,False,26,256,266
+Jaipur,2026-07-27,RJAI027,Jai Pizza Kitchen 27,Pizza,3.70000000,469.00000000,,False,False,26,158,180
+Jaipur,2026-07-27,RJAI028,Jai Pizza Kitchen 28,Pizza,4.70000000,451.00000000,2026-08-13,True,False,26,95,90
+Jaipur,2026-07-27,RJAI029,Jai Street Food Kitchen 29,Street Food,4.30000000,145.00000000,,False,False,26,102,91
+Jaipur,2026-07-27,RJAI030,Jai Chinese Kitchen 30,Chinese,4.00000000,326.00000000,2026-07-28,True,False,26,123,146
+Jaipur,2026-07-27,RJAI031,Jai Pizza Kitchen 31,Pizza,3.60000000,515.00000000,,False,False,26,107,90
+Jaipur,2026-07-27,RJAI032,Jai Pizza Kitchen 32,Pizza,4.60000000,417.00000000,2026-07-31,True,False,26,280,293
+Jaipur,2026-07-27,RJAI033,Jai Street Food Kitchen 33,Street Food,3.60000000,158.00000000,,False,False,26,136,125
+Jaipur,2026-07-27,RJAI034,Jai Chinese Kitchen 34,Chinese,4.00000000,320.00000000,,False,False,26,194,167
+Jaipur,2026-07-27,RJAI035,Jai South Indian Kitchen 35,South Indian,4.30000000,298.00000000,2026-08-13,True,False,26,387,378
+Jaipur,2026-07-27,RJAI036,Jai Street Food Kitchen 36,Street Food,4.10000000,157.00000000,,False,False,26,240,224
+Jaipur,2026-07-27,RJAI037,Jai Biryani Kitchen 37,Biryani,4.00000000,438.00000000,,False,False,26,189,199
+Jaipur,2026-07-27,RJAI038,Jai South Indian Kitchen 38,South Indian,3.80000000,208.00000000,,False,False,26,352,351
+Jaipur,2026-07-27,RJAI039,Jai Desserts Kitchen 39,Desserts,3.90000000,185.00000000,,False,False,26,136,93
+Jaipur,2026-07-27,RJAI040,Jai Chinese Kitchen 40,Chinese,4.80000000,342.00000000,2026-08-16,True,False,26,137,159
+Jaipur,2026-07-27,RJAI041,Jai Street Food Kitchen 41,Street Food,4.20000000,206.00000000,2026-07-26,True,False,26,114,122
+Jaipur,2026-07-27,RJAI042,Jai Chinese Kitchen 42,Chinese,4.20000000,385.00000000,,False,False,26,168,183
+Jaipur,2026-07-27,RJAI043,Jai South Indian Kitchen 43,South Indian,3.90000000,283.00000000,2026-07-27,True,False,26,67,79
+Jaipur,2026-07-27,RJAI044,Jai Biryani Kitchen 44,Biryani,4.20000000,407.00000000,2026-08-04,True,False,26,301,302
+Jaipur,2026-07-27,RJAI045,Jai Street Food Kitchen 45,Street Food,3.70000000,155.00000000,,False,False,26,160,155
+Jaipur,2026-07-27,RJAI046,Jai Healthy Kitchen 46,Healthy,3.80000000,358.00000000,,False,False,26,476,496
+Jaipur,2026-07-27,RJAI047,Jai Pizza Kitchen 47,Pizza,3.70000000,473.00000000,,False,False,26,93,104
+Jaipur,2026-07-27,RJAI048,Jai Chinese Kitchen 48,Chinese,4.20000000,288.00000000,,False,False,26,233,223
+Jaipur,2026-07-27,RJAI049,Jai Biryani Kitchen 49,Biryani,4.10000000,347.00000000,2026-07-31,True,False,26,129,134
+Jaipur,2026-07-27,RJAI050,Jai South Indian Kitchen 50,South Indian,4.00000000,216.00000000,,False,False,26,113,94
+Jaipur,2026-07-27,RJAI051,Jai Pizza Kitchen 51,Pizza,4.60000000,465.00000000,2026-08-09,True,False,26,491,524
+Jaipur,2026-07-27,RJAI052,Jai Chinese Kitchen 52,Chinese,3.60000000,271.00000000,,False,False,26,108,94
+Jaipur,2026-07-27,RJAI053,Jai Biryani Kitchen 53,Biryani,3.90000000,399.00000000,,False,False,26,119,115
+Jaipur,2026-07-27,RJAI054,Jai Healthy Kitchen 54,Healthy,4.00000000,454.00000000,2026-08-06,True,False,26,68,74
+Jaipur,2026-07-27,RJAI055,Jai Pizza Kitchen 55,Pizza,3.90000000,450.00000000,2026-08-06,True,False,26,93,110
+Jaipur,2026-07-27,RJAI056,Jai Desserts Kitchen 56,Desserts,3.70000000,179.00000000,,False,False,26,309,312
+Jaipur,2026-07-27,RJAI057,Jai Chinese Kitchen 57,Chinese,3.70000000,342.00000000,2026-07-29,True,False,26,208,228
+Jaipur,2026-07-27,RJAI058,Jai Street Food Kitchen 58,Street Food,4.10000000,186.00000000,2026-08-04,True,False,26,124,144
+Jaipur,2026-07-27,RJAI059,Jai Biryani Kitchen 59,Biryani,4.30000000,338.00000000,2026-07-26,True,False,26,446,430
+Jaipur,2026-07-27,RJAI060,Jai Desserts Kitchen 60,Desserts,3.50000000,197.00000000,2026-07-27,True,False,26,42,40
+Jaipur,2026-07-27,RJAI061,Jai Pizza Kitchen 61,Pizza,4.20000000,431.00000000,,False,False,26,160,177
+Jaipur,2026-07-27,RJAI062,Jai Desserts Kitchen 62,Desserts,3.50000000,231.00000000,,False,False,26,111,111
+Jaipur,2026-07-27,RJAI063,Jai Desserts Kitchen 63,Desserts,4.10000000,239.00000000,,False,False,26,272,245
+Jaipur,2026-07-27,RJAI064,Jai Healthy Kitchen 64,Healthy,4.20000000,435.00000000,,False,False,26,228,200
+Jaipur,2026-07-27,RJAI065,Jai South Indian Kitchen 65,South Indian,3.70000000,266.00000000,2026-08-05,True,False,26,262,270
+Jaipur,2026-07-27,RJAI066,Jai Pizza Kitchen 66,Pizza,4.60000000,493.00000000,2026-07-29,True,False,26,1110,1142
+Jaipur,2026-07-27,RJAI067,Jai Healthy Kitchen 67,Healthy,3.90000000,396.00000000,,False,False,26,139,142
+Jaipur,2026-07-27,RJAI068,Jai Desserts Kitchen 68,Desserts,4.00000000,210.00000000,,False,False,26,100,96
+Jaipur,2026-07-27,RJAI069,Jai Chinese Kitchen 69,Chinese,4.00000000,343.00000000,,False,False,26,197,234
+Jaipur,2026-07-27,RJAI070,Jai South Indian Kitchen 70,South Indian,4.00000000,284.00000000,,False,False,26,277,279
+Jaipur,2026-07-27,RJAI071,Jai South Indian Kitchen 71,South Indian,4.00000000,260.00000000,2026-08-15,True,False,26,132,156
+Jaipur,2026-07-27,RJAI072,Jai South Indian Kitchen 72,South Indian,3.50000000,268.00000000,,False,False,26,137,149
+Jaipur,2026-07-27,RJAI073,Jai Chinese Kitchen 73,Chinese,4.00000000,286.00000000,2026-07-31,True,False,26,125,156
+Jaipur,2026-07-27,RJAI074,Jai Chinese Kitchen 74,Chinese,4.00000000,372.00000000,2026-08-05,True,False,26,110,111
+Jaipur,2026-07-27,RJAI075,Jai North Indian Kitchen 75,North Indian,4.00000000,358.00000000,,False,False,26,385,382
+Jaipur,2026-07-27,RJAI076,Jai Pizza Kitchen 76,Pizza,3.10000000,390.00000000,,False,False,26,49,42
+Jaipur,2026-07-27,RJAI077,Jai Desserts Kitchen 77,Desserts,3.80000000,217.00000000,,False,False,26,162,149
+Jaipur,2026-07-27,RJAI078,Jai Street Food Kitchen 78,Street Food,3.60000000,173.00000000,,False,False,26,241,262
+Jaipur,2026-07-27,RJAI079,Jai Biryani Kitchen 79,Biryani,3.80000000,338.00000000,,False,False,26,140,150
+Jaipur,2026-07-27,RJAI080,Jai Pizza Kitchen 80,Pizza,4.50000000,473.00000000,2026-07-29,True,False,26,353,362
+Jaipur,2026-07-27,RJAI081,Jai Street Food Kitchen 81,Street Food,4.70000000,191.00000000,2026-07-25,True,False,26,291,298
+Jaipur,2026-07-27,RJAI082,Jai South Indian Kitchen 82,South Indian,3.50000000,218.00000000,,False,False,26,154,159
+Jaipur,2026-07-27,RJAI083,Jai South Indian Kitchen 83,South Indian,3.90000000,245.00000000,,False,False,26,160,173
+Jaipur,2026-07-27,RJAI084,Jai Desserts Kitchen 84,Desserts,4.30000000,253.00000000,2026-08-02,True,False,26,162,130
+Jaipur,2026-07-27,RJAI085,Jai Pizza Kitchen 85,Pizza,4.40000000,407.00000000,2026-08-07,True,False,26,403,427
+Jaipur,2026-07-27,RJAI086,Jai Chinese Kitchen 86,Chinese,4.30000000,279.00000000,2026-08-08,True,False,26,78,90
+Jaipur,2026-07-27,RJAI087,Jai Healthy Kitchen 87,Healthy,4.80000000,445.00000000,2026-08-03,True,False,26,344,359
+Jaipur,2026-07-27,RJAI088,Jai Chinese Kitchen 88,Chinese,3.90000000,395.00000000,2026-08-10,True,False,26,250,237
+Jaipur,2026-07-27,RJAI089,Jai Desserts Kitchen 89,Desserts,4.50000000,254.00000000,2026-07-30,True,False,26,345,379
+Jaipur,2026-07-27,RJAI090,Jai Healthy Kitchen 90,Healthy,4.20000000,334.00000000,,False,False,26,162,169
+Jaipur,2026-07-27,RJAI091,Jai South Indian Kitchen 91,South Indian,4.30000000,241.00000000,2026-07-28,True,False,26,400,411
+Jaipur,2026-07-27,RJAI092,Jai Chinese Kitchen 92,Chinese,4.00000000,308.00000000,,False,False,26,68,65
+Jaipur,2026-07-27,RJAI093,Jai Healthy Kitchen 93,Healthy,4.10000000,459.00000000,2026-07-29,True,False,26,125,136
+Jaipur,2026-07-27,RJAI094,Jai Biryani Kitchen 94,Biryani,3.50000000,446.00000000,,False,False,26,170,169
+Jaipur,2026-07-27,RJAI095,Jai Chinese Kitchen 95,Chinese,4.10000000,274.00000000,2026-08-05,True,False,26,524,536
+Jaipur,2026-07-27,RJAI096,Jai Biryani Kitchen 96,Biryani,4.00000000,356.00000000,,False,False,26,240,224
+Jaipur,2026-07-27,RJAI097,Jai Pizza Kitchen 97,Pizza,4.60000000,409.00000000,2026-07-27,True,False,26,226,240
+Jaipur,2026-07-27,RJAI098,Jai Healthy Kitchen 98,Healthy,4.90000000,370.00000000,2026-07-27,True,False,26,888,980
+Jaipur,2026-07-27,RJAI099,Jai Healthy Kitchen 99,Healthy,3.90000000,397.00000000,,False,False,26,211,216
+Jaipur,2026-07-27,RJAI100,Jai Street Food Kitchen 100,Street Food,3.50000000,169.00000000,,False,False,26,98,124
+Jaipur,2026-07-27,RJAI101,Jai Pizza Kitchen 101,Pizza,4.40000000,481.00000000,,False,False,26,406,368
+Jaipur,2026-07-27,RJAI102,Jai Desserts Kitchen 102,Desserts,4.00000000,258.00000000,2026-07-29,True,False,26,271,277
+Jaipur,2026-07-27,RJAI103,Jai Biryani Kitchen 103,Biryani,4.10000000,488.00000000,2026-08-12,True,False,26,474,455
+Jaipur,2026-07-27,RJAI104,Jai Biryani Kitchen 104,Biryani,4.50000000,487.00000000,,False,False,26,127,152
+Jaipur,2026-07-27,RJAI105,Jai North Indian Kitchen 105,North Indian,3.60000000,347.00000000,,False,False,26,121,118
+Jaipur,2026-07-27,RJAI106,Jai North Indian Kitchen 106,North Indian,4.40000000,424.00000000,2026-08-06,True,False,26,377,373
+Jaipur,2026-07-27,RJAI107,Jai Desserts Kitchen 107,Desserts,4.20000000,251.00000000,,False,False,26,178,157
+Jaipur,2026-07-27,RJAI108,Jai Chinese Kitchen 108,Chinese,4.00000000,278.00000000,,False,False,26,184,195
+Jaipur,2026-07-27,RJAI109,Jai North Indian Kitchen 109,North Indian,4.00000000,378.00000000,2026-08-03,True,False,26,114,135
+Jaipur,2026-07-27,RJAI110,Jai Pizza Kitchen 110,Pizza,3.50000000,497.00000000,,False,False,26,269,286
+Jaipur,2026-07-27,RJAI111,Jai Desserts Kitchen 111,Desserts,3.80000000,243.00000000,,False,False,26,83,68
+Jaipur,2026-07-27,RJAI112,Jai Pizza Kitchen 112,Pizza,4.00000000,399.00000000,2026-07-29,True,False,26,107,101
+Jaipur,2026-07-27,RJAI113,Jai North Indian Kitchen 113,North Indian,4.40000000,333.00000000,,False,False,26,438,480
+Jaipur,2026-07-27,RJAI114,Jai Healthy Kitchen 114,Healthy,3.70000000,360.00000000,,False,False,26,136,133
+Jaipur,2026-07-27,RJAI115,Jai Desserts Kitchen 115,Desserts,3.50000000,215.00000000,,False,False,26,164,201
+Jaipur,2026-07-27,RJAI116,Jai Healthy Kitchen 116,Healthy,4.20000000,387.00000000,2026-08-13,True,False,26,145,130
+Jaipur,2026-07-27,RJAI117,Jai North Indian Kitchen 117,North Indian,3.60000000,405.00000000,,False,False,26,223,209
+Jaipur,2026-07-27,RJAI118,Jai Biryani Kitchen 118,Biryani,4.00000000,472.00000000,,False,False,26,78,81
+Jaipur,2026-07-27,RJAI119,Jai North Indian Kitchen 119,North Indian,3.60000000,382.00000000,,False,False,26,285,307
+Kolkata,2026-07-27,RKOL000,Kol Chinese Kitchen 0,Chinese,4.50000000,294.00000000,2026-08-12,True,False,26,234,233
+Kolkata,2026-07-27,RKOL001,Kol Chinese Kitchen 1,Chinese,4.00000000,338.00000000,,False,False,26,57,57
+Kolkata,2026-07-27,RKOL002,Kol Biryani Kitchen 2,Biryani,3.70000000,450.00000000,,False,False,26,229,221
+Kolkata,2026-07-27,RKOL003,Kol Chinese Kitchen 3,Chinese,4.40000000,349.00000000,2026-07-27,True,False,26,202,189
+Kolkata,2026-07-27,RKOL004,Kol Desserts Kitchen 4,Desserts,3.90000000,224.00000000,2026-07-26,True,False,26,61,53
+Kolkata,2026-07-27,RKOL005,Kol South Indian Kitchen 5,South Indian,3.80000000,288.00000000,2026-08-10,True,False,26,180,180
+Kolkata,2026-07-27,RKOL006,Kol South Indian Kitchen 6,South Indian,3.90000000,229.00000000,,False,False,26,82,82
+Kolkata,2026-07-27,RKOL007,Kol Chinese Kitchen 7,Chinese,3.40000000,300.00000000,,False,False,26,140,131
+Kolkata,2026-07-27,RKOL008,Kol Biryani Kitchen 8,Biryani,3.20000000,373.00000000,,False,False,26,83,88
+Kolkata,2026-07-27,RKOL009,Kol Chinese Kitchen 9,Chinese,4.20000000,352.00000000,,False,False,26,262,301
+Kolkata,2026-07-27,RKOL010,Kol South Indian Kitchen 10,South Indian,4.20000000,237.00000000,,False,False,26,191,164
+Kolkata,2026-07-27,RKOL011,Kol Desserts Kitchen 11,Desserts,4.40000000,250.00000000,2026-07-29,True,False,26,198,192
+Kolkata,2026-07-27,RKOL012,Kol North Indian Kitchen 12,North Indian,4.00000000,316.00000000,,False,False,26,264,289
+Kolkata,2026-07-27,RKOL013,Kol Chinese Kitchen 13,Chinese,4.10000000,383.00000000,,False,False,26,156,132
+Kolkata,2026-07-27,RKOL014,Kol Pizza Kitchen 14,Pizza,4.10000000,486.00000000,,False,False,26,129,111
+Kolkata,2026-07-27,RKOL015,Kol Chinese Kitchen 15,Chinese,3.70000000,318.00000000,,False,False,26,332,330
+Kolkata,2026-07-27,RKOL016,Kol North Indian Kitchen 16,North Indian,4.10000000,325.00000000,2026-07-31,True,False,26,128,150
+Kolkata,2026-07-27,RKOL017,Kol Street Food Kitchen 17,Street Food,3.80000000,185.00000000,2026-07-30,True,False,26,51,47
+Kolkata,2026-07-27,RKOL018,Kol North Indian Kitchen 18,North Indian,4.00000000,345.00000000,2026-08-15,True,False,26,156,180
+Kolkata,2026-07-27,RKOL019,Kol Chinese Kitchen 19,Chinese,4.20000000,381.00000000,,False,False,26,180,204
+Kolkata,2026-07-27,RKOL020,Kol Desserts Kitchen 20,Desserts,3.60000000,247.00000000,,False,False,26,135,142
+Kolkata,2026-07-27,RKOL021,Kol Healthy Kitchen 21,Healthy,4.20000000,359.00000000,,False,False,26,354,386
+Kolkata,2026-07-27,RKOL022,Kol Street Food Kitchen 22,Street Food,4.30000000,166.00000000,,False,False,26,90,92
+Kolkata,2026-07-27,RKOL023,Kol South Indian Kitchen 23,South Indian,3.70000000,200.00000000,,False,False,26,114,139
+Kolkata,2026-07-27,RKOL024,Kol Healthy Kitchen 24,Healthy,3.70000000,431.00000000,,False,False,26,124,109
+Kolkata,2026-07-27,RKOL025,Kol South Indian Kitchen 25,South Indian,4.00000000,285.00000000,,False,False,26,219,228
+Kolkata,2026-07-27,RKOL026,Kol Chinese Kitchen 26,Chinese,4.20000000,293.00000000,,False,False,26,147,162
+Kolkata,2026-07-27,RKOL027,Kol Healthy Kitchen 27,Healthy,4.30000000,359.00000000,2026-07-26,True,False,26,247,278
+Kolkata,2026-07-27,RKOL028,Kol South Indian Kitchen 28,South Indian,3.70000000,298.00000000,,False,False,26,144,143
+Kolkata,2026-07-27,RKOL029,Kol South Indian Kitchen 29,South Indian,4.60000000,282.00000000,2026-08-10,True,False,26,289,330
+Kolkata,2026-07-27,RKOL030,Kol North Indian Kitchen 30,North Indian,3.70000000,352.00000000,,False,False,26,204,201
+Kolkata,2026-07-27,RKOL031,Kol Biryani Kitchen 31,Biryani,4.30000000,474.00000000,,False,False,26,122,125
+Kolkata,2026-07-27,RKOL032,Kol Street Food Kitchen 32,Street Food,4.10000000,176.00000000,2026-08-06,True,False,26,245,280
+Kolkata,2026-07-27,RKOL033,Kol Street Food Kitchen 33,Street Food,4.20000000,170.00000000,2026-07-28,True,False,26,147,153
+Kolkata,2026-07-27,RKOL034,Kol Chinese Kitchen 34,Chinese,3.50000000,270.00000000,,False,False,26,138,136
+Kolkata,2026-07-27,RKOL035,Kol Chinese Kitchen 35,Chinese,4.80000000,264.00000000,2026-08-09,True,False,26,65,57
+Kolkata,2026-07-27,RKOL036,Kol Chinese Kitchen 36,Chinese,3.30000000,314.00000000,,False,False,26,39,49
+Kolkata,2026-07-27,RKOL037,Kol Pizza Kitchen 37,Pizza,3.80000000,416.00000000,,False,False,26,344,314
+Kolkata,2026-07-27,RKOL038,Kol Pizza Kitchen 38,Pizza,3.40000000,527.00000000,,False,False,26,58,76
+Kolkata,2026-07-27,RKOL039,Kol Biryani Kitchen 39,Biryani,3.60000000,444.00000000,,False,False,26,134,123
+Kolkata,2026-07-27,RKOL040,Kol South Indian Kitchen 40,South Indian,3.90000000,237.00000000,,False,False,26,65,54
+Kolkata,2026-07-27,RKOL041,Kol Desserts Kitchen 41,Desserts,3.90000000,185.00000000,,False,False,26,177,178
+Kolkata,2026-07-27,RKOL042,Kol Healthy Kitchen 42,Healthy,4.20000000,322.00000000,2026-08-16,True,False,26,144,146
+Kolkata,2026-07-27,RKOL043,Kol South Indian Kitchen 43,South Indian,4.00000000,250.00000000,2026-08-07,True,False,26,203,220
+Kolkata,2026-07-27,RKOL044,Kol Healthy Kitchen 44,Healthy,4.20000000,427.00000000,,False,False,26,171,183
+Kolkata,2026-07-27,RKOL045,Kol Street Food Kitchen 45,Street Food,4.00000000,158.00000000,,False,False,26,320,354
+Kolkata,2026-07-27,RKOL046,Kol South Indian Kitchen 46,South Indian,3.80000000,266.00000000,,False,False,26,111,125
+Kolkata,2026-07-27,RKOL047,Kol Healthy Kitchen 47,Healthy,4.50000000,354.00000000,2026-07-26,True,False,26,161,166
+Kolkata,2026-07-27,RKOL048,Kol Biryani Kitchen 48,Biryani,3.70000000,467.00000000,,False,False,26,61,59
+Kolkata,2026-07-27,RKOL049,Kol Street Food Kitchen 49,Street Food,4.30000000,173.00000000,,False,False,26,538,483
+Kolkata,2026-07-27,RKOL050,Kol Street Food Kitchen 50,Street Food,4.20000000,191.00000000,,False,False,26,97,92
+Kolkata,2026-07-27,RKOL051,Kol South Indian Kitchen 51,South Indian,3.60000000,274.00000000,,False,False,26,85,97
+Kolkata,2026-07-27,RKOL052,Kol North Indian Kitchen 52,North Indian,4.90000000,430.00000000,,False,False,26,349,353
+Kolkata,2026-07-27,RKOL053,Kol Street Food Kitchen 53,Street Food,3.80000000,154.00000000,,False,False,26,280,270
+Kolkata,2026-07-27,RKOL054,Kol Healthy Kitchen 54,Healthy,3.80000000,444.00000000,2026-08-06,True,False,26,39,64
+Kolkata,2026-07-27,RKOL055,Kol Pizza Kitchen 55,Pizza,4.20000000,420.00000000,,False,False,26,349,417
+Kolkata,2026-07-27,RKOL056,Kol Desserts Kitchen 56,Desserts,4.00000000,189.00000000,2026-07-30,True,False,26,279,293
+Kolkata,2026-07-27,RKOL057,Kol North Indian Kitchen 57,North Indian,4.60000000,404.00000000,2026-08-11,True,False,26,274,292
+Kolkata,2026-07-27,RKOL058,Kol Street Food Kitchen 58,Street Food,4.10000000,150.00000000,,False,False,26,187,206
+Kolkata,2026-07-27,RKOL059,Kol Pizza Kitchen 59,Pizza,4.20000000,432.00000000,2026-08-05,True,False,26,277,306
+Kolkata,2026-07-27,RKOL060,Kol Biryani Kitchen 60,Biryani,4.10000000,371.00000000,,False,False,26,87,83
+Kolkata,2026-07-27,RKOL061,Kol Pizza Kitchen 61,Pizza,4.30000000,515.00000000,2026-08-08,True,False,26,135,152
+Kolkata,2026-07-27,RKOL062,Kol Pizza Kitchen 62,Pizza,4.20000000,450.00000000,,False,False,26,234,248
+Kolkata,2026-07-27,RKOL063,Kol Desserts Kitchen 63,Desserts,3.90000000,235.00000000,,False,False,26,185,199
+Kolkata,2026-07-27,RKOL064,Kol Biryani Kitchen 64,Biryani,3.90000000,422.00000000,2026-08-09,True,False,26,143,148
+Kolkata,2026-07-27,RKOL065,Kol Healthy Kitchen 65,Healthy,3.50000000,396.00000000,,False,False,26,68,64
+Kolkata,2026-07-27,RKOL066,Kol Street Food Kitchen 66,Street Food,4.60000000,212.00000000,2026-08-08,True,False,26,133,160
+Kolkata,2026-07-27,RKOL067,Kol Chinese Kitchen 67,Chinese,3.60000000,303.00000000,,False,False,26,236,207
+Kolkata,2026-07-27,RKOL068,Kol Pizza Kitchen 68,Pizza,4.10000000,539.00000000,,False,False,26,296,270
+Kolkata,2026-07-27,RKOL069,Kol South Indian Kitchen 69,South Indian,4.30000000,213.00000000,,False,False,26,328,292
+Kolkata,2026-07-27,RKOL070,Kol North Indian Kitchen 70,North Indian,4.70000000,309.00000000,2026-08-13,True,False,26,259,236
+Kolkata,2026-07-27,RKOL071,Kol North Indian Kitchen 71,North Indian,4.00000000,343.00000000,2026-07-29,True,False,26,132,106
+Kolkata,2026-07-27,RKOL072,Kol North Indian Kitchen 72,North Indian,3.30000000,293.00000000,,False,False,26,83,78
+Kolkata,2026-07-27,RKOL073,Kol Pizza Kitchen 73,Pizza,3.90000000,364.00000000,2026-08-14,True,False,26,299,321
+Kolkata,2026-07-27,RKOL074,Kol Chinese Kitchen 74,Chinese,4.10000000,276.00000000,,False,False,26,281,262
+Kolkata,2026-07-27,RKOL075,Kol North Indian Kitchen 75,North Indian,4.30000000,290.00000000,,False,False,26,118,115
+Kolkata,2026-07-27,RKOL076,Kol Pizza Kitchen 76,Pizza,4.20000000,362.00000000,2026-07-25,True,False,26,547,625
+Kolkata,2026-07-27,RKOL077,Kol Biryani Kitchen 77,Biryani,4.60000000,465.00000000,,False,False,26,221,188
+Kolkata,2026-07-27,RKOL078,Kol South Indian Kitchen 78,South Indian,4.00000000,279.00000000,,False,False,26,128,114
+Kolkata,2026-07-27,RKOL079,Kol Chinese Kitchen 79,Chinese,4.10000000,318.00000000,,False,False,26,369,363
+Kolkata,2026-07-27,RKOL080,Kol South Indian Kitchen 80,South Indian,3.00000000,274.00000000,,False,False,26,69,81
+Kolkata,2026-07-27,RKOL081,Kol Desserts Kitchen 81,Desserts,4.00000000,193.00000000,,False,False,26,139,161
+Kolkata,2026-07-27,RKOL082,Kol Healthy Kitchen 82,Healthy,3.80000000,457.00000000,,False,False,26,128,122
+Kolkata,2026-07-27,RKOL083,Kol Street Food Kitchen 83,Street Food,3.70000000,154.00000000,2026-08-05,True,False,26,126,111
+Kolkata,2026-07-27,RKOL084,Kol Biryani Kitchen 84,Biryani,3.80000000,336.00000000,,False,False,26,217,236
+Kolkata,2026-07-27,RKOL085,Kol Healthy Kitchen 85,Healthy,4.30000000,397.00000000,,False,False,26,424,402
+Kolkata,2026-07-27,RKOL086,Kol Biryani Kitchen 86,Biryani,4.10000000,474.00000000,,False,False,26,48,54
+Kolkata,2026-07-27,RKOL087,Kol Desserts Kitchen 87,Desserts,4.00000000,252.00000000,2026-08-07,True,False,26,76,92
+Kolkata,2026-07-27,RKOL088,Kol Chinese Kitchen 88,Chinese,3.80000000,285.00000000,,False,False,26,99,94
+Kolkata,2026-07-27,RKOL089,Kol Biryani Kitchen 89,Biryani,4.30000000,496.00000000,2026-08-05,True,False,26,135,155
+Kolkata,2026-07-27,RKOL090,Kol Healthy Kitchen 90,Healthy,3.50000000,354.00000000,,False,False,26,275,271
+Kolkata,2026-07-27,RKOL091,Kol Biryani Kitchen 91,Biryani,4.30000000,434.00000000,2026-08-08,True,False,26,200,196
+Kolkata,2026-07-27,RKOL092,Kol Street Food Kitchen 92,Street Food,4.20000000,149.00000000,,False,False,26,43,48
+Kolkata,2026-07-27,RKOL093,Kol Biryani Kitchen 93,Biryani,4.10000000,375.00000000,2026-08-07,True,False,26,437,431
+Kolkata,2026-07-27,RKOL094,Kol Healthy Kitchen 94,Healthy,4.20000000,340.00000000,,False,False,26,224,250
+Kolkata,2026-07-27,RKOL095,Kol Street Food Kitchen 95,Street Food,4.00000000,154.00000000,,False,False,26,118,107
+Kolkata,2026-07-27,RKOL096,Kol Chinese Kitchen 96,Chinese,4.00000000,393.00000000,,False,False,26,209,202
+Kolkata,2026-07-27,RKOL097,Kol Biryani Kitchen 97,Biryani,4.60000000,491.00000000,2026-08-03,True,False,26,75,99
+Kolkata,2026-07-27,RKOL098,Kol North Indian Kitchen 98,North Indian,4.20000000,430.00000000,2026-08-12,True,False,26,141,184
+Kolkata,2026-07-27,RKOL099,Kol Street Food Kitchen 99,Street Food,3.80000000,169.00000000,,False,False,26,157,182
+Kolkata,2026-07-27,RKOL100,Kol Pizza Kitchen 100,Pizza,3.70000000,419.00000000,,False,False,26,143,156
+Kolkata,2026-07-27,RKOL101,Kol Biryani Kitchen 101,Biryani,4.20000000,446.00000000,2026-08-09,True,False,26,139,145
+Kolkata,2026-07-27,RKOL102,Kol North Indian Kitchen 102,North Indian,4.50000000,354.00000000,2026-07-27,True,False,26,248,248
+Kolkata,2026-07-27,RKOL103,Kol Street Food Kitchen 103,Street Food,4.50000000,195.00000000,,False,False,26,283,321
+Kolkata,2026-07-27,RKOL104,Kol Pizza Kitchen 104,Pizza,4.30000000,483.00000000,2026-08-03,True,False,26,188,189
+Kolkata,2026-07-27,RKOL105,Kol North Indian Kitchen 105,North Indian,3.80000000,315.00000000,,False,False,26,109,139
+Kolkata,2026-07-27,RKOL106,Kol Chinese Kitchen 106,Chinese,4.30000000,307.00000000,,False,False,26,77,71
+Kolkata,2026-07-27,RKOL107,Kol Pizza Kitchen 107,Pizza,3.20000000,371.00000000,,False,False,26,112,129
+Kolkata,2026-07-27,RKOL108,Kol Healthy Kitchen 108,Healthy,3.90000000,320.00000000,2026-08-01,True,False,26,232,238
+Kolkata,2026-07-27,RKOL109,Kol Pizza Kitchen 109,Pizza,4.00000000,469.00000000,,False,False,26,58,62
+Kolkata,2026-07-27,RKOL110,Kol Street Food Kitchen 110,Street Food,4.40000000,199.00000000,2026-08-03,True,False,26,610,721
+Kolkata,2026-07-27,RKOL111,Kol South Indian Kitchen 111,South Indian,3.70000000,242.00000000,,False,False,26,257,285
+Kolkata,2026-07-27,RKOL112,Kol Pizza Kitchen 112,Pizza,4.70000000,452.00000000,2026-08-02,True,False,26,294,322
+Kolkata,2026-07-27,RKOL113,Kol Desserts Kitchen 113,Desserts,4.60000000,229.00000000,2026-08-13,True,False,26,331,377
+Kolkata,2026-07-27,RKOL114,Kol Chinese Kitchen 114,Chinese,3.70000000,329.00000000,,False,False,26,92,102
+Kolkata,2026-07-27,RKOL115,Kol North Indian Kitchen 115,North Indian,4.10000000,396.00000000,2026-07-28,True,False,26,197,218
+Kolkata,2026-07-27,RKOL116,Kol Desserts Kitchen 116,Desserts,4.40000000,186.00000000,,False,False,26,503,529
+Kolkata,2026-07-27,RKOL117,Kol North Indian Kitchen 117,North Indian,3.90000000,308.00000000,,False,False,26,191,226
+Kolkata,2026-07-27,RKOL118,Kol North Indian Kitchen 118,North Indian,3.30000000,332.00000000,,False,False,26,46,40
+Kolkata,2026-07-27,RKOL119,Kol Chinese Kitchen 119,Chinese,3.70000000,386.00000000,2026-07-26,True,False,26,163,160
+Mumbai,2026-07-27,RMUM000,Mum Biryani Kitchen 0,Biryani,4.40000000,432.00000000,,False,False,26,95,91
+Mumbai,2026-07-27,RMUM001,Mum Biryani Kitchen 1,Biryani,4.30000000,426.00000000,,False,False,26,174,161
+Mumbai,2026-07-27,RMUM002,Mum Desserts Kitchen 2,Desserts,3.80000000,201.00000000,,False,False,26,213,232
+Mumbai,2026-07-27,RMUM003,Mum Street Food Kitchen 3,Street Food,3.30000000,178.00000000,,False,False,26,44,50
+Mumbai,2026-07-27,RMUM004,Mum Pizza Kitchen 4,Pizza,4.40000000,521.00000000,2026-08-10,True,False,26,83,75
+Mumbai,2026-07-27,RMUM005,Mum Pizza Kitchen 5,Pizza,3.70000000,458.00000000,,False,False,26,98,110
+Mumbai,2026-07-27,RMUM006,Mum Street Food Kitchen 6,Street Food,4.30000000,160.00000000,,False,False,26,276,283
+Mumbai,2026-07-27,RMUM007,Mum Chinese Kitchen 7,Chinese,4.20000000,330.00000000,,False,False,26,202,235
+Mumbai,2026-07-27,RMUM008,Mum Desserts Kitchen 8,Desserts,4.00000000,191.00000000,2026-07-30,True,False,26,74,94
+Mumbai,2026-07-27,RMUM009,Mum Street Food Kitchen 9,Street Food,3.70000000,156.00000000,,False,False,26,94,88
+Mumbai,2026-07-27,RMUM010,Mum Desserts Kitchen 10,Desserts,4.00000000,247.00000000,,False,False,26,155,150
+Mumbai,2026-07-27,RMUM011,Mum South Indian Kitchen 11,South Indian,4.30000000,240.00000000,2026-08-12,True,False,26,135,156
+Mumbai,2026-07-27,RMUM012,Mum Healthy Kitchen 12,Healthy,3.90000000,386.00000000,,False,False,26,68,53
+Mumbai,2026-07-27,RMUM013,Mum Desserts Kitchen 13,Desserts,3.70000000,225.00000000,,False,False,26,61,54
+Mumbai,2026-07-27,RMUM014,Mum Pizza Kitchen 14,Pizza,4.00000000,393.00000000,2026-08-07,True,False,26,273,334
+Mumbai,2026-07-27,RMUM015,Mum Chinese Kitchen 15,Chinese,4.10000000,301.00000000,,False,False,26,84,82
+Mumbai,2026-07-27,RMUM016,Mum Desserts Kitchen 16,Desserts,4.10000000,206.00000000,2026-08-04,True,False,26,287,289
+Mumbai,2026-07-27,RMUM017,Mum Desserts Kitchen 17,Desserts,3.90000000,245.00000000,,False,False,26,161,189
+Mumbai,2026-07-27,RMUM018,Mum Chinese Kitchen 18,Chinese,4.00000000,351.00000000,,False,False,26,138,124
+Mumbai,2026-07-27,RMUM019,Mum Street Food Kitchen 19,Street Food,3.90000000,144.00000000,2026-08-01,True,False,26,121,116
+Mumbai,2026-07-27,RMUM020,Mum Desserts Kitchen 20,Desserts,4.40000000,189.00000000,2026-08-16,True,False,26,188,203
+Mumbai,2026-07-27,RMUM021,Mum Street Food Kitchen 21,Street Food,4.00000000,196.00000000,,False,False,26,430,461
+Mumbai,2026-07-27,RMUM022,Mum Desserts Kitchen 22,Desserts,3.80000000,200.00000000,,False,False,26,81,60
+Mumbai,2026-07-27,RMUM023,Mum Desserts Kitchen 23,Desserts,3.80000000,232.00000000,2026-08-10,True,False,26,111,101
+Mumbai,2026-07-27,RMUM024,Mum Healthy Kitchen 24,Healthy,3.70000000,417.00000000,,False,False,26,266,272
+Mumbai,2026-07-27,RMUM025,Mum South Indian Kitchen 25,South Indian,4.30000000,230.00000000,2026-08-02,True,False,26,412,417
+Mumbai,2026-07-27,RMUM026,Mum Desserts Kitchen 26,Desserts,3.50000000,232.00000000,,False,False,26,147,152
+Mumbai,2026-07-27,RMUM027,Mum North Indian Kitchen 27,North Indian,4.20000000,391.00000000,2026-08-07,True,False,26,226,244
+Mumbai,2026-07-27,RMUM028,Mum North Indian Kitchen 28,North Indian,4.30000000,411.00000000,2026-08-07,True,False,26,277,282
+Mumbai,2026-07-27,RMUM029,Mum North Indian Kitchen 29,North Indian,4.00000000,356.00000000,,False,False,26,268,237
+Mumbai,2026-07-27,RMUM030,Mum Biryani Kitchen 30,Biryani,4.20000000,445.00000000,2026-08-14,True,False,26,205,192
+Mumbai,2026-07-27,RMUM031,Mum Healthy Kitchen 31,Healthy,3.80000000,317.00000000,2026-07-31,True,False,26,135,122
+Mumbai,2026-07-27,RMUM032,Mum Desserts Kitchen 32,Desserts,3.50000000,180.00000000,,False,False,26,134,142
+Mumbai,2026-07-27,RMUM033,Mum Desserts Kitchen 33,Desserts,4.10000000,233.00000000,,False,False,26,175,176
+Mumbai,2026-07-27,RMUM034,Mum Biryani Kitchen 34,Biryani,3.90000000,488.00000000,2026-07-27,True,False,26,119,165
+Mumbai,2026-07-27,RMUM035,Mum South Indian Kitchen 35,South Indian,3.60000000,295.00000000,,False,False,26,290,289
+Mumbai,2026-07-27,RMUM036,Mum North Indian Kitchen 36,North Indian,4.10000000,370.00000000,2026-08-01,True,False,26,133,158
+Mumbai,2026-07-27,RMUM037,Mum South Indian Kitchen 37,South Indian,4.00000000,266.00000000,2026-08-14,True,False,26,493,529
+Mumbai,2026-07-27,RMUM038,Mum Street Food Kitchen 38,Street Food,3.80000000,153.00000000,,False,False,26,114,115
+Mumbai,2026-07-27,RMUM039,Mum South Indian Kitchen 39,South Indian,4.20000000,276.00000000,,False,False,26,338,379
+Mumbai,2026-07-27,RMUM040,Mum Pizza Kitchen 40,Pizza,4.50000000,373.00000000,2026-08-15,True,False,26,85,80
+Mumbai,2026-07-27,RMUM041,Mum Pizza Kitchen 41,Pizza,4.00000000,380.00000000,,False,False,26,436,441
+Mumbai,2026-07-27,RMUM042,Mum Biryani Kitchen 42,Biryani,4.20000000,491.00000000,2026-07-30,True,False,26,93,94
+Mumbai,2026-07-27,RMUM043,Mum Chinese Kitchen 43,Chinese,4.10000000,338.00000000,2026-08-08,True,False,26,195,199
+Mumbai,2026-07-27,RMUM044,Mum North Indian Kitchen 44,North Indian,4.00000000,381.00000000,2026-07-31,True,False,26,88,92
+Mumbai,2026-07-27,RMUM045,Mum North Indian Kitchen 45,North Indian,3.70000000,290.00000000,,False,False,26,199,196
+Mumbai,2026-07-27,RMUM046,Mum Pizza Kitchen 46,Pizza,4.30000000,363.00000000,2026-08-15,True,False,26,112,107
+Mumbai,2026-07-27,RMUM047,Mum North Indian Kitchen 47,North Indian,4.30000000,342.00000000,2026-08-13,True,False,26,160,140
+Mumbai,2026-07-27,RMUM048,Mum North Indian Kitchen 48,North Indian,4.50000000,353.00000000,2026-08-09,True,False,26,213,211
+Mumbai,2026-07-27,RMUM049,Mum South Indian Kitchen 49,South Indian,4.20000000,218.00000000,2026-08-02,True,False,26,326,346
+Mumbai,2026-07-27,RMUM050,Mum Street Food Kitchen 50,Street Food,3.80000000,148.00000000,,False,False,26,108,107
+Mumbai,2026-07-27,RMUM051,Mum Chinese Kitchen 51,Chinese,3.40000000,356.00000000,,False,False,26,229,258
+Mumbai,2026-07-27,RMUM052,Mum Desserts Kitchen 52,Desserts,4.40000000,216.00000000,,False,False,26,204,210
+Mumbai,2026-07-27,RMUM053,Mum Biryani Kitchen 53,Biryani,3.60000000,395.00000000,,False,False,26,113,104
+Mumbai,2026-07-27,RMUM054,Mum Chinese Kitchen 54,Chinese,3.90000000,274.00000000,,False,False,26,204,212
+Mumbai,2026-07-27,RMUM055,Mum North Indian Kitchen 55,North Indian,4.20000000,371.00000000,2026-08-11,True,False,26,86,82
+Mumbai,2026-07-27,RMUM056,Mum North Indian Kitchen 56,North Indian,3.50000000,344.00000000,,False,False,26,68,64
+Mumbai,2026-07-27,RMUM057,Mum Biryani Kitchen 57,Biryani,3.80000000,414.00000000,,False,False,26,146,148
+Mumbai,2026-07-27,RMUM058,Mum South Indian Kitchen 58,South Indian,3.60000000,207.00000000,,False,False,26,36,42
+Mumbai,2026-07-27,RMUM059,Mum North Indian Kitchen 59,North Indian,4.30000000,314.00000000,,False,False,26,163,179
+Mumbai,2026-07-27,RMUM060,Mum Pizza Kitchen 60,Pizza,4.30000000,391.00000000,2026-08-13,True,False,26,590,595
+Mumbai,2026-07-27,RMUM061,Mum Desserts Kitchen 61,Desserts,3.90000000,240.00000000,2026-07-31,True,False,26,121,134
+Mumbai,2026-07-27,RMUM062,Mum Street Food Kitchen 62,Street Food,3.30000000,203.00000000,,False,False,26,105,98
+Mumbai,2026-07-27,RMUM063,Mum Pizza Kitchen 63,Pizza,3.60000000,450.00000000,,False,False,26,84,76
+Mumbai,2026-07-27,RMUM064,Mum South Indian Kitchen 64,South Indian,3.90000000,206.00000000,,False,False,26,151,159
+Mumbai,2026-07-27,RMUM065,Mum Desserts Kitchen 65,Desserts,3.70000000,187.00000000,,False,False,26,103,115
+Mumbai,2026-07-27,RMUM066,Mum South Indian Kitchen 66,South Indian,4.00000000,232.00000000,,False,False,26,168,159
+Mumbai,2026-07-27,RMUM067,Mum Biryani Kitchen 67,Biryani,4.80000000,479.00000000,2026-07-30,True,False,26,231,233
+Mumbai,2026-07-27,RMUM068,Mum Street Food Kitchen 68,Street Food,4.60000000,180.00000000,2026-08-02,True,False,26,618,643
+Mumbai,2026-07-27,RMUM069,Mum Pizza Kitchen 69,Pizza,3.50000000,447.00000000,2026-07-31,True,False,26,31,29
+Mumbai,2026-07-27,RMUM070,Mum Healthy Kitchen 70,Healthy,4.30000000,433.00000000,,False,False,26,142,184
+Mumbai,2026-07-27,RMUM071,Mum Pizza Kitchen 71,Pizza,3.60000000,365.00000000,,False,False,26,167,161
+Mumbai,2026-07-27,RMUM072,Mum Healthy Kitchen 72,Healthy,4.00000000,410.00000000,,False,False,26,132,127
+Mumbai,2026-07-27,RMUM073,Mum Pizza Kitchen 73,Pizza,3.50000000,455.00000000,,False,False,26,61,69
+Mumbai,2026-07-27,RMUM074,Mum Chinese Kitchen 74,Chinese,3.70000000,281.00000000,2026-08-09,True,False,26,70,61
+Mumbai,2026-07-27,RMUM075,Mum Healthy Kitchen 75,Healthy,3.90000000,365.00000000,,False,False,26,284,237
+Mumbai,2026-07-27,RMUM076,Mum Desserts Kitchen 76,Desserts,4.00000000,263.00000000,2026-08-12,True,False,26,94,84
+Mumbai,2026-07-27,RMUM077,Mum Street Food Kitchen 77,Street Food,3.50000000,175.00000000,,False,False,26,187,190
+Mumbai,2026-07-27,RMUM078,Mum Desserts Kitchen 78,Desserts,3.90000000,241.00000000,2026-08-03,True,False,26,317,320
+Mumbai,2026-07-27,RMUM079,Mum Biryani Kitchen 79,Biryani,4.80000000,391.00000000,2026-07-30,True,False,26,407,402
+Mumbai,2026-07-27,RMUM080,Mum Healthy Kitchen 80,Healthy,3.80000000,394.00000000,,False,False,26,127,140
+Mumbai,2026-07-27,RMUM081,Mum Street Food Kitchen 81,Street Food,4.30000000,202.00000000,,False,False,26,124,137
+Mumbai,2026-07-27,RMUM082,Mum North Indian Kitchen 82,North Indian,3.60000000,425.00000000,,False,False,26,185,187
+Mumbai,2026-07-27,RMUM083,Mum Desserts Kitchen 83,Desserts,3.50000000,255.00000000,,False,False,26,93,88
+Mumbai,2026-07-27,RMUM084,Mum Desserts Kitchen 84,Desserts,4.40000000,228.00000000,2026-07-29,True,False,26,351,384
+Mumbai,2026-07-27,RMUM085,Mum North Indian Kitchen 85,North Indian,3.90000000,430.00000000,,False,False,26,321,279
+Mumbai,2026-07-27,RMUM086,Mum Pizza Kitchen 86,Pizza,4.10000000,377.00000000,2026-07-28,True,False,26,358,375
+Mumbai,2026-07-27,RMUM087,Mum Chinese Kitchen 87,Chinese,4.00000000,331.00000000,,False,False,26,211,256
+Mumbai,2026-07-27,RMUM088,Mum Street Food Kitchen 88,Street Food,4.10000000,167.00000000,2026-08-14,True,False,26,110,88
+Mumbai,2026-07-27,RMUM089,Mum Healthy Kitchen 89,Healthy,4.10000000,422.00000000,,False,False,26,71,65
+Mumbai,2026-07-27,RMUM090,Mum Desserts Kitchen 90,Desserts,3.60000000,199.00000000,,False,False,26,147,151
+Mumbai,2026-07-27,RMUM091,Mum Healthy Kitchen 91,Healthy,4.20000000,455.00000000,2026-08-02,True,False,26,249,242
+Mumbai,2026-07-27,RMUM092,Mum Healthy Kitchen 92,Healthy,3.60000000,423.00000000,,False,False,26,161,131
+Mumbai,2026-07-27,RMUM093,Mum Desserts Kitchen 93,Desserts,3.80000000,204.00000000,,False,False,26,141,138
+Mumbai,2026-07-27,RMUM094,Mum Desserts Kitchen 94,Desserts,3.40000000,242.00000000,,False,False,26,337,318
+Mumbai,2026-07-27,RMUM095,Mum Pizza Kitchen 95,Pizza,4.40000000,524.00000000,2026-07-31,True,False,26,46,64
+Mumbai,2026-07-27,RMUM096,Mum North Indian Kitchen 96,North Indian,3.70000000,400.00000000,,False,False,26,36,36
+Mumbai,2026-07-27,RMUM097,Mum Street Food Kitchen 97,Street Food,3.60000000,172.00000000,2026-08-14,True,False,26,111,95
+Mumbai,2026-07-27,RMUM098,Mum Biryani Kitchen 98,Biryani,3.80000000,493.00000000,,False,False,26,223,241
+Mumbai,2026-07-27,RMUM099,Mum North Indian Kitchen 99,North Indian,4.30000000,384.00000000,2026-08-03,True,False,26,148,134
+Mumbai,2026-07-27,RMUM100,Mum North Indian Kitchen 100,North Indian,3.90000000,424.00000000,,False,False,26,95,118
+Mumbai,2026-07-27,RMUM101,Mum North Indian Kitchen 101,North Indian,4.50000000,392.00000000,2026-07-29,True,False,26,425,506
+Mumbai,2026-07-27,RMUM102,Mum North Indian Kitchen 102,North Indian,3.70000000,382.00000000,,False,False,26,77,88
+Mumbai,2026-07-27,RMUM103,Mum North Indian Kitchen 103,North Indian,4.20000000,317.00000000,,False,False,26,249,218
+Mumbai,2026-07-27,RMUM104,Mum Healthy Kitchen 104,Healthy,4.00000000,319.00000000,2026-08-15,True,False,26,247,249
+Mumbai,2026-07-27,RMUM105,Mum North Indian Kitchen 105,North Indian,3.80000000,316.00000000,,False,False,26,208,251
+Mumbai,2026-07-27,RMUM106,Mum Street Food Kitchen 106,Street Food,3.80000000,192.00000000,,False,False,26,171,155
+Mumbai,2026-07-27,RMUM107,Mum Street Food Kitchen 107,Street Food,4.20000000,202.00000000,2026-08-07,True,False,26,184,217
+Mumbai,2026-07-27,RMUM108,Mum Chinese Kitchen 108,Chinese,4.00000000,326.00000000,,False,False,26,307,315
+Mumbai,2026-07-27,RMUM109,Mum Chinese Kitchen 109,Chinese,4.10000000,375.00000000,,False,False,26,36,42
+Mumbai,2026-07-27,RMUM110,Mum Desserts Kitchen 110,Desserts,4.40000000,187.00000000,2026-08-02,True,False,26,59,70
+Mumbai,2026-07-27,RMUM111,Mum Healthy Kitchen 111,Healthy,3.40000000,447.00000000,2026-08-05,True,False,26,231,267
+Mumbai,2026-07-27,RMUM112,Mum Biryani Kitchen 112,Biryani,4.20000000,337.00000000,,False,False,26,473,395
+Mumbai,2026-07-27,RMUM113,Mum Biryani Kitchen 113,Biryani,4.10000000,498.00000000,,False,False,26,195,216
+Mumbai,2026-07-27,RMUM114,Mum Healthy Kitchen 114,Healthy,3.60000000,341.00000000,2026-08-03,True,False,26,92,98
+Mumbai,2026-07-27,RMUM115,Mum South Indian Kitchen 115,South Indian,4.30000000,210.00000000,,False,False,26,116,132
+Mumbai,2026-07-27,RMUM116,Mum Street Food Kitchen 116,Street Food,4.10000000,163.00000000,2026-08-02,True,False,26,108,112
+Mumbai,2026-07-27,RMUM117,Mum South Indian Kitchen 117,South Indian,3.80000000,209.00000000,2026-08-01,True,False,26,175,172
+Mumbai,2026-07-27,RMUM118,Mum Pizza Kitchen 118,Pizza,3.60000000,517.00000000,,False,False,26,47,48
+Mumbai,2026-07-27,RMUM119,Mum South Indian Kitchen 119,South Indian,4.00000000,259.00000000,,False,False,26,142,132
+Pune,2026-06-01,RPUN000,Pun Desserts Kitchen 0,Desserts,4.50000000,257.00000000,2026-06-14,True,True,26,182,173
+Pune,2026-06-01,RPUN001,Pun Pizza Kitchen 1,Pizza,4.30000000,471.00000000,2026-06-13,True,True,26,495,581
+Pune,2026-06-01,RPUN002,Pun Healthy Kitchen 2,Healthy,4.20000000,410.00000000,2026-06-13,True,True,26,600,663
+Pune,2026-06-01,RPUN003,Pun Biryani Kitchen 3,Biryani,4.60000000,401.00000000,2026-05-31,True,True,26,286,328
+Pune,2026-06-01,RPUN004,Pun South Indian Kitchen 4,South Indian,3.30000000,261.00000000,,False,False,26,139,129
+Pune,2026-06-01,RPUN005,Pun North Indian Kitchen 5,North Indian,4.30000000,366.00000000,,False,False,26,465,478
+Pune,2026-06-01,RPUN006,Pun Street Food Kitchen 6,Street Food,3.80000000,147.00000000,,False,False,26,161,134
+Pune,2026-06-01,RPUN007,Pun Street Food Kitchen 7,Street Food,4.30000000,159.00000000,2026-06-09,True,True,26,189,200
+Pune,2026-06-01,RPUN008,Pun Chinese Kitchen 8,Chinese,3.70000000,395.00000000,,False,False,26,104,109
+Pune,2026-06-01,RPUN009,Pun Biryani Kitchen 9,Biryani,3.60000000,479.00000000,,False,False,26,424,385
+Pune,2026-06-01,RPUN010,Pun South Indian Kitchen 10,South Indian,4.20000000,257.00000000,2026-06-15,True,True,26,227,253
+Pune,2026-06-01,RPUN011,Pun Desserts Kitchen 11,Desserts,4.00000000,194.00000000,,False,False,26,79,68
+Pune,2026-06-01,RPUN012,Pun North Indian Kitchen 12,North Indian,3.50000000,352.00000000,,False,False,26,145,133
+Pune,2026-06-01,RPUN013,Pun South Indian Kitchen 13,South Indian,4.00000000,289.00000000,,False,False,26,83,76
+Pune,2026-06-01,RPUN014,Pun Pizza Kitchen 14,Pizza,3.90000000,538.00000000,,False,False,26,245,261
+Pune,2026-06-01,RPUN015,Pun North Indian Kitchen 15,North Indian,4.20000000,362.00000000,,False,False,26,169,156
+Pune,2026-06-01,RPUN016,Pun Healthy Kitchen 16,Healthy,3.80000000,454.00000000,,False,False,26,68,63
+Pune,2026-06-01,RPUN017,Pun Healthy Kitchen 17,Healthy,4.40000000,462.00000000,,False,False,26,432,395
+Pune,2026-06-01,RPUN018,Pun North Indian Kitchen 18,North Indian,4.00000000,331.00000000,,False,False,26,121,127
+Pune,2026-06-01,RPUN019,Pun North Indian Kitchen 19,North Indian,3.90000000,380.00000000,2026-06-20,True,True,26,138,142
+Pune,2026-06-01,RPUN020,Pun Desserts Kitchen 20,Desserts,3.40000000,252.00000000,,False,False,26,159,180
+Pune,2026-06-01,RPUN021,Pun Healthy Kitchen 21,Healthy,3.90000000,361.00000000,,False,False,26,114,124
+Pune,2026-06-01,RPUN022,Pun Desserts Kitchen 22,Desserts,3.90000000,250.00000000,,False,False,26,247,209
+Pune,2026-06-01,RPUN023,Pun Healthy Kitchen 23,Healthy,3.80000000,441.00000000,2026-06-16,True,True,26,214,224
+Pune,2026-06-01,RPUN024,Pun Biryani Kitchen 24,Biryani,4.30000000,485.00000000,,False,False,26,124,110
+Pune,2026-06-01,RPUN025,Pun South Indian Kitchen 25,South Indian,3.30000000,283.00000000,,False,False,26,121,121
+Pune,2026-06-01,RPUN026,Pun Chinese Kitchen 26,Chinese,3.30000000,278.00000000,,False,False,26,265,261
+Pune,2026-06-01,RPUN027,Pun North Indian Kitchen 27,North Indian,3.90000000,372.00000000,,False,False,26,172,193
+Pune,2026-06-01,RPUN028,Pun South Indian Kitchen 28,South Indian,3.90000000,270.00000000,2026-06-09,True,True,26,243,242
+Pune,2026-06-01,RPUN029,Pun Pizza Kitchen 29,Pizza,3.70000000,420.00000000,,False,False,26,215,202
+Pune,2026-06-01,RPUN030,Pun Chinese Kitchen 30,Chinese,3.80000000,294.00000000,,False,False,26,236,213
+Pune,2026-06-01,RPUN031,Pun North Indian Kitchen 31,North Indian,4.40000000,310.00000000,,False,False,26,223,230
+Pune,2026-06-01,RPUN032,Pun North Indian Kitchen 32,North Indian,3.90000000,334.00000000,2026-06-09,True,True,26,132,157
+Pune,2026-06-01,RPUN033,Pun North Indian Kitchen 33,North Indian,4.30000000,293.00000000,2026-06-06,True,True,26,260,266
+Pune,2026-06-01,RPUN034,Pun Biryani Kitchen 34,Biryani,3.40000000,412.00000000,,False,False,26,51,52
+Pune,2026-06-01,RPUN035,Pun Desserts Kitchen 35,Desserts,4.70000000,239.00000000,2026-06-13,True,True,26,191,192
+Pune,2026-06-01,RPUN036,Pun South Indian Kitchen 36,South Indian,3.60000000,264.00000000,,False,False,26,99,103
+Pune,2026-06-01,RPUN037,Pun North Indian Kitchen 37,North Indian,3.60000000,428.00000000,,False,False,26,77,93
+Pune,2026-06-01,RPUN038,Pun Street Food Kitchen 38,Street Food,3.70000000,152.00000000,2026-05-29,True,True,26,180,212
+Pune,2026-06-01,RPUN039,Pun Healthy Kitchen 39,Healthy,3.60000000,436.00000000,,False,False,26,177,158
+Pune,2026-06-01,RPUN040,Pun Pizza Kitchen 40,Pizza,3.70000000,429.00000000,,False,False,26,71,91
+Pune,2026-06-01,RPUN041,Pun Pizza Kitchen 41,Pizza,4.30000000,403.00000000,2026-06-12,True,True,26,171,184
+Pune,2026-06-01,RPUN042,Pun Street Food Kitchen 42,Street Food,3.80000000,209.00000000,,False,False,26,55,40
+Pune,2026-06-01,RPUN043,Pun Biryani Kitchen 43,Biryani,3.60000000,502.00000000,,False,False,26,96,60
+Pune,2026-06-01,RPUN044,Pun Street Food Kitchen 44,Street Food,4.20000000,154.00000000,,False,False,26,215,240
+Pune,2026-06-01,RPUN045,Pun Pizza Kitchen 45,Pizza,4.00000000,393.00000000,,False,False,26,330,351
+Pune,2026-06-01,RPUN046,Pun Chinese Kitchen 46,Chinese,3.40000000,330.00000000,,False,False,26,182,183
+Pune,2026-06-01,RPUN047,Pun Healthy Kitchen 47,Healthy,3.90000000,337.00000000,2026-06-15,True,True,26,169,174
+Pune,2026-06-01,RPUN048,Pun Biryani Kitchen 48,Biryani,4.00000000,471.00000000,2026-06-01,True,True,26,193,257
+Pune,2026-06-01,RPUN049,Pun North Indian Kitchen 49,North Indian,3.20000000,309.00000000,,False,False,25,35,31
+Pune,2026-06-01,RPUN050,Pun Street Food Kitchen 50,Street Food,3.90000000,161.00000000,,False,False,26,131,133
+Pune,2026-06-01,RPUN051,Pun North Indian Kitchen 51,North Indian,4.30000000,313.00000000,2026-06-20,True,True,26,101,96
+Pune,2026-06-01,RPUN052,Pun South Indian Kitchen 52,South Indian,4.10000000,284.00000000,2026-06-20,True,True,26,130,162
+Pune,2026-06-01,RPUN053,Pun Biryani Kitchen 53,Biryani,4.20000000,371.00000000,,False,False,26,319,341
+Pune,2026-06-01,RPUN054,Pun Pizza Kitchen 54,Pizza,4.00000000,528.00000000,2026-06-04,True,True,26,181,187
+Pune,2026-06-01,RPUN055,Pun South Indian Kitchen 55,South Indian,3.90000000,286.00000000,2026-06-10,True,True,26,141,168
+Pune,2026-06-01,RPUN056,Pun Biryani Kitchen 56,Biryani,4.00000000,454.00000000,,False,False,26,61,41
+Pune,2026-06-01,RPUN057,Pun Street Food Kitchen 57,Street Food,3.70000000,170.00000000,,False,False,26,119,109
+Pune,2026-06-01,RPUN058,Pun Pizza Kitchen 58,Pizza,4.30000000,459.00000000,2026-06-13,True,True,26,196,191
+Pune,2026-06-01,RPUN059,Pun Pizza Kitchen 59,Pizza,3.40000000,495.00000000,,False,False,26,83,86
+Pune,2026-06-01,RPUN060,Pun South Indian Kitchen 60,South Indian,4.10000000,250.00000000,,False,False,26,350,332
+Pune,2026-06-01,RPUN061,Pun Pizza Kitchen 61,Pizza,4.40000000,436.00000000,,False,False,26,348,330
+Pune,2026-06-01,RPUN062,Pun South Indian Kitchen 62,South Indian,4.10000000,228.00000000,,False,False,26,279,270
+Pune,2026-06-01,RPUN063,Pun Healthy Kitchen 63,Healthy,4.40000000,366.00000000,2026-06-21,True,True,26,107,105
+Pune,2026-06-01,RPUN064,Pun Healthy Kitchen 64,Healthy,3.90000000,411.00000000,,False,False,26,119,126
+Pune,2026-06-01,RPUN065,Pun Street Food Kitchen 65,Street Food,4.50000000,153.00000000,2026-06-20,True,True,26,233,200
+Pune,2026-06-01,RPUN066,Pun Pizza Kitchen 66,Pizza,3.70000000,416.00000000,,False,False,26,236,243
+Pune,2026-06-01,RPUN067,Pun Biryani Kitchen 67,Biryani,4.30000000,355.00000000,2026-06-16,True,True,26,157,182
+Pune,2026-06-01,RPUN068,Pun Chinese Kitchen 68,Chinese,4.10000000,381.00000000,,False,False,26,400,371
+Pune,2026-06-01,RPUN069,Pun Desserts Kitchen 69,Desserts,3.60000000,189.00000000,,False,False,26,169,168
+Pune,2026-06-01,RPUN070,Pun North Indian Kitchen 70,North Indian,4.60000000,372.00000000,2026-06-11,True,True,26,132,127
+Pune,2026-06-01,RPUN071,Pun Chinese Kitchen 71,Chinese,3.90000000,358.00000000,,False,False,26,165,114
+Pune,2026-06-01,RPUN072,Pun North Indian Kitchen 72,North Indian,4.50000000,378.00000000,2026-06-02,True,True,26,363,375
+Pune,2026-06-01,RPUN073,Pun Chinese Kitchen 73,Chinese,4.70000000,308.00000000,2026-06-10,True,True,26,309,320
+Pune,2026-06-01,RPUN074,Pun Desserts Kitchen 74,Desserts,4.20000000,231.00000000,2026-06-09,True,True,26,82,100
+Pune,2026-06-01,RPUN075,Pun Biryani Kitchen 75,Biryani,4.30000000,412.00000000,2026-06-16,True,True,26,158,160
+Pune,2026-06-01,RPUN076,Pun Biryani Kitchen 76,Biryani,4.20000000,395.00000000,,False,False,26,111,132
+Pune,2026-06-01,RPUN077,Pun South Indian Kitchen 77,South Indian,3.60000000,210.00000000,,False,False,26,95,131
+Pune,2026-06-01,RPUN078,Pun Chinese Kitchen 78,Chinese,3.20000000,385.00000000,,False,False,26,150,161
+Pune,2026-06-01,RPUN079,Pun South Indian Kitchen 79,South Indian,3.50000000,266.00000000,2026-06-14,True,True,26,302,404
+Pune,2026-06-01,RPUN080,Pun Chinese Kitchen 80,Chinese,3.70000000,354.00000000,,False,False,26,165,188
+Pune,2026-06-01,RPUN081,Pun Street Food Kitchen 81,Street Food,4.00000000,213.00000000,2026-06-11,True,True,26,276,313
+Pune,2026-06-01,RPUN082,Pun North Indian Kitchen 82,North Indian,4.20000000,414.00000000,,False,False,26,243,270
+Pune,2026-06-01,RPUN083,Pun Biryani Kitchen 83,Biryani,4.30000000,433.00000000,,False,False,26,159,148
+Pune,2026-06-01,RPUN084,Pun Desserts Kitchen 84,Desserts,3.50000000,193.00000000,,False,False,26,161,126
+Pune,2026-06-01,RPUN085,Pun North Indian Kitchen 85,North Indian,4.30000000,424.00000000,2026-06-05,True,True,26,154,164
+Pune,2026-06-01,RPUN086,Pun Desserts Kitchen 86,Desserts,4.90000000,221.00000000,2026-06-11,True,True,26,199,211
+Pune,2026-06-01,RPUN087,Pun Pizza Kitchen 87,Pizza,3.50000000,531.00000000,,False,False,26,174,204
+Pune,2026-06-01,RPUN088,Pun North Indian Kitchen 88,North Indian,3.60000000,320.00000000,,False,False,26,219,231
+Pune,2026-06-01,RPUN089,Pun Biryani Kitchen 89,Biryani,3.80000000,403.00000000,,False,False,26,138,105
+Pune,2026-06-01,RPUN090,Pun Chinese Kitchen 90,Chinese,3.90000000,353.00000000,,False,False,26,172,172
+Pune,2026-06-01,RPUN091,Pun South Indian Kitchen 91,South Indian,3.40000000,233.00000000,2026-06-15,True,True,26,243,242
+Pune,2026-06-01,RPUN092,Pun Street Food Kitchen 92,Street Food,3.90000000,188.00000000,,False,False,26,359,367
+Pune,2026-06-01,RPUN093,Pun Chinese Kitchen 93,Chinese,4.00000000,335.00000000,,False,False,26,41,47
+Pune,2026-06-01,RPUN094,Pun Street Food Kitchen 94,Street Food,3.60000000,159.00000000,,False,False,26,101,102
+Pune,2026-06-01,RPUN095,Pun Healthy Kitchen 95,Healthy,3.40000000,354.00000000,,False,False,26,137,130
+Pune,2026-06-01,RPUN096,Pun Chinese Kitchen 96,Chinese,4.20000000,270.00000000,2026-06-12,True,True,26,171,185
+Pune,2026-06-01,RPUN097,Pun North Indian Kitchen 97,North Indian,4.10000000,369.00000000,2026-06-09,True,True,26,245,254
+Pune,2026-06-01,RPUN098,Pun Pizza Kitchen 98,Pizza,4.00000000,514.00000000,,False,False,26,151,150
+Pune,2026-06-01,RPUN099,Pun Pizza Kitchen 99,Pizza,3.80000000,529.00000000,,False,False,26,120,143
+Pune,2026-06-01,RPUN100,Pun Healthy Kitchen 100,Healthy,3.90000000,442.00000000,2026-06-03,True,True,26,192,193
+Pune,2026-06-01,RPUN101,Pun Biryani Kitchen 101,Biryani,4.20000000,393.00000000,,False,False,26,204,217
+Pune,2026-06-01,RPUN102,Pun Chinese Kitchen 102,Chinese,4.00000000,273.00000000,,False,False,26,480,468
+Pune,2026-06-01,RPUN103,Pun Chinese Kitchen 103,Chinese,4.30000000,317.00000000,,False,False,26,153,130
+Pune,2026-06-01,RPUN104,Pun Desserts Kitchen 104,Desserts,4.40000000,198.00000000,2026-06-17,True,True,26,204,224
+Pune,2026-06-01,RPUN105,Pun Biryani Kitchen 105,Biryani,4.30000000,486.00000000,,False,False,26,354,410
+Pune,2026-06-01,RPUN106,Pun Street Food Kitchen 106,Street Food,3.80000000,153.00000000,2026-06-05,True,True,26,175,190
+Pune,2026-06-01,RPUN107,Pun Street Food Kitchen 107,Street Food,3.30000000,187.00000000,,False,False,26,154,150
+Pune,2026-06-01,RPUN108,Pun Desserts Kitchen 108,Desserts,4.60000000,194.00000000,,False,False,26,266,235
+Pune,2026-06-01,RPUN109,Pun Healthy Kitchen 109,Healthy,4.20000000,408.00000000,,False,False,26,280,276
+Pune,2026-06-01,RPUN110,Pun Street Food Kitchen 110,Street Food,4.10000000,147.00000000,,False,False,26,255,231
+Pune,2026-06-01,RPUN111,Pun Chinese Kitchen 111,Chinese,4.00000000,320.00000000,2026-06-06,True,True,26,82,107
+Pune,2026-06-01,RPUN112,Pun North Indian Kitchen 112,North Indian,4.30000000,385.00000000,,False,False,26,296,276
+Pune,2026-06-01,RPUN113,Pun Healthy Kitchen 113,Healthy,3.60000000,427.00000000,,False,False,26,125,119
+Pune,2026-06-01,RPUN114,Pun Street Food Kitchen 114,Street Food,3.80000000,158.00000000,,False,False,26,70,76
+Pune,2026-06-01,RPUN115,Pun Healthy Kitchen 115,Healthy,4.50000000,324.00000000,2026-05-31,True,True,26,158,202
+Pune,2026-06-01,RPUN116,Pun Healthy Kitchen 116,Healthy,4.50000000,463.00000000,,False,False,26,96,116
+Pune,2026-06-01,RPUN117,Pun Biryani Kitchen 117,Biryani,4.10000000,406.00000000,,False,False,26,132,132
+Pune,2026-06-01,RPUN118,Pun Pizza Kitchen 118,Pizza,3.90000000,486.00000000,,False,False,26,224,206
+Pune,2026-06-01,RPUN119,Pun Healthy Kitchen 119,Healthy,3.50000000,377.00000000,,False,False,26,107,110
