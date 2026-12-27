@@ -11,11 +11,6 @@ if st.runtime.exists():
 
 from backend import dashboard as data, database
 
-st.set_page_config(
-    page_title="Tomato Boost · Analytics", page_icon="🍅", layout="wide", initial_sidebar_state="auto"
-)
-st.html("<style>" + Path(__file__).with_name("style.css").read_text() + "</style>")
-
 PAGES = {
     "Overview": ("dashboard", "Executive overview"),
     "Advertising": ("ads_click", "Advertising performance"),
@@ -73,12 +68,7 @@ def reset():
             del st.session_state[key]
 
 
-def render():
-    # The launcher chooses the account type. Browser settings cannot switch it.
-    merchant = sys.argv[1:] == ["restaurant"]
-    if sys.argv[1:] and not merchant:
-        st.error("Unknown dashboard mode.")
-        return
+def render(merchant):
     revision = database.PATH.stat().st_mtime_ns
     role, rid = "internal", None
     with st.sidebar:
@@ -197,9 +187,19 @@ def render():
     )
 
 
-try:
-    render()
-except (OSError, PermissionError):
-    st.error(
-        "Report unavailable. Check the local database, study files and configured restaurant account."
+def main(*, merchant):
+    st.set_page_config(
+        page_title="Tomato Boost · Analytics", page_icon="🍅", layout="wide", initial_sidebar_state="auto"
     )
+    st.html("<style>" + Path(__file__).with_name("style.css").read_text() + "</style>")
+    try:
+        render(merchant)
+    except OSError:
+        st.error("Report unavailable. Check the database, study files and configured restaurant account.")
+
+
+if __name__ == "__main__":
+    if sys.argv[1:] not in ([], ["restaurant"]):
+        st.error("Unknown dashboard mode.")
+    else:
+        main(merchant=sys.argv[1:] == ["restaurant"])

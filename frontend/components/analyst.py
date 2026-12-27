@@ -40,8 +40,14 @@ def render():
         try:
             with st.spinner('Checking the data…'):
                 result=ask(q.strip())
+        except httpx.HTTPStatusError as exc:
+            if exc.response.status_code == 429:
+                st.warning("The analyst is busy. Wait a minute and try again.")
+            else:
+                st.error("The analyst service is unavailable. Please try again shortly.")
+            return
         except (httpx.HTTPError,ValueError):
-            st.error('No answer received. Check the analyst API on port 8000 and try again.')
+            st.error('No answer received. Check the analyst API connection and try again.')
             return
         st.session_state.last_answer=(q.strip(),result)
         history=st.session_state.setdefault("analyst_history",[])
