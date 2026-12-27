@@ -41,6 +41,8 @@ Set `TOMATO_DEMO_MODE=true` in the local `.env` and restart the restaurant proce
 `TOMATO_RESTAURANT_ID=RCHE093` sets the starting restaurant. With `TOMATO_DEMO_MODE=false` or missing, only that configured account is available. Demo mode lets **every visitor** see all simulated accounts individually. Neither setting authenticates users. Real restaurant data requires sign-in and server-side account permissions, with the internal dashboard and API separately protected.
 
 
+For hosted setup, see [Railway and Streamlit deployment](docs/hosted_setup.md). Keep the dataset private and enter credentials only in the hosting providers' secret settings.
+
 ## Dataset and data model
 
 The study covers 26 weeks in India, each starting on Monday, from April 6 to October 4, 2026, across nine cities and 1,080 restaurants. Seven CSVs contain 1,656,881 rows covering order attempts, clicks, daily campaign impressions, campaigns, restaurants, sessions and calendar observations. All timestamps use IST. Prices are INR.
